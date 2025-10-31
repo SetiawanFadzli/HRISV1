@@ -1,0 +1,421 @@
+
+
+
+<style>
+ul{
+	padding:0; !important
+}
+#chat_form{
+	cursor:pointer;
+	padding:0;
+}
+#ul_chat li{
+	
+	border-bottom: 1px solid #efeff0;
+	width: 100%;
+	height: 2.75em;
+	line-height: 2.75em;
+	text-indent: 2.75em;
+	display: block;
+	position: relative;
+	font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+	font-size: 0.923em;
+	font-weight: 400;
+	color: #fff;
+}
+.header_chat_with{
+background: #0F808F;
+	border-bottom: 1px solid #efeff0;
+	width: 100%;
+	height: 2.75em;
+	line-height: 2.75em;
+	text-indent: 2.75em;
+	display: block;
+	position: relative;
+	font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+	font-size: 0.923em;
+	font-weight: 400;
+	color: #fff;
+}
+.header_chat_with{
+
+	padding-top:5px;
+	height:20px;
+}
+.header_chat_with a{
+	text-decoration:none;
+}
+.header_chat_with .header_chat{
+	color:#fff;
+	margin-top:5px;
+}
+.close_chat{
+	float:right;
+	color:#800000;
+	margin-right:5px;
+}
+.txtchat{
+	resize:none;
+	/*padding:0;
+	margin:0;*/
+}
+.btnChat{
+	margin-bottom:20px;
+	display:none;
+}
+.content_chat{
+	font-size:11px;
+}
+.lisender span{
+	color:#FA0000;
+}
+.lireceiver span{
+	color:#0000FF;
+}
+.notif{
+	
+	background-color:#10E075; 
+	-webkit-animation-name:blinker;
+	-webkit-animation-duration:1s;
+	 -webkit-animation-iteration-count: infinite;  
+  -webkit-animation-timing-function: cubic-bezier(.5, 0, 1, 1);
+	
+}
+
+.unnotif{
+	background: #0F808F; 
+}
+
+@-webkit-keyframes blinker {  
+    0% { opacity: 1.0; }
+    50% { opacity: 0.0; }
+    100% { opacity: 1.0; }
+}
+
+@-moz-keyframes blinker {  
+    0% { opacity: 1.0; }
+    50% { opacity: 0.0; }
+    100% { opacity: 1.0; }
+}
+</style>
+<!--<script type="text/javascript" src="common/script/jquery-1.3.2.js"></script>-->
+<!--<script type="text/javascript" src="common/script/jquery-2.1.1.js"></script>
+<script type="text/javascript" src="common/script/jquery-migrate-1.2.1.min.js"></script>
+<script>
+	var notif=[];
+	var countnotif=[];
+	var totalnotif = 0;
+	$(document).ready(function(e){
+		
+		var tes = "open";
+		var tes2= "close";
+		$('#show_chat').val(tes);
+		$('#chat_form').css("right","-53px");
+		$('#chat_form').css("bottom","-900px");
+		$('#chat_label').attr("title","Maximize");
+		$('#chat_label').click(function(){
+			var show_chat=$('#show_chat').val();
+		
+			if(show_chat == "open"){
+				$('#chat_form').css("transition","all 0.3s").css("bottom","-520px");
+				$('#show_chat').val(tes2);
+				$('#chat_label').attr("title","Minimize");
+			}else{
+				$('#chat_form').css("transition","all 0.3s").css("bottom","-900px");
+				$('#show_chat').val(tes);
+				$('#chat_label').attr("title","Maximize");
+			}
+		});
+	});
+	
+	setTimeout("$('#chat_form').fadeIn('slow')", 5000);
+	setInterval(ceksesi,5000);
+	setInterval(check_message,5000);
+	
+	function ceksesi(){
+		var my_account = $('#sender').val();
+		$.ajax({
+			type:"POST",
+			url:"tes.php",
+			data:"tes=31",
+			success:function(data){
+				var user;
+				var count_user;
+				var a;
+				var ul_li
+				var data;
+				
+				user=data.split(",");
+				count_user=user.length - 1;
+				ul_li="";
+				//totalnotif=0;
+				for(a=1;a<=count_user;a++){
+					if(user[a] != my_account){
+						//notif[user[a]]=0;
+						if((typeof notif[user[a]] != "undefined") && ( notif[user[a]] != 0)){
+							//notif[user[a]]=notif[user[a]];
+							countnotif[user[a]]=notif[user[a]];
+							classnotif="notif";
+						}else{
+							//notif[user[a]]="";
+							countnotif[user[a]]=0;
+							classnotif="unnotif";
+						}
+						ul_li= ul_li + ("<li onClick='chat_with(" + a +")' class='" + user[a] + " " + classnotif + "' id='"+a+"' title='"+user[a]+"'>"+user[a]+" </li>");
+					}
+				}
+				if(totalnotif==0){
+					totalnotif="";
+				}
+				$('#totalnotif').html(totalnotif);
+				$('#ul_chat').html(ul_li);
+			}
+		});
+	};
+	
+	
+	
+	function chat_with(usr){
+		var user_chat_with = $("#" + usr).attr('title');
+		var style_chat = $('#chat_with' + usr).attr("title");
+		
+		if(style_chat == "1"){
+		
+		}else{
+			if(typeof user_chat_with != "undefined"){
+				width_input =$('#right_width').val();
+				width=305 + parseInt(width_input);
+				$('#right_width').val(width);
+				$('#body_chat').append("<div title='1' id='chat_with"+usr+"' style='width:298px; height:30px; background-color:#333; right: " + width + "px; float:right; bottom:0; z-index:30; position:fixed; margin-right:5px;'><div id='header_chat_with"+user_chat_with+"' class='header_chat_with'><a class='header_chat' onClick='show(" + usr + "); update_chat(" + usr + ")' href='#'>"+user_chat_with+"</a><a class='close_chat' onClick='remove_div(" + usr + ")' href='#'> X </a></div><div class='content_chat' style='width:300px; height:250px; background-color:#fff; overflow:auto'><ul id='ul_message_"+user_chat_with+"'></ul></div><div><textarea onKeyPress='cekKeyCode(event.keyCode,"+usr+")' cols='31' rows='1' class='txtchat' id='message_"+ user_chat_with +"'></textarea><input id='buttonchat_"+usr+"' class='btnChat' type='button' value='send' onClick='send_chat(" + usr + ")'/><input type='hidden' id='receiver_"+user_chat_with+"' value='0'/><input type='hidden' id='show_chat_with_"+user_chat_with+"' value='close'/></div></div>");
+			}
+		}
+	}
+	
+	function cekKeyCode(e,usr){
+		if(e==13){
+			$('#buttonchat_' + usr).trigger("click");
+		}
+	}
+	
+	function show(usr){
+		var user_chat_with = $("#" + usr).attr('title');
+		var show_with_chat=$('#show_chat_with_' + user_chat_with).val();
+		
+		if(show_with_chat =="close"){
+			$('#chat_with'+usr).css("height","300px").css("transition","all 0.1s");
+			$('#show_chat_with_'+user_chat_with).val("open");
+		}else{
+			$('#chat_with'+usr).css("height","30px").css("transition","all 0.1s");
+			$('#show_chat_with_'+user_chat_with).val("close");
+		}
+	}
+	
+	function check_message(){
+		var receiver=$('#sender').val();
+		var data_split;
+		var message_split;
+		var message;
+		var sender;
+		var count_message;
+		var ul_li_message;
+		var user_split;
+		
+		
+		
+		$.ajax({
+			type:"POST",
+			url:"cek_message_chat.php",
+			data:"receiver=" + receiver,
+			enctype: true,
+			datatype:"jsonp",
+			success:function(data){
+				var json=$.parseJSON(data);
+
+				$.each(json, function(index, value){
+					
+					var sender= json[index].sender;
+					var receiver_x = json[index].receiver;
+					var message = json[index].message;
+					var date = json[index].date;
+					var status = json[index].status;
+					var date_new=date;
+					var date_ex;
+					var date_split_space;
+					var date_space_count;
+					var date_space;
+					var id_chat=json[index].id_chat;
+					var fornotif=json[index].notif;
+					
+					if(receiver == sender){
+						receiver_x=receiver_x;
+						liststyle="lisender";
+					}else{
+						receiver_x=sender;
+						liststyle="lireceiver";
+					}
+					
+					date_ex=date.split(":");
+					date_split_space=date_ex[0].split(" ");
+					date_space_count=date_split_space.length;
+					date_space="";
+					
+					for(i=0;i<date_space_count;i++){
+						date_space=date_space + date_split_space[i];
+					}
+					
+					date=date_space + date_ex[1] + id_chat;
+					var title_li=$("#" + receiver_x + sender + date).attr("title");
+					
+					totalnotif=fornotif;
+					notif[receiver_x]=fornotif;
+					if((status==0) && (sender != receiver)){
+						//$('#header_chat_with' + receiver_x).css("background-color","#35AC19");
+						//pop_chat(receiver_x);
+						//notif[receiver_x]=parseInt(notif[receiver_x]) + 1;
+						
+					}
+					
+					if(typeof title_li == "undefined"){
+						$('#ul_message_' + receiver_x).append("<li class='"+liststyle+"' id='"+receiver_x + sender + date + "' title='0'><span> "+sender + "</span> :<br/>" + message+"<span style='font-size:8px; color:#808080'><i>&nbsp;&nbsp;&nbsp; Sent on "+date_new+"</i></span></li>");
+						$("#"+receiver_x + sender + date).attr("title","1");
+					}
+						
+				});
+			}
+		});
+	}
+	
+	function pop_chat(user_chat_with){
+		var usr = $("."+user_chat_with).attr("id");
+		
+		chat_with(usr);
+	}
+	
+	function send_chat(usr){
+		var receiver = $("#" + usr).attr('title');
+		var message = $('#message_' + receiver).val();
+		var sender = $('#sender').val();
+		var id_chat;
+		
+		$.ajax({
+			type:"POST",
+			url : "send_chat.php",
+			data:"receiver=" + receiver + "&message=" +message + "&sender=" + sender,
+			success:function(data){
+				
+			}
+		});
+		
+		$('#message_' + receiver).val('');
+	}
+	
+	function remove_div(usr){
+		width_input =$('#right_width').val();
+		width=parseInt(width_input) - 305;
+		$('#right_width').val(width);
+		$('#chat_with' + usr).remove();
+	}
+	
+	function update_chat(usr){
+		var sender = $("#" + usr).attr('title');
+		$('#header_chat_with' + sender).css("background-color","#0F808F");
+		$.ajax({
+			type:"POST",
+			data:"sender=" + sender,
+			url:"update_chat.php",
+			success:function(data){
+				
+			}
+		});
+	}
+	
+</script>
+<body id="body_chat">
+<div id="chat_with" style='width:1200px; background-color:#0A384A;  right:300px; position:fixed;  z-index:30; bottom:0;'>
+	<!--<div style="width:300px; height:30px; background-color:#333; right:300px; float:right;"></div>-->
+	<!--<div style="width:300px; height:30px; background-color:#666; right:300px; float:right;"></div>-->
+</div>
+<input type="hidden" id="right_width" value="0"/>
+<div id="chat_form" style="width:300px;  position:fixed; z-index:30; display:none; background-color:#0A384A;">
+			<div id="chat_label" style="background-color:#0A384A; width:241px; padding:5px;  color:#fff">
+				Chatting &nbsp;&nbsp;<span id="totalnotif"></span> &nbsp;<img style="float:right" src="images/Chat_icon.png" width="20" height="20"/>
+			</div>
+			<div id="div_list_user" style="width:250px;   height:900px;">
+				<div style="height:650px; background-color:#0A384A;">
+					<ul id="ul_chat" style="list-style:none">
+						
+					</ul>
+				</div>
+				<input type="hidden" id="sender" value="toto"/>
+				<input type="hidden" id="show_chat" />
+				<input type="hidden" id="pop_chat" value="0"/>
+				<!--<div>
+					Chat With : <span id="label_chat_with"></span>
+					<input type="hidden" id="receiver"/>
+					<input type="hidden" id="sender" value="toto"/>
+				</div>
+				<div style="height:250px; background-color:#fff;">
+						<ul id="ul_message" style="list-style:none">
+						
+					</ul>
+				</div>
+				<div>
+					<textarea id="message"></textarea>
+					<input onClick="send_chat()" type="button" value="Send"/>
+					<input type="hidden" id="show_chat" />
+				</div>-->
+			</div>
+		</div>
+</body>
+
+PK     ! 2‘oWf  ¥   [Content_Types].xml ¢(                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  ´”ËjÃ0E÷…şƒÑ¶ØJº(¥ÄÉ¢ehúŠ4NDõB£¼ş¾ã81¥$14ÉÆ ÏÜ{Ï1ƒÑÚšl	µw%ë=–“^i7+Ù×ä-d&á”0ŞAÉ6€l4¼½L60#µÃ’ÍS
+Oœ£œƒXø *•V$:ÆB~‹ğû^ïKï¸”§Úƒ/P‰…IÙëš~7$²ì¹i¬³J&B0ZŠDu¾têOJ¾K(H¹íÁ¹xGŒL¨+Çvººš¨dcÓ»°ÔÅW>*®¼\XR§mpúªÒZ}í¢—€HwnMÑV¬ĞnÏ”Ã-ì")/ÒZwB`ÚÀË4¾İñ	®°sîDXÁôój¿Ì;A*Êˆ©Ëc´Ö‰Ö 4ßşÙ[›S‘Ô9> ­•ø±÷{£Vç4p€˜ôéW×&’õÙóA½’¨Ù|»d‡?   ÿÿ PK     ! ‘·ï   N   _rels/.rels ¢(                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  ¬’ÁjÃ0@ïƒıƒÑ½QÚÁ£N/cĞÛÙ[ILÛØj×şı<ØØ]éaGËÒÓ“ĞzsœFuà”]ğ–UŠ½	Öù^Ã[û¼x •…¼¥1xÖpâ›æöfıÊ#I)Êƒ‹YŠÏ‘øˆ˜ÍÀå*Döå§i")ÏÔc$³£qU×÷˜~3 ™1ÕÖjH[{ª=E¾†ºÎ~
+f?±—3-ÂŞ²]ÄTê“¸2j)õ,l0/%œ‘b¬
+ğ¼Ñêz£¿§Å‰…,	¡	‰/û|f\ZşçŠæ?6ï!Y´_áoœ]Aó  ÿÿ PK     ! ³¾‹  ¶   word/_rels/document.xml.rels ¢(                                                                                                                                                                                                                                                                  ¬“ÍjÃ0„ï…¾ƒØ{-;mC	‘s)\[÷d{ıCõc¤MZ¿}EJ‡Óƒ3bg¾…Õzó­; ó½5²$†¦²uoZÅöá˜'ij©¬A#zØä÷wë7T’ÂïúÁ³b¼€hXqî«µô‰Ğ„—Æ:-)H×òAVŸ²E¾HÓ%wÓÈ¯2Ù®àvõ#°bğ?Ù¶iú
+_mµ×hèF÷H6ó!SºIÀÉIBğÛ‹¨4*œõ\}³Şìu‰.l|!8[sË˜fñp”¿f6Çğ“¡±†
+Yª	ÇÙšƒxŠ	ñ…åûŸ“œ˜'~õÛò   ÿÿ PK     ! –µ­âñ  P     word/theme/theme1.xmlìYKoG¿Wêwíüˆ’Å-¢ÄPqïwÏî¬fÆ	¾Up¬T©*­z(Ro=Tm‘@ê…~š´T-•ø
+ıÏìz½cÁT¥¼óøıß±/^º3tD„¤<iyµóU‘ÄçMÂ–w³ß;·á!©p`ÆÒò&Dz—¶?üà"ŞR‰	úDná–)•nU*Ò‡e,Ïó”$°7ä"Æ
+¦"¬ß˜UêÕêz%Æ4ñP‚c`{c8¤>A}ÍÒÛ2ï2øJ”Ô>‡š5±(6ÕôCNd‡	t„YË9?î“»ÊCK-¯j>^eûb¥ bj	m‰®g>9]NŒê†N„ƒ‚°Ökl^Ø-ø S‹¸n·ÛéÖ
+~€},Ít)c½Z{Ê³Ê†‹¼;ÕfµaãKü×ğ›ív»¹iá(6ğÕõÆNİÂP6l.êßŞétÖ-¼eÃõ|ïÂæzÃÆPÄh2Z@ëx‘) CÎ®8á ß˜&ÀU)eWFŸ¨e¹ã;\ô `‚‹Mš¤dˆ}Àup<kx‹àÒN¶äË…%-I_ĞTµ¼S1ƒ¼xúã‹§ÑÉ½''÷~9¹ÿäŞÏª+8	ËTÏ¿ÿâï‡Ÿ¢¿÷üÁWn¼,ãÿé³ß~ıÒTeà³¯ıñäÑ³o>ÿó‡øÀƒ2¼Oc"ÑurŒx†9x=Š~„i™b'	%N°¦q »*²Ğ×'˜åÑ±pmb{ğ–€à^ß±>ŒÄXQğj[À=ÎY›§MWµ¬²ÆIè.ÆeÜÆG.Ù¹øvÇ)äò4-mhD,5÷„‡$!
+é=>"ÄAv›RË¯{Ô\ò¡B·)jcêtIŸ¬lš]¡1ÄeâRâmùfïjsæb¿Kl$Tf.–„Yn¼ŒÇ
+ÇNqÌÊÈkXE.%'Â·.D:$Œ£n@¤tÑÜKİ«z‘3ì{lÛH¡èÈ…¼†9/#wù¨á8uêL“¨ŒıH E1ÚçÊ©·+DÏ!8Yî[”Xá~umß¤¡¥Ò,AôÎXä}ÛêÀ1M^Ö…~|Öíà³oşñ¼“\•0ß~—áæ›n‡‹€¾ı=w“}iş¾å¾o¹ïbË]VÏ«6ÚYo5Çåé¡Øğ‹—‡”±C5aäš4]Y‚ÒAÍÄò4‚a.ÎÂ…›1\}BUtáÄÔŒ„Pæ¬C‰R.á`–¼õ¼T¶Öœ^ Õ²åµòÅ°`cf¡¹|N­i«
+[»p:aµ¸¢´šQmQZa²SšyäŞ„j@X_ûkëõL4df$Ğ~ÏLÃræ!’H#m÷¢!5ã·Ü¦/y«KÛÔlO!m• •Å5–ˆ›Fï4Qš2˜EI×í\9²Ä¡cĞªYozÈÇiËÂ!
+†q
+ü¤n@˜…IËóUnÊ+‹yŞ`wZÖªK¶D¤Bª],£ŒÊlåD,™é_o6´ÎÆ G7ZM‹µÚ¨…y”CK†Câ«%+³i¾ÇÇŠˆÃ(8F6ôÖ©
+öTÂ;Ãäš¨P³3»òó*˜ÿ}&¯ÌÒç=I—èÔÂnÆ…fVR¯˜Íéş†¦˜’?#SÊiü™¢3­kúpémy\¨ˆCJ#ê÷Œ,ĞAYh•Ó¿6k]ÉÑ¬oe<LAÁ9DĞ	
+NE‚}•Ûù
+fµ¼+æ•‘3ÊûL¡®L³ç€Ö×Õ»®í÷P4í&¹#n>hö<wÆ Ô…ú¶|²´yİãÁLPF¿ª°RÓ/½
+6O§Âk¾j³µ ®Ş\ùU›Âåé/hÜTølv¾íóˆ>bÓ%‚D<—<.Ål4 ³ÅLšf•Iø·Q³rçœ].3tvq\šsöËÅ½¹³ó‘åër9\]Y,ÑJé"cfÿ:ñÁ½¥1SÒØGîÂU³3ı¿ ødéö?   ÿÿ PK     ! AuÚ  .
+     word/settings.xmlœ–İnë6€ïì_/-ÿ$1NzØÉÖ¡İ†åœm%*Y†¤$í†½û(ÙªÛmèv™I‘EæÓç'Î&"í*ˆnÂ`BÚZ4´=®‚¯_vÓE0Q·f¢%«à™¨àóí÷ß}ºæŠhjj.Z•ózœ´îòÙLÕ'Â±ºi„äXÃ§<Î8–çnZŞaM+Ê¨~¡0Ì‚ÁXgÙæƒ‹)§µJ´1ÉÅá@k2ü8ù‘}{“RÔgNZmwœIÂ Ñªí”óÆÿ¯7€'çäòoI\8sz×(ü@ºW!›‹„g:)j¢\g.@Ú'ß8zÙûöR´®À<
+íêuäés€Ş9Pì#™ôèVË¾N†4xß[!qÅ *!	DÜBYş!Ÿ\óÈîj:ƒ™p"â°×XÀª#ŒÙ"¯Áàğš%æPNbmrÀg¦¿àj¯EJqÏÑà²>a‰kMä¾Ã5x+D«¥`N¯¿]@©K¸‰ÁÂş¸Ú÷,ZÌ!“7ãA4ÄDv–ôã‡mìî2[Î^ï	Ï¼Qnñ»ÚéÂÁ.Q¼Mú Iˆ²m¹ö’u¼-¶^RdË¥ŸìâyûH”FY\zÉ:Ê CxB!J#?É’ÒJâå²ğ‘8A»íÂGÒ…solY†¶©wŸl,"o¦ÿ|Öó¡µ×Û|e™7êÅ.İdö®ß“e9_®—>²^ÆåÜÛ&I“­—qˆÊ—lãµŸ”ó(^x3İBOÙì¼ÅQá½ím‘;Kf/µÌsÓx“nµƒ'8á½Ey%)<˜Ö<3•|ÜĞÖñŠ@¯!¯Éş\98ö@qÌØ¹öíó¼¡ª+ÉÁ®Ù–ÇÑï !½Rh)?¿ø2-ŠÈ¥8w=½JÜİµ“ˆ’d°¤­¾§ÜÉÕ¹Ú;«ºã+tn›_/ÒÓx<×\Cç æ|î±í8V—´Ó¯ûş°k&÷¦»Üu}SªÑ*`ôxÒ‘é+¾˜àö£:¢!ËPÏì®Mf =,Fr²Wz±“Å£,q²d”¥N–²ÌÉ2#;=Cß‡¾şıÒ-ü WÒü4òoDı!¨îHÙ·}(/Ñ†9 &—œ<ÁP!ÕğÇ¨£ÇOfÆ ûÌm†ŸÅY¿Ñ5Ì(wo=4Xc0·WõÆØ–ø»XÌ8ª)”ãş™Wã”¹égTÁ4é` i!ûÁ²(ÍQß5fFöò?Ë$Ûìe<£E:MÒt9]$ÙzºXÇi®‹¸Ë¿†—æşèİş  ÿÿ PK     ! ÊbéL   ä     word/webSettings.xml”ÑQKÃ0ğwÁïPò¾¦*RÖD>« Í®]X.î2ëüô†:'âË|»p¹wüWëwôÅ°8
+­ªËJ,m][õú²YÜ«B’	[ã)@« jİ]_­¦f‚şRÊ?¥ÈJm«v)ÅFk±;@#%E¹9£IùÉ£FÃûC\XÂh’ëwé¨—Uu§N_¢Ğ08d!ÍóšÁg‘‚ì\”omºD›ˆ·‘É‚H¾ı—‡Æ…3SßüĞY&¡!•ù˜ÓF3•Çëj®Ğÿ ·ÿ–g mó4bÓûAŞ¤È˜êr“C÷â¦I€u·Ò¿²é>  ÿÿ PK     ! ¾0J°Ö  ‹s     word/styles.xmlÔ]sÛº†ï;ÓÿÀÑU{‘øÛ=Ç9c;víiâøDNs‘…c’`ùÇıõ@R‚´Å·é•-QûÄ»/ˆåço¿ÿJâà'Ï!ÓóÉŞûİIÀÓPF"}:Ÿ|¼y÷a%K#Ë”ŸO^y1ùıã_ÿòÛËYQ¾Æ¼ -Î’ğ|²(Ëìlg§<aÅ{™ñT-œË<a¥ú˜?í$,®²w¡L2VŠ™ˆEùº³¿»{<i0ùŠœÏEÈ?É°JxZšøœÇŠ(Ób!²¢¥½¡½È<Êrò¢PÄ5/a"]bö(a.9/ß«iZdP*|o×ü—Ä+À°¿$áÙİS*s6‹Uï«–
+6ù¨º?’á'>gU\úcş7›OæÏLË"x9cE(Ä£Z³‚$Bñn/ÒBLÔÎŠò¢¬sáBÿÓ¹$,JëëK‰É^cñµğ'‹Ï'ûûí7WºkßÅ,}j¿ãé»ïS»%ÖW3Å=Ÿ°üİôBî4Vÿµ67ÛüdVœ±P˜õ°yÉUf)a54:‘÷OÛß*İ·¬*e³¨ÿ.±; ÇUÂ©ô›Ö.PKùü³Ÿy4-Õ‚ó‰Y—úòûİC.d®2ı|rzÚ|9å‰¸QÄSë‡éBDüÇ‚§ß­¾ÿãÆdkóE(«Tıp²g² .¢ë_!Ïtî«¥)ÓšÜë€Xÿº«•›ğ·°½F‰®øgz ö6¦ù(Ä¾(¬­ífVÛn~…ZÑÁ[­èğ­VtôV+2Fx‹¼ÕŠ>¼ÕŠæ¹"‘FüWmD¸@İÆq¸Íq˜Íqx	ÍqXÍq8Íq$:šãÈc4Ç‘¦N)CWZÉ~àÈö~îö}„wû.Á»}àÇİ>àûq·ï~ÜíÃ¹wûèíÇİ>Xã¹õT+¸S6KËÑ.›KY¦²äAÉ§±T±LUDÃÓ;=“l$¦ÙšñhZÈÌçíbLê¿?/u!Èy0OU®Šé±çéO«²6`Q¤x„Àœ—UîèŸœÎùœç<9ebÓAu%¤U2#ÈÍŒ=‘±xw_K$–	­êç…6‰ Hê„…¹ß4ÉÈÆ‡Ï¢ßW\VqÌ‰X÷4)fXãkƒ_ÌøÊÀ`Æ–fT]ÔĞˆzª¡uXC#ê·:?©ú­¡õ[C#ê·†6¾ßE›!Şuì?vwK}{t;¦â)ej0~wÓ3XÎr–-}Tºko3v=—2zû´Í#¡^hª‰¾É™+Õ"­Æ÷ğÊmK‘ß–<"Ç-yã=÷EÍ›õŒí–¦À™V³²ÓÅ†4ÈÅSWõw¼ıX9>ÃV¸yAfƒn,Aßëù­–“b(\µr|ÃV¬ñ¶Ú•H›× 	ZËğ¹g\F n_3«:íy4éFÆ±|áqZæ²Î5ÛòûF’A–¿N²+„)ÖÃ÷ıí)ñàËFoĞCÌDJ£Ûõ»„‰8 ›RÜ>~ù<ÊL×ºch€—²,eBÆlşíŸı¦ª*N_‰¶ö‚èx‘]	‚LM’IÍ;E*Hö¡†÷Oş:“,hh9¯¯B)9qÊ’¬txK‹/jü!˜Ş¿X.ô"*S=’À¬ãˆE5û“‡ã‡º{*úZ•æ€¤™êšh:ÜøiÂnüÁ¨©v:	6v7~c×pT{³¢ÎsªŞ<ªÍmyÔÛ;¾økx2–ù¼Šé:°’õ`$ëBWIZPn±án°áQo/aÊÁ1:ÃûG."21ŒJ	£’ÁÀ¨400RÆ_²cÁÆ_·cÁÆ_¼SÃˆ¦ Œ*ÏHwÿD§},UUUU|
+ø|®&Át»I•s’nG“–<ÉdÎòW"äuÌŸÁÒšöË¹¾=A¦õUİH}Œ:&œl×8*‘ğYÓ4‹²]GDYKItlmµÃ1‘ÖÃ£Ó­aæÖÑMxˆYÈ2xîØ&w¬ª—§õ}›Í7ÍtØó³xZ”Át±<Úocw·F¶ûZØövõùq{ƒKWØ‰*i
+ï®8>l2z-øp{ğj&±y40®óx{äj–¼y20®óÃÀHãÓµÈ>?|bùsg"œôåÏ²Æs$ßI_-ƒ;WÛ—HËÈ®<éË¢5«a¨Ï@u†yÆ?Ì<îxŒ‹ÜŒÜ”Á¾r#úöÿzÏ4Íú–—Sl®îÀL¢œT²>n¿vÂiø]^wjâ”<èä?qµ6Ê¸ûqğpãFwÜˆÁ1h$r†£†$7eğØäF¤Üôh÷¸Ñ
+ÆãF+ï3ZAŠÏh5bàF¸h£BÚ¨#f
+nÊ¨ ÜË¨‚6*D 
+h£Â	Î¨0gTïcTHñ1*¤ 
+h£BÚ¨6*D ê9·w†{RĞF…´Q!mT3_aT3*Œ÷1*¤øRĞF…´Q!mTˆ@"ĞF…”QA¸—Q!mTˆ@"ĞF­ï=ô7*ŒÇÆûR|Œ
+)h£BÚ¨6*D 
+h£BÊ¨ ÜË¨‚6*D 
+h£š“…#Œ
+ãqF…ñ>F…£B
+Ú¨6*D 
+h£BÚ¨2*÷2*¤ 
+h£BD_~6§(]—Ùïáz:¯Ø~êªiÔ7ûŞnu0Õ¶ÊÍ~/Â¥”ÏAçˆ¦Ş³XHsˆÚqZİæšK"P'>¿^õßácÓG>…©¹Âœ3ğÃ¡‘à˜Êa_ÊÛ‘ È;ìËt;Ì:ûF_;ìû]ãËö¢µ;Á}ÃŒ¼çï­­pØÅ}c´{¸od¶a÷ÇVàQ çÍè£ıt¼¼¾úÒÑ"œ¸	}i	µj‡chŒ¡¢¹	CÕs†Êè& ôtbğÂºQh…İ(?©¡Í°RûÕMÀJ	^RŒ¿Ôå-5DùIF¬Ô€•Úpv¼¤©!Ê[jˆò“îÊ°RCVjHÀJ=r‡ìÄøKQŞRC”ŸÔpr‡•°RCVjHğ’`ü¥†(o©!ÊOjP%£¥†¬Ô€•¼¤©!Ê[jˆê“ÚEY“¥°›„Y¸²ˆœ­@jÉŠö¬–,‚gµµj5ÇUK¶hnÂPõÜ„¡2º	(=¼°nZa7ÊOj\µÔ%µ¿Qİ¬Ô¸jÉ)5®Zê•W-õJ«–ÜRãª¥.©qÕR—Ôşƒ³›à%5®Zê•W-õJ«–ÜRãª¥.©qÕR—Ô¸j©Kê‘;d'Æ_j\µÔ+5®ZrK«–º¤ÆUK]Rãª¥.©qÕ’Sj\µÔ+5®Zê•W-¹¥ÆUK]Rãª¥.©qÕR—Ô¸jÉ)5®Zê•W-õJí¨–v^ÖŞÈ¤ÙæeêÇåkÆõC¹­f¢ú¡¤ÍI@óÃ»hùæ$¬[4ï¨j¾6nNšÿóBUuÍovwO÷®›Ókí;¨ª,ÓOÙº¨Jyûš-xZ˜ÅàİTö›©—ºßLåx½×ùäQ$¼îùKğM&ÌÜR´z©VÇBóz¯Î%a¿®n¿Í«Í†úm^«Uu½°Ët1%\(UÂæ9SQšÈ.ox2İ”Èñ”YÓÀU²´¿n’ouÒ¸şİÚ	âºıv—:9{Úl’·7›êüv5ğ´1ì¶ªöÌâ:Ô?w©NÇ—&ê–F¿XRË¯xaõ¯eæşiÌçe½to×<^`cù¬~R3>7Cª°³Ş˜úcÔÓoÎõ;Í«Çî6ŒíiwÛÖ–ekô£4ÍİĞ›íY=§¸îK¦ø_õØ†ı`J;J])Ã4¼mğù3l+½ö2ĞaU(™ÍxºÙ×kÍqna°jíÆfvzÚ¹ÑÛ6øÿw<lÿ+>ş  ÿÿ PK     ! ˆÃÅ~  é   docProps/core.xml ¢(                                                                                                                                                                                                                                                                  |’]OÂ0†ïMüKïGÛ¡ˆË‰®01‚ñ®¶¨lmÓ'ÿŞnƒá1ÙÅùxÏÓ³·Í¦ße}uR«	¢‚"P\©6´\Ìâ1ŠœgJ°B+˜ 84Í¯¯2nR®-¼XmÀz	.
+$åRn&hë½I1v|%sƒ P¡¹Ö¶d>¤vƒã;¶œ2Â%x&˜g¸Æ¦#¢#Rğiö¶h ‚c( å¦ŠÏZ¶tšÎ/e)ıÁÀEé©Ù©¿ì„UUªa#ûSüö<m~5–ªöŠÊ3ÁS/}y†ÏaˆÜşã¸oË]bnymó¹f7İS¥öz‡J[áÂ\/2[i|¸Á–Ú+uÁœWº– ù* +-Ø†ö§_Xø’õ“ÈéM#éòìhp»ˆ(“¶6:«áãÓb†ò„Ğû˜’xHdœÖy¯÷ëÍŸåqƒ‰	I'£¥·w}â	ĞZÔœù   ÿÿ PK     ! ¢ÿBœs  ¯     word/numbering.xmlì–]oÚ0†ï'í?D–*mX…¢Ò^¬êÔiš&©×&1`Õ_²PşıN;mzYnœøœ÷9'ç%†«›'Î¢ŠhC¥˜¡t˜ ˆˆ\T¬fèÏün0E‘±X˜IAfhKº¹şøáj“‰’/ˆ†ÄÂd•ÏĞÚZ•Å±É×„c3ä4×ÒÈ¥æ’Çr¹¤9‰7Rñ(Iw¥´Ì‰1ÀùŠE…ò8~H“Š.¥æØÂ­^ÅëÇR€®°¥Ê¨İ;¹9C¥™GÚ†jIÖ4ä— ĞçÔm$·2/9ÖUŒ5aĞƒfMU÷¯¥Ap ÕsQqò6*ôóàVã,ğœö‹FÄYÓùóÄ49Ã‘Ñ*Îia¿fè„c*ºÂ¯ÍÎpÓ//Œş¨U?s¾iYªFûÑîÅcËª_í°¼É»fú5ó{¼<ÏîWBj¼`ĞXÁÔ£úk®áÈÁc5ÎíÏ’G{w÷Å%.EZ@¬ÂvšOŠâ:ÂKféR6ß*rêâŒ¸í&ÍrÅæ­ìáa
+e}€Uµ‚Âº€#SÛä%¿ãífArÊ±¯	Ê9yjcé°İÿ‡]F–¶ÙV¿´ëà×5\+	v¤É4©óã.“Šz65È‡ánÅÊöãËîø±+ïÖAÿ×…ô”£¾.xÀ¡>ğîBçÂè”ã¾.xÀ¡>ğîBçÂø”“¾.xÀ¡>ğÖ.|ºH?¿…“É³6ÔáWÙ ÜøÅî´çE;>GdÍ;sTææuBÖ˜|Tæ¦²ƒ´NæŞ¤ kÖæöõ_   ÿÿ PK     ! Ph-¿  ç     word/fontTable.xml¼’ßnÛ ‡ï+í,îcÇI[«N¥uÔ›^Tİ‚c4şX/o¿8î¤¨[³‹Ù‚ßøÄıÃO­²ƒp ­iH1£$†Û­4»†|[_ß’<3[¦¬9
+ «/W÷CİZã!ÃõjÍÒyß×y¼šÁÌöÂ`±µN3C·Ë5s?öı5·ºg^n¤’ş˜—”.ÉˆqŸ¡Ø¶•\|³|¯…ñq}î„B¢5ĞÉN´á3´Áºmï, xg­O3i&LQ´äÎ‚mı/3(¢pyAcO«wÀâ2@94¯ŸwÆ:¶Q(O’!Œ¬FûÙP¦±ğÈ”Ü8=3DµS¡%]Ó¶á¯è<´$yÇˆ IiŠ[¦¥:R$@*ôÒóî”˜“áP©r‡…=lhC*JË§õš¤¤ÀÓQLª›¯cR†½âw7&ó)¡!á‘‡EâğÈ™æày2pfâMjÙ‹²W«™ùÀHI—hb>‚™ùEF\ä^d$ÜÿÌÈÍíâ¿ydŸûÀD0L#—½3A—¿›¨Êğ6¦$˜(ßïıgw31v`õ  ÿÿ PK     ! :£JV{  Ï   docProps/app.xml ¢(                                                                                                                                                                                                                                                                  œRMOÃ0½#ñªŞ·”¦¼ ´	qàKZ7ÎQâ¶i%±KY)âFNö³ıòü¸şhMö!jgWùÙ´È3´Ò)mëU¾+o'Ë<‹IX%Œ³¸Êók~zÏÁyIcÌˆÂÆUŞ¤ä¯‹²ÁVÄ)•-U*Z‘(5sU¥%nœ|kÑ&6+ŠÃ„V¡šø0ï¯ŞÓI•“¾¸/ø8”Øz#òÇnÒL•K-°…Ò%aJİ"Ÿ/	2x5F>Öğâ‚Š|Ñuõ!¬„Ld!Ÿ/æ—ÀF Üxo´‰ÜåZ]•²§/ÉYG lÜ´Æå[ĞéÀ`ãîµ%s‚ûˆ´Qá›È—À!ƒ­×ä ¯„‰ì€µk½°ÄÇ†ˆø^ãÎ—nÓ™ñ=ò­ù¢S³õB’„óÙâ×Â£l	EE îèY‚é. Y[£:öü-tîûÿÉÏ.¦/Ï->|ş	  ÿÿ PK   OpZRÛ7¡'  M5    word/document.xmlíÙnâJö}¤ù‹‘FİR Û¬¡o2bKwÂMnDÈ´îS«À\Á›Êå$Ü§ù‡ùÃù’©2†kÀhç!€—ªSËÙOóÛ¿ŞLCzÁÔ%¶u‘QrrFÂÖÀÖˆ5¼È<ö®²ÕŒä2diÈ°-|‘c7ó¯Ë¿ÿí·×šf<[LâMXníÕ\dtÆœZ>ïtl"7g’µ]û‰å¶™·ŸÈ ç_mªåUY‘ıoµØuyMd½ 74g.·f;Øâ7Ÿlj"ÆÒaŞDtä9YŞºƒéƒ°1o[.O›±/2µjAÙ@â•Ú àcúİ¦ßÉ+­`üóÛruâüFØÖøM}ÚÈË¦A¼˜Ff¶J1Ú´(zå?Ü|mò’iL ßÜ¢"o±"¢‰ÙÛ€0ßçëgÇ¡¦æİä*¥İPp†Ñç+µ=çgk$Zk×ÖhÖ–ÀìÚ
+ùıĞÜhÀ<èÈáhj×CË¦¨opˆø’I|Ö%±­3—œâômm,>éµÆ)–Ö½ÈpXÎÕB»˜™^já'äLÜQÕr±ÕŞ¹÷°ßÈ=Ï~ÿ™Ç=L3yq•Nnöıî_ÓGÔ¢¸îçgĞ¥w,ûÚöÓÊ÷_k²†üF.«»]d°•}|xß6ošØåo/5ŠL"ÚEæÇ›Ìÿ~¸Š¬–Q‹9rl—¢SC}×6<†¿ø‰Õä/¿±,2ÈĞª‰+_8¥+ëß-””\©äÌ.2Û©e5Wæ—^‰ÆôZUÉ©ü‡ÉPg5µ’«ˆÇÿÊKÃo5µ¤”Ë²Z­f€¢§¾ı6…Ètí¬%:®×ş1¸{ë¿5m>Ûûh9ï©¸Ø®¨M¹°jç_³ÆÁŒş\¥š	V¦éÎ_[±¶+A	Ù,ûåU÷Vüf“«‹ÛgÇÖÖ\Ä^ ØÅôg.¥ÿıç¿Òb'qã¾ûø8’CöèG Èñá²*uñKÒçäyªùÿçÈB~FXüï‚
+N%ƒ…7·æ[ÑŠøP°V±©uïøøİîŞÔïn®ëwRG|•ïzé{½Ó{”zín¯Í¯XÉcøjD¾³sµµÈ,@¯48SlfvšbYŞÔ¢|U¨´
+»µ¨l ¿¿ï|ï-ÒDG2m*@cc‡OŠë`Ãx`ˆ²`1vÛV\ÙÌİv®¶ê¥miaúÈ_s!S•“Ùœy@­¼C.šñuÙïDôUæå=¬ÙŞ
+‰4ÔÂ³Ë>¦¾… ÄŠnÉ5·…„ƒ1DVŒph$ô¤ W¤pF–Rd.ƒI,#µÚ@Mí'‚Ë¹¬Ôvhôr„z3%9®‰ö¸x2é|‚zBµâÄH)È¢)oEßˆ¦•ğPÉ…İpwÈ…hBN×ÀSÎ}/wë$N¢Ğ±c|N¥+4`6Ÿ……MC2O­tdˆx	@Ø!¯hD ØÖÅ-¿ò)aqNÈÒßÎ°ÍÓÓf]n•ÎßK§Û°é”B^ù‚2›¸)î]dúh0RÛ³4eQf«¯’\ùTxºKbdé¡‰Æ3ê#«pq‹,4ÄTúÖmE½8÷A£ÃïYÏb 0´X—($|£¸ğe?+¤Ä°ÀD$(¥¢¬7'(á“M’ìbK\aÍÓ¼QÜ*ÎñÎĞYÈ„D…Ø5¯ƒ0¨>t $ç›œÄ	H‘$İÙ¹’,……ª… ÌÍ­=´ãÜ›RÇÌ)åĞ“ÒAÑ0o.N>¹®hœôâLG°`¹˜ãğ³Ç¬1‚ ¹¸ï±ÃÂÁ@C” R¶°óŠrùªR\´wÏÙ¯¿Õ;Ò}»Û«ßÖ¥O×Ÿdá,JõrµÙˆê•^²f+ËN4UÙà×øÀ‚£æ¢R„åuÙÚ¶©˜A˜ÎÑem+wéVmî¸ÉÅ8ªW¥FYÍDZ~_èğJ¸IÅ¤mp`2¥Wr±yÕˆİİj2×F[D^÷õÆˆHQ)¯J‘¢g:,RD!øI¹ßuzØyØÑ>‡ÑmY‘WÑ1úÁ³8¯•2òÎ”‚tÃUTI9¯Vƒİqâp JRË.G†PDt˜iÇ6MË,î£BíØÜ/.\Q•Š¢G[¥Z9—eåpâõK„ùEŞ€æ[Ä=,¾Ä¥,Å=5®Œš;»<öJs÷ÃG#’5ø¿]bš¢àEH:"Ëj³\…¨Jy!z@-È›CŞv /ûßËõ0fáÜÊwhˆ¸ÂÖCf_˜©®ÿÍ<º`ZÙ~ÃEe™Ûpj¹z°ı ÎÔT¼{PÆúæ’!îs ï¾qPpwô8(¸a=Û:Œü  k„’İŞÙÅ–€:aÃú6ÖÉpà-Æqà-ÆqäõlôftÚ­GáË¸şœ;¨7£Z•m9^møçá¾Íô%9#ŒL‚n®#JN<‚sixNwåš«»Òás4ˆô&?»ãÀeEúcÄl.µHK'O>š‚%¯&ŒØ·Eòz©8ßSË—ÆÅ!–ÆJ`˜ØrB:‚£sé3X:–Ãƒñ˜wx0z\ÃH4óñ®pŒ°?!@îìãæ
+¿.ñâm”2 æÑ_ ˆ+®htÎŸÉ(Ö°·ƒœF\yt}ªıì’!`. &‘Óó$#îrˆYÔs‘ÑTúakv€røô'#˜‡yüZZõ;®øIêw{BømZUÕzõ<4–gËj¼Sh¿w­Í²‰àÍ^Xüfâ—rãkA„y\dÁç™7<è¨ û2!iÂˆÅ)0"Š/Æ‚Ø/1Ÿ»İ(¾Ä_êÅ‚¬62'©²Ì´Üª”Ú¥ÀN.’Ç¹ÑÌäïÛKÄ°Ö¤ø5\(ß¬Ò ™‹Qv}Û‰4 ş˜yÛ"UoÆ¶ÉùñÕn ÁhüôÙ¶o¬<¹jTj©Pm76•Kœ-/O|EÏ¤Ÿ2D€Šº‰­16°‹ÈI
+	Ñ˜¡¯€&`AÃ°Äğ%d2ÊŠ!Ê¥„ó(”	˜C.2á€pöréÀ0>Çkä4±ÂÓ×C$uü\“¨ñ:¢15“dD@œkFêAä¯&615„&—­m`³»í®Q¬T+2ds a¢&æûX³Õc317ÚõîİŸuéñ¾şÍ757ëİ:Ç¢ÛFıOşºÁ9a¼Ùh<:±†µ@S^ÂRy‘\@¸OÌ«sK,.›¡£[¨ıB,—ÀÙ/hŒè†NÉr lÜ‘N øëû^¬é¤B§“­Ç.­¥ërBäFè³AúqÆØ„F6ÑApvRÏEúa½[Fûìn”1Š†{ÔÁ¦Ï±SsÜŞ ì`Ç†g‚H:ëA˜×Ó×²³:ZRöcI)›%E[~u¤ïõ›ëÆÉYN¶v¤©Ğiâ¨­	Ág„ãöÖ„/H³‡‚G0b1oÑ…ğ’¼8= "Fƒ‹  Ù ú'ªb£ÕŞJÊ©Å7…š’R=}ƒ~íR˜ÍNÒÁ1QBIÔ`€a)åš¹ƒÒC‰³…!BµÈ“ù´ï <@r˜ØãH‡Œ)‚×ä Ã=^#DšëD,jÑ<¶şÄº3ÏÂ«×:ÖWK½!(ÕTƒ³“p]¾©„6+¤$–²C•3VZä3@¢ÇZ·1¢!´îhuÍ}X¢5.ı).‘ßÖ<3àóİ<ƒäxØ" Òˆ	şîzö¸‰<ëÂˆ’¼ñ/ÌYÍÚØ0BN)CÜX=a÷3áÿ¸£7 é“ìß`-'£i¦âÚ1ù"3)„[(±NêñIØõ{v¬âÎIÅ›\‚C8T­{}Ê±jùx¡œ2çÿK[2ù
+ØP|s" š"RSÄ~&’;9ü@Bİ
+ï˜ÉN×(eùĞ²¶¥¦‡ãˆJ| ¢+›È ÅÈ¶•ùÄ—hÄ‰=Nş}FµubÂÀƒŞ½·×ó‹û8–ö–ö¶ÇŞTµ\lµC÷6^Ó²ïÎúè)d[şF.«»]d°•}|˜/Ólğ›]N’1ÅÚ=âÅh4±’Çé—Å&‰´Ñ?ŞDÇ®"«•Œä²±!íFl«†ú®mxY§jò†ßXdhùy¨¾˜ˆ‰•õï
+ÕœZrf™íÔ²ç¹2¿òJ4¦×ªjNÜÖ1ê¬¦Vı_e	‡ó­¦–”rY)(jF€'úéÛoSxL×ÎZ¢ëàzís`ûë­ÿÖäl[l»#ÎíŠÚ”¡7ÊRo¥º\^zrmÅYÜ• „lVPé«îí†Òò;¶¶†ıï?ÿı PhôqÜwGÒcÈı9¾!\V†vÍuc~IzÆs²¼BÜÊ/µüŒ0úßŸ<J© v”jvˆ#q‰q‡#Æ–‡Á·m:©/P÷ıë4¶Z\ >›Äb êškÂqL(1‘–Ø§Fn-¡/”øw ôc„ 0d(Aƒ@4yJ)’j9f·êY¤	Ic©@Æ6Å|,QÄ'ºß·ğy‚J&qbùé¸#9Äæâêä‰…§Ê¶¨ùá´˜›02Œû§<s„ÄzˆB.1SQ>‹˜#RÁS.Í¸VÈ…°Q8ú
+Ó¾×XyŞ©oPJ÷ŸÅ°+…óò9äüß„‰æÿş°5;«xlù¿oêw_;ué{½Ó{üUSÒä{Ñêúˆ\–˜ú5^Ã¦¦%ÍÄLkğ@Ôq9*!”GzE£$}'ô=ùm¶õV#³y”rÒª’bÉœÏÆT'Ä±¸ÄËöÌ-C[VäÆÕ¦eé³9a“TYİÁÕd¶} „é¤…´án“‚"İ"Š™Ø$ÊJ”…t¶)Ê~­Œë*«_ÖàlÛ"Àl@H•9Í³:ö3—Å$èÒb^œ±J›TÆ<ÜÉËĞ‘d}â	œJÅ«Ä¶iİHéaBúrZaµÁ¼Ñ¾Z¼Çjûú¤|Î¥BÏÆœ$èJí jÚº$RÌz–£*”(Ïİ“u'UĞ3 P|ì6WEúÚ´§¨>ôl…±õW®¦~ú)ÓÕh>-3ïÙ#'W/e"©Ü·»½ú­U>Ÿº‰¢®!k!!æŠEéşs:ÅA7† #´O0¤g€84&Œ“ªÈ@fš~`rD0¹x¡ÔJO¦àiä9ã>‚qô}ê·Á’Ó$ëË¬ĞD.„¸%ÇOÎey	,ûdb:Äôó©Ç.@IŠôœlA•³eóø3ƒ@©
+2š$±AÍ># ¢ŸÈudC¨Äà(7ú"5ˆ¼Oœõ@Èj,’Èƒ`ƒÒ6?éiÌŞşE?ğ±ÊvÁü|CF6tğ‘¦¼6Ÿ¦4‚‘/5ê%+ÿÂ5ô4"‚{=j-¢Çr`Ì(»@rÕ%‚ã	ÏïM†ÓI™måÄ2ƒÈ‘©¨(±ßĞ;‚°‹-Ê$#Ä¤˜èxÌZƒ
+Ã¥!æ—¹<½ ”Ğä[ó-DĞ|Ü¹[› ^ãr8 $-s±œ>#×AÂ¨­ƒ€CrÄ‚Ğ)Óö\ÄšAÉ~#;2."¸¦eÿ¯·IÖ1¥¬Û­@XÊoôä/<š&ŠHŸ[~n-†Ş G>t¶1)G¹R¬*…°¹[ oœË¥…ÍÅ²w“ìôêÒ)Æ#[Ô^îöñ÷ëºÔ¹»îõ®ï¾JWõfïîŸĞ†‘‚‚p” È­rûªµşh??_nPU–ËN®…I¹ºÔ‘7mÓ%ÖĞÀ‹eoñø•¼¢P1";ô§´¼Óğ<ßˆ”R¶R’K­ó²À&ş²Ï—w½´~Yøß§âQYm—Ú™H›ÚOŸã9”ˆäfË.­à‰ÏÔmf@ÜrålÈ½oİÖJ(ßMpª}¥½m³³¶vØ=±¸“Ş&Ÿs0Yí£¶Şs†2¬¼ƒ,fÓ°– o p¡E,z˜S^ †ÚNÌç“ş‰LçKèI¡ÈrMÂwÿnejÄ=¿‘.ul†¤Àú"5E,5\š½ÜÙ¦`Ñya3©tŸy@­¼[>n7øœ.”ˆèo9¶{‘)•‹r°j“G1'	±2º¹Y>?o¯j%¸3Ñ)ğ€İÓõï=ğûâj£È¨ædI†B5y½È(ªÊ§×ù÷ê,¸Êr-DìxÛá×•’ê7F†:ÉşÍ˜mN"²fáYÓ›:F¦³›O¶ÍŞızÌÿô6°¡ø3B³_)ñC¿ˆ…ï	p åé.™ŒÛÿÚ·µ±ÿ…¿â™Øb—ÿPK-      ! 2‘oWf  ¥                   [Content_Types].xmlPK-      ! ‘·ï   N               Ÿ  _rels/.relsPK-      ! ³¾‹  ¶               ¿  word/_rels/document.xml.relsPK-      ! –µ­âñ  P               	  word/theme/theme1.xmlPK-      ! AuÚ  .
+               *  word/settings.xmlPK-      ! ÊbéL   ä               3  word/webSettings.xmlPK-      ! ¾0J°Ö  ‹s               e  word/styles.xmlPK-      ! ˆÃÅ~  é               h   docProps/core.xmlPK-      ! ¢ÿBœs  ¯               #  word/numbering.xmlPK-      ! Ph-¿  ç               À%  word/fontTable.xmlPK-      ! :£JV{  Ï               ¯'  docProps/app.xmlPK?   OpZRÛ7¡'  M5            ¶`*  word/document.xmlPK        ¦=    

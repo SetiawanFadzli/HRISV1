@@ -1,0 +1,7 @@
+everyone, 2021-03-02, 09:07:41, Master Personal Employee, Update, 10000030
+auto, 2021-03-02, 14:08:37, Insert Personal Shift Change, Add, No letter=>20210302140835
+auto, 2021-03-02, 14:20:23, Insert Personal Shift Change, Add, No letter=>20210302142022
+auto, 2021-03-02, 14:39:24, Insert Personal Shift Change, Add, No letter=>20210302143923
+dodi, 2021-03-02, 14:41:01, Table Shift, Setting, dodi
+auto, 2021-03-02, 14:41:19, Update Personal Shift Change, Update, No letter=>20210302144119
+dodi, 2021-03-02, 14:45:58, , Add, 21000257

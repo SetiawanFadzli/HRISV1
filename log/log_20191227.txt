@@ -1,0 +1,29 @@
+dodi, 2019-12-27, 11:22:15, Master Employee, Update, 31001016
+dodi, 2019-12-27, 11:22:15, Change ID, Update, 31001016 To 31001016
+toto, 2019-12-27, 15:36:16, Periode Payroll, Payroll, toto
+dodi, 2019-12-27, 15:44:09, Master Employee, Update, 31001048
+dodi, 2019-12-27, 15:44:09, Change ID, Update, 31001048 To 31001048
+admin, 2019-12-27, 15:46:57, Master Employee, Update, 31001048
+admin, 2019-12-27, 15:46:57, Change ID, Update, 31001048 To 31001048
+admin, 2019-12-27, 15:49:37, Master Employee, Update, 31001048
+admin, 2019-12-27, 15:49:37, Change ID, Update, 31001048 To 31001048
+toto, 2019-12-27, 16:12:10, Meal Allowance, Update, Staff
+toto, 2019-12-27, 16:12:28, Meal Allowance, Update, Staff
+toto, 2019-12-27, 16:12:45, Meal Allowance, Update, Operator
+toto, 2019-12-27, 16:13:04, Meal Allowance, Add, TesMeal
+toto, 2019-12-27, 16:13:31, Meal Allowance, Add, TesMeal
+toto, 2019-12-27, 16:13:46, Meal Allowance, Delete, TesMeal
+toto, 2019-12-27, 16:14:33, Table Other Allowance, Update, Tes => Tes
+toto, 2019-12-27, 16:16:46, Meal Allowance, Update, Operator
+toto, 2019-12-27, 16:16:59, Meal Allowance, Add, Operator
+dodi, 2019-12-27, 16:17:46, Attendance Shift Change, Add, 201912271617461
+dodi, 2019-12-27, 16:18:10, Attendance Shift Change, Add, 20191227161810
+toto, 2019-12-27, 16:19:17, Table Other Allowance, Update, Operator => Operator
+toto, 2019-12-27, 16:19:43, Table Transport Allowance, Update, SPSI => 
+sri, 2019-12-27, 16:21:48, Attendance Shift Change, Add, 20191227162148
+sri, 2019-12-27, 16:22:31, Attendance Shift Change, Add, 20191227162231
+sri, 2019-12-27, 16:35:45, Attendance Shift Change, Add, 20191227163545
+toto, 2019-12-27, 16:45:44, , Add, 201912271645449
+toto, 2019-12-27, 16:52:03, , Add, 201912271652030
+sri, 2019-12-27, 16:54:24, Attendance Shift Change, Add, 20191227165424
+sri, 2019-12-27, 16:56:26, Attendance Shift Change, Add, 20191227165626

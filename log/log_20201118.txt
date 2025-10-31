@@ -1,0 +1,117 @@
+auto, 2020-11-18, 08:09:51, Attendance Late Permit, Add, 21000057
+auto, 2020-11-18, 08:10:35, Attendance Late Permit, Delete, 31000229
+auto, 2020-11-18, 08:19:20, Attendance Late Permit, Add, 31000229
+auto, 2020-11-18, 08:19:32, Attendance Late Permit, Delete, 21000057
+auto, 2020-11-18, 08:32:24, Attendance Late Permit, Add, 21000057
+auto, 2020-11-18, 08:34:45, Attendance Late Permit, Delete, 21000057
+auto, 2020-11-18, 08:39:18, Approve Request Leave Permit, Add, 21000057 | 2020-10-30
+admin, 2020-11-18, 09:50:08, Table Number Contract, Delete, 414
+admin, 2020-11-18, 09:50:08, Table Number Contract, Delete, 
+admin, 2020-11-18, 10:03:28, Table Last Number Contract, Update,  => 1
+admin, 2020-11-18, 10:07:56, Table Number Memorandum, Delete, 1
+admin, 2020-11-18, 10:07:56, Table Number Memorandum, Delete, 
+auto, 2020-11-18, 10:36:28, Insert Personal Shift Change, Add, No letter=>20201118103627
+auto, 2020-11-18, 10:37:29, Insert Personal Shift Change, Add, No letter=>20201118103728
+auto, 2020-11-18, 10:38:11, Insert Personal Shift Change, Add, No letter=>20201118103809
+auto, 2020-11-18, 10:38:56, Insert Personal Shift Change, Add, No letter=>20201118103855
+auto, 2020-11-18, 10:53:02, Attendance Shift Change, Add, 21000057
+auto, 2020-11-18, 10:55:41, Update Personal Shift Change, Update, No letter=>20201118105539
+auto, 2020-11-18, 10:56:41, Update Personal Shift Change, Update, No letter=>20201118105640
+auto, 2020-11-18, 10:57:52, Update Personal Shift Change, Update, No letter=>20201118105750
+auto, 2020-11-18, 10:59:52, Update Personal Shift Change, Update, No letter=>20201118105951
+auto, 2020-11-18, 11:00:42, Update Personal Shift Change, Update, No letter=>20201118110041
+auto, 2020-11-18, 11:02:04, Update Personal Shift Change, Update, No letter=>20201118110203
+auto, 2020-11-18, 11:08:05, Attendance Shift Change, Add, 21000057
+auto, 2020-11-18, 11:12:52, Attendance Shift Change, Add, 21000057
+auto, 2020-11-18, 11:13:03, Attendance Shift Change, Add, 21000057
+auto, 2020-11-18, 11:13:10, Attendance Shift Change, Add, 21000057
+auto, 2020-11-18, 11:13:33, Attendance Shift Change, Add, 21000057
+admin, 2020-11-18, 13:15:21, Table Education, Delete, D1
+admin, 2020-11-18, 13:15:21, Table Education, Delete, D2
+admin, 2020-11-18, 13:15:21, Table Education, Delete, 
+admin, 2020-11-18, 13:15:58, Table Education, Delete, D3
+admin, 2020-11-18, 13:15:58, Table Education, Delete, MAN
+admin, 2020-11-18, 13:15:58, Table Education, Delete, 
+auto, 2020-11-18, 13:24:56, Request Overtime Permit, Add, 21000057 | 2020-10-16
+auto, 2020-11-18, 13:32:46, Request Overtime Permit, Add, 71001548 | 2020-10-16
+auto, 2020-11-18, 13:36:04, Request Overtime Permit, Add, 71001548 | 2020-10-16
+auto, 2020-11-18, 13:37:15, Request Overtime Permit, Add, 71001548 | 2020-10-16
+auto, 2020-11-18, 13:41:54, Request Overtime Permit, Add, 71001548 | 2020-10-29
+auto, 2020-11-18, 13:43:47, Request Overtime Permit, Add, 71001548 | 2020-10-29
+auto, 2020-11-18, 13:44:40, Request Overtime Permit, Add, 71001548 | 2020-10-29
+auto, 2020-11-18, 13:45:13, Update Personal Shift Change, Update, No letter=>20201118134508
+auto, 2020-11-18, 13:45:46, Update Personal Shift Change, Update, No letter=>20201118134541
+auto, 2020-11-18, 13:48:04, Update Personal Shift Change, Update, No letter=>20201118134759
+auto, 2020-11-18, 13:48:45, Update Personal Shift Change, Update, No letter=>20201118134840
+auto, 2020-11-18, 13:51:12, Request Overtime Permit, Add, 71001548 | 2020-10-29
+auto, 2020-11-18, 13:52:21, Request Overtime Permit, Add, 71001548 | 2020-10-29
+auto, 2020-11-18, 14:03:42, Approve Request Leave Permit, Add, 71001548 | 2020-10-26
+auto, 2020-11-18, 14:06:05, Approve Request Leave Permit, Add, 71001548 | 2020-10-27
+auto, 2020-11-18, 14:08:18, Approve Request Leave Permit, Add, 71001548 | 2020-11-02
+auto, 2020-11-18, 14:11:04, Approve Request Leave Permit, Add, 71001548 | 2020-11-03
+auto, 2020-11-18, 14:14:03, Approve Request Leave Permit, Add, 71001548 | 2020-11-04
+auto, 2020-11-18, 14:15:36, Approve Request Leave Permit, Add, 71001548 | 2020-11-05
+auto, 2020-11-18, 14:21:43, Approve Request Leave Permit, Add, 71001548 | 2020-11-06
+auto, 2020-11-18, 14:22:27, Approve Request Leave Permit, Add, 71001548 | 2020-11-09
+auto, 2020-11-18, 14:24:20, Approve Request Leave Permit, Add, 71001548 | 2020-11-10
+auto, 2020-11-18, 14:25:52, Approve Request Leave Permit, Add, 71001548 | 2020-10-26
+auto, 2020-11-18, 14:28:03, Approve Request Leave Permit, Add, 71001548 | 2020-10-27
+auto, 2020-11-18, 14:30:53, Approve Request Leave Permit, Add, 71001548 | 2020-11-02
+auto, 2020-11-18, 14:37:44, Approve Request Leave Permit, Add, 71001548 | 2020-11-03
+auto, 2020-11-18, 14:39:05, Approve Request Leave Permit, Add, 71001548 | 2020-11-04
+auto, 2020-11-18, 14:41:02, Approve Request Leave Permit, Add, 71001548 | 2020-11-06
+auto, 2020-11-18, 14:43:08, Approve Request Leave Permit, Add, 71001547 | 2020-11-07
+auto, 2020-11-18, 14:52:29, Approve Request Leave Permit, Add, 71001547 | 2020-10-26
+auto, 2020-11-18, 14:53:02, Approve Request Leave Permit, Add, 71001547 | 2020-10-27
+auto, 2020-11-18, 14:53:18, Approve Request Leave Permit, Add, 71001547 | 2020-11-02
+auto, 2020-11-18, 14:56:43, Approve Request Leave Permit, Add, 71001547 | 2020-11-02
+auto, 2020-11-18, 14:56:59, Approve Request Leave Permit, Add, 71001547 | 2020-11-02
+auto, 2020-11-18, 14:58:02, Approve Request Leave Permit, Add, 71001547 | 2020-10-26
+auto, 2020-11-18, 15:02:03, Approve Request Leave Permit, Add, 71001547 | 2020-10-26
+admin, 2020-11-18, 15:12:50, Table Skill, Delete, 270
+admin, 2020-11-18, 15:12:50, Table Skill, Delete, 
+auto, 2020-11-18, 15:12:52, Approve Request Leave Permit, Add, 71001547 | 2020-10-26
+auto, 2020-11-18, 15:13:09, Approve Request Leave Permit, Add, 71001547 | 2020-10-27
+auto, 2020-11-18, 15:13:27, Approve Request Leave Permit, Add, 71001547 | 2020-11-02
+auto, 2020-11-18, 15:16:07, Approve Request Leave Permit, Add, 71001547 | 2020-11-03
+auto, 2020-11-18, 15:16:38, Approve Request Leave Permit, Add, 71001547 | 2020-11-04
+auto, 2020-11-18, 15:18:43, Approve Request Leave Permit, Add, 71001547 | 2020-11-06
+auto, 2020-11-18, 15:20:25, Approve Request Leave Permit, delete, 71001547 | 2020-11-07
+auto, 2020-11-18, 15:21:22, Approve Request Leave Permit, Add, 71001547 | 2020-10-26
+admin, 2020-11-18, 15:25:23, Table Language, Delete, 1
+admin, 2020-11-18, 15:25:23, Table Language, Delete, 2
+admin, 2020-11-18, 15:25:23, Table Language, Delete, 
+auto, 2020-11-18, 15:25:35, Approve Request Leave Permit, delete, 71001547 | 2020-10-26
+auto, 2020-11-18, 15:27:15, Approve Request Leave Permit, Add, 71001547 | 2020-10-26
+auto, 2020-11-18, 15:28:14, Approve Request Leave Permit, Add, 71001547 | 2020-10-27
+auto, 2020-11-18, 15:29:03, Approve Request Leave Permit, Add, 71001547 | 2020-10-28
+auto, 2020-11-18, 15:29:17, Approve Request Leave Permit, Add, 71001547 | 2020-10-29
+auto, 2020-11-18, 15:32:12, Approve Request Leave Permit, delete, 71001547 | 2020-10-26
+auto, 2020-11-18, 15:34:39, Approve Request Leave Permit, delete, 71001547 | 2020-10-27
+auto, 2020-11-18, 15:35:20, Approve Request Leave Permit, delete, 71001547 | 2020-10-28
+auto, 2020-11-18, 15:36:49, Approve Request Leave Permit, delete, 71001547 | 2020-10-29
+auto, 2020-11-18, 15:37:06, Approve Request Leave Permit, delete, 71001547 | 2020-11-02
+auto, 2020-11-18, 15:39:24, Approve Request Leave Permit, Add, 71001547 | 2020-10-26
+auto, 2020-11-18, 15:39:36, Approve Request Leave Permit, Add, 71001547 | 2020-10-27
+auto, 2020-11-18, 15:40:06, Approve Request Leave Permit, delete, 71001547 | 2020-10-26
+auto, 2020-11-18, 15:40:12, Approve Request Leave Permit, delete, 71001547 | 2020-10-27
+auto, 2020-11-18, 15:47:21, Insert Personal Shift Change, Add, No letter=>20201118154721
+auto, 2020-11-18, 15:47:31, Insert Personal Shift Change, Add, No letter=>20201118154730
+auto, 2020-11-18, 15:47:40, Insert Personal Shift Change, Add, No letter=>20201118154739
+auto, 2020-11-18, 15:47:48, Insert Personal Shift Change, Add, No letter=>20201118154747
+auto, 2020-11-18, 15:49:35, Approve Request Leave Permit, Add, 71001948 | 2020-11-02
+auto, 2020-11-18, 15:49:56, Approve Request Leave Permit, Add, 71001948 | 2020-11-03
+auto, 2020-11-18, 15:50:06, Approve Request Leave Permit, Add, 71001948 | 2020-11-04
+auto, 2020-11-18, 15:50:16, Approve Request Leave Permit, Add, 71001948 | 2020-11-05
+auto, 2020-11-18, 15:56:07, Insert Personal Shift Change, Add, No letter=>202011181556071
+auto, 2020-11-18, 16:00:05, Insert Personal Shift Change, Add, No letter=>202011181600041
+auto, 2020-11-18, 16:14:28, Insert Personal Shift Change, Add, No letter=>202011181614281
+admin, 2020-11-18, 16:15:52, KPI Editor, Delete, 202008031338265004
+admin, 2020-11-18, 16:15:52, KPI Editor, Delete, 202008040951419790
+admin, 2020-11-18, 16:15:52, KPI Editor, Delete, 
+auto, 2020-11-18, 16:16:13, Insert Personal Shift Change, Add, No letter=>202011181616131
+auto, 2020-11-18, 16:45:01, Update Personal Shift Change, Update, No letter=>20201118164500
+auto, 2020-11-18, 16:46:34, Update Personal Shift Change, Update, No letter=>20201118164634
+auto, 2020-11-18, 16:48:16, Insert Personal Shift Change, Add, No letter=>202011181648151
+auto, 2020-11-18, 16:54:14, Insert Personal Shift Change, Add, No letter=>202011181654141
+auto, 2020-11-18, 16:57:11, Insert Personal Shift Change, Add, No letter=>202011181657111

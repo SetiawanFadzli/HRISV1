@@ -1,0 +1,36 @@
+toto, 2020-08-24, 10:53:00, Table Unit, Add, Description...
+dodi, 2020-08-24, 12:59:19, Master Employee, Update, 51000245
+dodi, 2020-08-24, 12:59:19, Change ID, Update, 51000245 To 51000245
+dodi, 2020-08-24, 12:59:45, Master Employee, Update, 51000225
+dodi, 2020-08-24, 12:59:45, Change ID, Update, 51000225 To 51000225
+dodi, 2020-08-24, 13:30:18, Master Employee, Update, 51000393
+dodi, 2020-08-24, 13:30:18, Change ID, Update, 51000393 To 51000393
+toto, 2020-08-24, 14:20:03, Table Unit, Add, Description...
+toto, 2020-08-24, 14:26:56, Table Unit, Add, Jumlah kursi ada 15
+toto, 2020-08-24, 14:27:10, Table Unit, Add, Description...
+toto, 2020-08-24, 14:29:51, Table Unit, Add, Jumalh kursi 7
+toto, 2020-08-24, 15:00:40, Table Unit, Update, 1 => Jumalh kursi 721
+toto, 2020-08-24, 15:00:56, Table Unit, Update, 1 => Jumalh kursi 7 jumlah kursi yang dilipat ada 20
+toto, 2020-08-24, 15:01:20, Table Unit, Add, Jumlah kursi ada 100
+toto, 2020-08-24, 15:01:46, Table Unit, Add, 
+toto, 2020-08-24, 15:02:18, Table Unit, Delete, 
+toto, 2020-08-24, 15:02:22, Table Unit, Delete, 
+toto, 2020-08-24, 15:02:43, Table Unit, Delete, 
+toto, 2020-08-24, 15:02:45, Table Unit, Delete, 
+toto, 2020-08-24, 15:02:47, Table Unit, Delete, 
+toto, 2020-08-24, 15:03:06, Table Unit, Delete, 3
+toto, 2020-08-24, 15:03:54, Table Unit, Add, 
+toto, 2020-08-24, 15:03:59, Table Unit, Delete, 4
+toto, 2020-08-24, 15:04:14, Table Unit, Add, 
+toto, 2020-08-24, 15:04:18, Table Unit, Delete, 5
+toto, 2020-08-24, 15:05:51, Table Unit, Delete, 5
+toto, 2020-08-24, 15:06:42, Table Unit, Add, testing semuanya
+dodi, 2020-08-24, 16:11:35, Equipment Setting donation, Add, Kematian
+dodi, 2020-08-24, 16:41:09, Equipment Setting donation, Add, Pernikaha
+dodi, 2020-08-24, 16:41:58, Equipment Setting donation, Add, Pengobatan
+dodi, 2020-08-24, 16:42:31, Equipment Setting donation, Add, Kacamata
+dodi, 2020-08-24, 16:43:28, Equipment Setting donation, Add, Pernikahan
+dodi, 2020-08-24, 16:46:41, Equipment Setting donation, Delete, Pernikaha
+dodi, 2020-08-24, 16:47:47, Equipment Setting donation, Delete, Pernikaha
+dodi, 2020-08-24, 16:48:43, Equipment Setting donation, Delete, Pernikaha
+dodi, 2020-08-24, 16:52:24, Equipment Setting donation, Delete, Pernikaha

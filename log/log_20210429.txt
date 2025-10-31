@@ -1,0 +1,19 @@
+dodi, 2021-04-29, 08:05:11, Approve Request Leave Permit, Add, 21000057 | 2021-04-30
+dodi, 2021-04-29, 08:06:35, Cancel Request Leave Permit, Cancel, No Letter =>202104290805118_20210430
+dodi, 2021-04-29, 08:11:40, Approve Request Leave Permit, Add, 21000057 | 2021-04-29
+dodi, 2021-04-29, 08:13:58, Cancel Request Leave Permit, Cancel, No Letter =>202104290811408_20210429
+dodi, 2021-04-29, 08:26:28, Approve Request Leave Permit, Add, 21000057 | 2021-04-29
+dodi, 2021-04-29, 08:27:12, Cancel Request Leave Permit, Cancel, No Letter =>202104290826289_20210429
+dodi, 2021-04-29, 08:30:44, Approve Request Leave Permit, Add, 21000057 | 2021-04-30
+dodi, 2021-04-29, 08:31:27, Cancel Request Leave Permit, Cancel, No Letter =>202104290830449_20210430
+dodi, 2021-04-29, 08:33:30, Approve Request Leave Permit, Add, 21000057 | 2021-04-30
+dodi, 2021-04-29, 08:35:52, Cancel Request Leave Permit, Cancel, No Letter =>202104290833300_20210430
+dodi, 2021-04-29, 08:36:57, Approve Request Leave Permit, Add, 21000057 | 2021-04-30
+dodi, 2021-04-29, 08:36:57, Approve Request Leave Permit, Add, 21000057 | 2021-05-01
+dodi, 2021-04-29, 08:38:00, Cancel Request Leave Permit, Cancel, No Letter =>202104290836570_20210501
+dodi, 2021-04-29, 08:38:00, Cancel Request Leave Permit, Cancel, No Letter =>202104290836570_20210430
+dodi, 2021-04-29, 09:11:44, Insert Request Leave Permit, Add, 21000057 | 2021-04-30
+dodi, 2021-04-29, 09:11:44, Insert Request Leave Permit, Add, 21000057 | 2021-05-01
+dodi, 2021-04-29, 09:12:31, Cancel Request Leave Permit, Cancel, No Letter =>2021042909114321_20210501
+dodi, 2021-04-29, 09:12:31, Cancel Request Leave Permit, Cancel, No Letter =>2021042909114321_20210430
+dodi, 2021-04-29, 09:19:00, Master Employee, Add, 31000146

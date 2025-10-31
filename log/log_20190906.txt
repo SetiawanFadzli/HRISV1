@@ -1,0 +1,21 @@
+admin, 2019-09-06, 08:23:30, Table Bank, Add, YUI
+admin, 2019-09-06, 08:23:41, Table Bank, Update, YUI => YUI
+admin, 2019-09-06, 08:23:52, Table Bank, Delete, YUI
+admin, 2019-09-06, 08:27:11, Table Car Allowance, Update,  => 
+admin, 2019-09-06, 08:27:17, Table Grade, Delete, 4
+admin, 2019-09-06, 08:27:33, Table Car Allowance, Update,  => 
+admin, 2019-09-06, 08:27:41, Table Car Allowance, Update, 5 => 
+admin, 2019-09-06, 08:27:49, Table Grade, Delete, 5
+admin, 2019-09-06, 08:28:48, Table Comunication Allowance, Update,  => 
+admin, 2019-09-06, 08:29:02, Table Comunication Allowance, Update, 12 => 
+admin, 2019-09-06, 08:29:07, Table Grade, Delete, 12
+admin, 2019-09-06, 08:29:36, Table Grade, Add, 
+admin, 2019-09-06, 08:29:45, Table Grade, Delete, 3
+admin, 2019-09-06, 08:34:33, Bonus Payment, Add, Tes
+admin, 2019-09-06, 10:40:10, Master Employee, Add, 201908199
+dodi, 2019-09-06, 16:12:39, Import Data Master Employee, -----, -----
+dodi, 2019-09-06, 16:33:14, Import Data Master Employee, -----, -----
+dodi, 2019-09-06, 16:36:36, Import Data Master Employee, -----, -----
+dodi, 2019-09-06, 16:38:34, Import Data Master Employee, -----, -----
+dodi, 2019-09-06, 16:39:26, Import Data Master Employee, -----, -----
+dodi, 2019-09-06, 16:42:54, Import Data Master Employee, -----, -----

@@ -1,0 +1,31 @@
+dodi, 2021-01-04, 08:27:52, Organization Announcement, Update, AN20201222150020 => AN20201222150020
+dodi, 2021-01-04, 08:28:29, Organization Announcement, Update, AN20201222150020 => AN20201222150020
+dodi, 2021-01-04, 08:28:54, Organization Announcement, Delete, AN20201222145700
+dodi, 2021-01-04, 08:29:04, Organization Announcement, Update, AN20201222150020 => AN20201222150020
+dodi, 2021-01-04, 08:29:27, Organization Announcement, Update, AN20201222150020 => AN20201222150020
+dodi, 2021-01-04, 08:42:01, Organization Announcement, Update, AN20201222141049 => AN20201222141049
+toto, 2021-01-04, 10:26:40, Table Grade, Update, 3 => 
+toto, 2021-01-04, 10:26:58, Table Grade, Update, 4 => 
+toto, 2021-01-04, 11:00:51, Table Grade, Update, 1 => 
+toto, 2021-01-04, 11:01:08, Table Grade, Update, 3 => 
+toto, 2021-01-04, 13:21:45, Table Grade, Update, 3 => 3
+toto, 2021-01-04, 13:22:25, Table Grade, Update, 1 => 1
+toto, 2021-01-04, 13:23:19, Table Grade, Update, 4 => 4
+toto, 2021-01-04, 13:23:32, Table Grade, Update, 4 => 4
+toto, 2021-01-04, 15:20:14, Periode Payroll, Payroll, toto
+toto, 2021-01-04, 15:20:19, Periode Payroll, Payroll, toto
+toto, 2021-01-04, 15:20:28, Periode Payroll, Payroll, toto
+toto, 2021-01-04, 15:21:00, Periode Payroll, Payroll, toto
+toto, 2021-01-04, 15:21:11, Periode Payroll, Payroll, toto
+toto, 2021-01-04, 15:41:30, Periode Payroll, Payroll, toto
+toto, 2021-01-04, 15:41:36, Periode Payroll, Payroll, toto
+toto, 2021-01-04, 15:43:42, Periode Payroll, Payroll, toto
+toto, 2021-01-04, 15:43:45, Periode Payroll, Payroll, toto
+toto, 2021-01-04, 15:44:26, Periode Payroll, Payroll, toto
+toto, 2021-01-04, 15:44:58, Periode Payroll, Payroll, toto
+toto, 2021-01-04, 15:45:01, Periode Payroll, Payroll, toto
+toto, 2021-01-04, 15:46:12, Periode Payroll, PayrollNo.1,proses.1,monthperiode.1,yearperiode.2021,datefr.2021-01-19,datetl.2021-01-26,Category.3,Harian Lepas, toto
+toto, 2021-01-04, 15:46:39, Periode Payroll, Payroll, toto
+toto, 2021-01-04, 15:46:58, Periode Payroll, Payroll, toto
+toto, 2021-01-04, 16:07:17, Periode Payroll, Payroll, toto
+toto, 2021-01-04, 16:12:46, Periode Payroll, Payroll, toto

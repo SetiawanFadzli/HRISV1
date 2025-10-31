@@ -1,0 +1,47 @@
+dodi, 2019-09-12, 08:28:10, Master Employee, Update, 21000092
+dodi, 2019-09-12, 08:28:10, Change ID, Update, 21000092 To 21000092
+dodi, 2019-09-12, 08:30:39, Table Skill, Add, 
+toto, 2019-09-12, 08:51:38, Table Standard Working, Add, MK01,PT Mulia Knitting Factory - 2019
+dodi, 2019-09-12, 09:02:54, Employee Memorandum, Delete, SP120190912084219
+dodi, 2019-09-12, 09:19:37, Employee Memorandum, Delete, SP120190912084219
+dodi, 2019-09-12, 09:19:53, Employee Memorandum, Delete, SP320190912091944
+toto, 2019-09-12, 09:26:24, Table Title, Delete, spls
+toto, 2019-09-12, 09:26:24, Table Title, Delete, safeshs01
+toto, 2019-09-12, 09:26:24, Table Title, Delete, proj01
+toto, 2019-09-12, 09:26:24, Table Title, Delete, pen02
+toto, 2019-09-12, 09:26:24, Table Title, Delete, pen01
+toto, 2019-09-12, 09:26:24, Table Title, Delete, ofctbl01
+toto, 2019-09-12, 09:26:24, Table Title, Delete, komsrv
+toto, 2019-09-12, 09:26:24, Table Title, Delete, komlt
+toto, 2019-09-12, 09:26:24, Table Title, Delete, knd03
+toto, 2019-09-12, 09:26:24, Table Title, Delete, knd02
+toto, 2019-09-12, 09:26:24, Table Title, Delete, knd01
+toto, 2019-09-12, 09:26:24, Table Title, Delete, helm01
+toto, 2019-09-12, 09:26:24, Table Title, Delete, chrstf
+toto, 2019-09-12, 09:26:24, Table Title, Delete, bjuser03
+toto, 2019-09-12, 09:26:24, Table Title, Delete, bjuser02
+toto, 2019-09-12, 09:26:24, Table Title, Delete, bjuser01
+dodi, 2019-09-12, 11:21:40, , Add, 41000134
+dodi, 2019-09-12, 11:35:37, , Add, 41000134
+dodi, 2019-09-12, 11:37:26, Employee Award, Delete, 20190912112126
+dodi, 2019-09-12, 11:44:10, , Add, 21000092
+dodi, 2019-09-12, 11:44:17, Employee Award, Delete, 20190912114404
+dodi, 2019-09-12, 12:02:05, , Add, 21000092
+dodi, 2019-09-12, 13:05:22, Employee Resign / Retired, Delete, 20190912115646
+dodi, 2019-09-12, 13:08:29, Employee Resign / Retired, Delete, 20190912115646
+dodi, 2019-09-12, 13:08:44, , Add, 21000092
+dodi, 2019-09-12, 13:08:54, , Add, 21000092
+dodi, 2019-09-12, 13:11:12, Employee Resign / Retired, Approve, 20190912130837
+dodi, 2019-09-12, 13:11:58, Employee Resign / Retired, Approve, 20190912130837
+dodi, 2019-09-12, 13:12:03, Employee Resign / Retired, Rejected, 20190912130837
+dodi, 2019-09-12, 13:12:52, Employee Resign / Retired, Approve, 20190912130837
+dodi, 2019-09-12, 13:12:56, Employee Resign / Retired, Delete, 20190912130837
+dodi, 2019-09-12, 13:43:17, , Add, 21000092
+admin, 2019-09-12, 14:19:57, , Add, Leave item 
+toto, 2019-09-12, 15:04:46, Master Employee, Update, 10000010
+toto, 2019-09-12, 15:04:46, Change ID, Update, 10000010 To 10000010
+toto, 2019-09-12, 15:05:01, Attendance Leave Permit, Add, 10000010
+toto, 2019-09-12, 15:07:58, Attendance Leave Permit, Add, 10000010
+admin, 2019-09-12, 15:12:16, Payroll Loan List, Delete, 1
+admin, 2019-09-12, 15:35:24, , Add, Leave item 
+admin, 2019-09-12, 15:50:34, , Add, Leave item 

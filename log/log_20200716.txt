@@ -1,0 +1,14 @@
+dodi, 2020-07-16, 11:29:58, Master Employee, Add, 31000085
+dodi, 2020-07-16, 11:31:25, Master Employee, Add, 31000085
+dodi, 2020-07-16, 11:33:12, Master Employee, Add, 31000085
+dodi, 2020-07-16, 11:34:26, Master Employee, Add, 31000085
+dodi, 2020-07-16, 13:47:44, Attendance Leave Permit, Add, 21000058
+dodi, 2020-07-16, 13:47:44, Attendance Leave Permit, Add, 31000229
+dodi, 2020-07-16, 13:47:44, Attendance Leave Permit, Add, 71001948
+dodi, 2020-07-16, 13:47:44, Attendance Leave Permit, Add, 71001823
+dodi, 2020-07-16, 14:50:54, Attendance Leave Permit, Add, 71001948
+dodi, 2020-07-16, 14:51:18, Attendance Leave Permit, Add, 71001948
+dodi, 2020-07-16, 15:05:52, Attendance Leave Permit, Add, 71001948
+dodi, 2020-07-16, 15:24:52, Attendance Leave Permit, Add, 21000057
+dodi, 2020-07-16, 15:36:47, Attendance Leave Permit, Update, 2020071615245271
+dodi, 2020-07-16, 15:36:47, Attendance Leave Permit, Update, 2020071614505451

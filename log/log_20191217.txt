@@ -1,0 +1,18 @@
+admin, 2019-12-17, 10:20:17, Master Employee, Update, 41000128
+admin, 2019-12-17, 10:20:17, Change ID, Update, 41000128 To 41000128
+admin, 2019-12-17, 11:22:44, Attendance Overtime Letter, Update, 20191217100000301 
+admin, 2019-12-17, 11:23:04, Attendance Overtime Letter, Update, 20191217100000301 
+admin, 2019-12-17, 11:23:53, Attendance Overtime Letter, Update, 10000030
+admin, 2019-12-17, 11:23:59, Attendance Overtime Letter, Update, 20191217100000301 
+dodi, 2019-12-17, 11:54:49, Table Leave, Update, TRN => TRN
+dodi, 2019-12-17, 11:55:08, Table Leave, Update, TL => TL
+dodi, 2019-12-17, 13:23:15, Table Leave, Update, TRN => TRN
+dodi, 2019-12-17, 13:23:25, Table Leave, Update, TL => TL
+dodi, 2019-12-17, 13:24:01, Table Leave, Update, TRN => TRN
+dodi, 2019-12-17, 13:24:10, Table Leave, Update, TL => TL
+toto, 2019-12-17, 14:00:45, Table Shift, Setting, toto
+toto, 2019-12-17, 14:05:07, Master Employee, Update, 61000490
+toto, 2019-12-17, 14:05:07, Change ID, Update, 61000490 To 61000490
+admin, 2019-12-17, 14:13:05, Table Leave, Update, TRN => TRN
+admin, 2019-12-17, 14:13:14, Table Leave, Update, TL => TL
+admin, 2019-12-17, 14:13:28, Table Leave, Update, TL => TL

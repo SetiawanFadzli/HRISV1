@@ -1,0 +1,12 @@
+toto, 2020-09-07, 07:57:38, Table Title, Delete, 4
+toto, 2020-09-07, 07:57:38, Table Title, Delete, 3
+toto, 2020-09-07, 08:13:54, Table Unit, Add, Jumlah Kursi 7
+toto, 2020-09-07, 08:14:05, Table Unit, Add, Jumlah Kursi 15
+admin, 2020-09-07, 13:13:29, Equipment Request Meeting Room, Delete, 
+admin, 2020-09-07, 13:13:29, Equipment Request Meeting Room, Delete, 
+admin, 2020-09-07, 13:22:38, Equipment Request Meeting Room, Delete, 2 
+admin, 2020-09-07, 13:22:38, Equipment Request Meeting Room, Delete, 1 
+admin, 2020-09-07, 13:26:02, Equipment Request Meeting Room, Delete, 2
+admin, 2020-09-07, 13:26:02, Equipment Request Meeting Room, Delete, 1
+admin, 2020-09-07, 13:32:31, Equipment Request Meeting Room, Delete, 2
+admin, 2020-09-07, 13:32:31, Equipment Request Meeting Room, Delete, 1

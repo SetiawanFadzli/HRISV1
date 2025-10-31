@@ -1,0 +1,12 @@
+admin, 2020-07-13, 09:12:44, Import Data Insurance, -----, -----
+admin, 2020-07-13, 09:16:49, Import Data Insurance, -----, -----
+admin, 2020-07-13, 13:17:01, Other Inc/Ded GROSS, Add, 61000557
+admin, 2020-07-13, 13:30:26, Other Inc/Ded GROSS, Add, 61000557
+toto, 2020-07-13, 13:53:49, Other Inc/Ded GROSS, Add, 51000396
+admin, 2020-07-13, 14:00:10, Benefit Other Inc/Ded GROSS, Delete, 51000396
+admin, 2020-07-13, 15:14:31, Benefit Other Inc/Ded GROSS, Delete, 
+admin, 2020-07-13, 15:28:38, Benefit Other Inc/Ded GROSS, Delete, 
+admin, 2020-07-13, 15:29:21, Benefit Other Inc/Ded GROSS, Delete, 71001823
+admin, 2020-07-13, 15:29:21, Benefit Other Inc/Ded GROSS, Delete, 71001151
+admin, 2020-07-13, 15:30:52, Benefit Other Inc/Ded GROSS, Delete, 71001823
+admin, 2020-07-13, 15:30:52, Benefit Other Inc/Ded GROSS, Delete, 71001151

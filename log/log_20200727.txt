@@ -1,0 +1,34 @@
+dodi, 2020-07-27, 09:00:44, Attendance Leave Permit, Add, 71001948
+dodi, 2020-07-27, 09:02:17, Attendance Leave Permit, Add, 71001948
+dodi, 2020-07-27, 09:02:17, Attendance Leave Permit, Add, 
+dodi, 2020-07-27, 09:02:17, Attendance Leave Permit, Add, 71001641
+dodi, 2020-07-27, 09:04:39, Attendance Leave Permit, Add, 71001948
+dodi, 2020-07-27, 09:04:39, Attendance Leave Permit, Add, 
+dodi, 2020-07-27, 09:04:39, Attendance Leave Permit, Add, 71001641
+dodi, 2020-07-27, 09:04:39, Attendance Leave Permit, Add, 
+dodi, 2020-07-27, 09:04:39, Attendance Leave Permit, Add, 
+dodi, 2020-07-27, 09:04:39, Attendance Leave Permit, Add, 82007001
+dodi, 2020-07-27, 09:08:26, Attendance Leave Permit, Delete, 2020072709004451
+dodi, 2020-07-27, 09:08:26, Attendance Leave Permit, Delete, 2020072709021753
+dodi, 2020-07-27, 09:08:26, Attendance Leave Permit, Delete, 2020072709043956
+dodi, 2020-07-27, 09:09:20, Attendance Leave Permit, Add, 82007001
+dodi, 2020-07-27, 09:10:23, Attendance Leave Permit, Add, 82007001
+dodi, 2020-07-27, 09:10:23, Attendance Leave Permit, Add, 
+dodi, 2020-07-27, 09:10:23, Attendance Leave Permit, Add, 71001948
+dodi, 2020-07-27, 09:11:31, Attendance Leave Permit, Delete, 2020072709102353
+dodi, 2020-07-27, 09:11:31, Attendance Leave Permit, Delete, 2020072709092051
+dodi, 2020-07-27, 09:12:15, Attendance Leave Permit, Add, 82007001
+dodi, 2020-07-27, 09:12:57, Attendance Leave Permit, Add, 82007001
+dodi, 2020-07-27, 09:12:57, Attendance Leave Permit, Add, 
+dodi, 2020-07-27, 09:12:57, Attendance Leave Permit, Add, 71001948
+dodi, 2020-07-27, 09:14:22, Attendance Leave Permit, Delete, 2020072709102353
+dodi, 2020-07-27, 09:14:22, Attendance Leave Permit, Delete, 2020072709092051
+dodi, 2020-07-27, 09:14:28, Attendance Leave Permit, Delete, 2020072709125753
+dodi, 2020-07-27, 09:14:28, Attendance Leave Permit, Delete, 2020072709121551
+dodi, 2020-07-27, 09:15:05, Attendance Leave Permit, Add, 82007001
+dodi, 2020-07-27, 09:19:03, Attendance Leave Permit, Delete, 2020072709125753
+dodi, 2020-07-27, 09:19:03, Attendance Leave Permit, Delete, 2020072709121551
+dodi, 2020-07-27, 09:19:09, Attendance Leave Permit, Delete, 2020072709150561
+dodi, 2020-07-27, 09:23:15, Attendance Leave Permit, Add, 82007001
+dodi, 2020-07-27, 09:23:44, Attendance Leave Permit, Add, 71001948
+dodi, 2020-07-27, 09:24:31, Attendance Leave Permit, Add, 71001641

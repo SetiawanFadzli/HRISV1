@@ -1,0 +1,11 @@
+admin, 2019-09-17, 09:10:00, Attendance Leave Permit, Update, 20190917085133210000
+admin, 2019-09-17, 09:13:42, Attendance Leave Permit, Update, 20190917085133210000
+admin, 2019-09-17, 09:14:39, Attendance Leave Permit, Update, 20190917085133100000
+admin, 2019-09-17, 09:26:55, Attendance Overtime Letter, Update, 20190614100000653
+admin, 2019-09-17, 09:27:17, Attendance Overtime Letter, Update, 20190613100000645
+dodi, 2019-09-17, 10:56:27, Import Data Master Employee Family, -----, -----
+dodi, 2019-09-17, 11:06:34, , Add, 21000092
+dodi, 2019-09-17, 11:20:24, Master Employee, Add, test
+dodi, 2019-09-17, 11:20:24, Change ID, Update, test To test
+dodi, 2019-09-17, 11:20:40, Master Employee AND Master Personal, Delete, test
+admin, 2019-09-17, 16:19:00, Payroll Loan List, Delete, 3

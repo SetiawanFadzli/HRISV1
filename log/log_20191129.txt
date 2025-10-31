@@ -1,0 +1,8 @@
+admin, 2019-11-29, 11:04:38, Attendance Late Permit, Delete, 
+admin, 2019-11-29, 11:04:43, Attendance Late Permit, Delete, 
+toto, 2019-11-29, 11:26:59, Attendance Overtime Letter, Add, 31000603
+toto, 2019-11-29, 11:27:29, Attendance Overtime Letter, Add, 31000603
+toto, 2019-11-29, 12:56:04, Attendance Late Permit, Add, 10000206
+admin, 2019-11-29, 13:06:26, Attendance Late Permit, Delete, 201909090929006
+admin, 2019-11-29, 14:34:14, , Add, 201911291434142
+toto, 2019-11-29, 14:59:45, Periode Payroll, Payroll, toto

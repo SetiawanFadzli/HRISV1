@@ -1,0 +1,4 @@
+admin, 2020-12-04, 08:23:01, Payroll BPJS Transaction List, Delete, 5100045320201120152544mMSbB
+admin, 2020-12-04, 14:28:24, Table Skill, Delete, 1
+admin, 2020-12-04, 14:28:32, Table Skill, Delete, 2
+admin, 2020-12-04, 14:30:15, Table Skill, Delete, 2

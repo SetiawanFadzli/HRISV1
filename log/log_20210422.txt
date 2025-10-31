@@ -1,0 +1,4 @@
+everyone, 2021-04-22, 14:57:41, Insert Request Leave Permit, Add, 10000024 | 2021-04-22
+everyone (10000024), 2021-04-22, 15:33:02, Cancel Request Leave Permit, Cancel, No Letter =>202104221457418
+everyone (10000024), 2021-04-22, 15:36:12, Insert Request Leave Permit, Add, 10000024 | 2021-04-23
+everyone (10000024), 2021-04-22, 15:36:32, Cancel Request Leave Permit, Cancel, No Letter =>202104221536120

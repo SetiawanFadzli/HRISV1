@@ -1,0 +1,8 @@
+admin, 2021-04-23, 12:53:31, Setting Annual Leave, Update, 2021 - 8
+admin, 2021-04-23, 12:53:31, Update Employee Leave history, Update, 2021 - 6 to 8
+admin, 2021-04-23, 12:54:58, Setting Annual Leave, Update, 2021 - 6
+admin, 2021-04-23, 12:54:58, Update Employee Leave history, Update, 2021 - 8 to 6
+everyone (10000024), 2021-04-23, 13:30:11, Update Request Leave Permit, Update, 10000024 | 2021-04-23
+everyone (10000024), 2021-04-23, 13:37:47, Insert Request Leave Permit, Add, 10000024 | 2021-04-26
+everyone (10000024), 2021-04-23, 13:37:47, Insert Request Leave Permit, Add, 10000024 | 2021-04-27
+everyone (10000024), 2021-04-23, 13:39:28, Update Request Leave Permit, Update, 10000024 | 2021-04-23

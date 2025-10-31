@@ -1,0 +1,4 @@
+admin, 2019-09-27, 15:05:44, All Log Employee, Delete, 17
+admin, 2019-09-27, 15:23:42, Log Sick Employee, Add, 41000134
+admin, 2019-09-27, 15:24:07, All Log Employee, Delete, 18
+admin, 2019-09-27, 15:31:35, Log Sick Employee, Add, 41000134

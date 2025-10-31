@@ -1,0 +1,4 @@
+admin, 2019-11-19, 13:43:02, Payroll Other Transaction List, Delete, 201911194100013
+admin, 2019-11-19, 13:43:02, Payroll Other Transaction List, Delete, 201911192100009
+admin, 2019-11-19, 13:45:48, Payroll Other Transaction List, Delete, 201911194100013
+admin, 2019-11-19, 13:45:48, Payroll Other Transaction List, Delete, 201911192100009

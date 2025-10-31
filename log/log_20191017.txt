@@ -1,0 +1,47 @@
+dodi, 2019-10-17, 08:30:31, Table Transport Allowance, Update,  => 
+admin, 2019-10-17, 09:04:13, Attendance Late Permit, Add, 21000092
+dodi, 2019-10-17, 09:09:36, Transport Allowance, Delete, 
+dodi, 2019-10-17, 09:10:21, Transport Allowance, Delete, 2
+admin, 2019-10-17, 09:15:10, Table Other Allowance, Update,  => 
+admin, 2019-10-17, 09:20:29, Table Other Allowance, Update,  => 
+dodi, 2019-10-17, 10:21:24, Attendance Overtime Letter, Add, 21000092
+dodi, 2019-10-17, 10:21:24, Attendance Overtime Letter, Add, 41000134
+dodi, 2019-10-17, 11:05:55, Table Transport Allowance, Update,  => 
+admin, 2019-10-17, 11:06:01, Table Other Allowance, Update,  => 
+admin, 2019-10-17, 11:34:22, Attendance Overtime Letter, Add, 41000134
+admin, 2019-10-17, 11:34:22, Attendance Overtime Letter, Add, 21000088
+admin, 2019-10-17, 13:21:09, Table Other Allowance, Update, yui => yui
+admin, 2019-10-17, 13:23:59, Table Other Allowance, Update, yui => yui
+admin, 2019-10-17, 13:26:22, Shift Allowance, Delete, Tes
+admin, 2019-10-17, 13:43:21, Table Transport Allowance, Update,  => 
+admin, 2019-10-17, 13:47:02, Table Transport Allowance, Update, 5 => 
+admin, 2019-10-17, 13:47:07, Transport Allowance, Delete, 4
+admin, 2019-10-17, 13:47:07, Transport Allowance, Delete, 3
+admin, 2019-10-17, 13:47:07, Transport Allowance, Delete, 1
+admin, 2019-10-17, 13:47:21, Transport Allowance, Delete, 4
+admin, 2019-10-17, 13:47:21, Transport Allowance, Delete, 3
+admin, 2019-10-17, 13:47:21, Transport Allowance, Delete, 1
+admin, 2019-10-17, 13:47:33, Transport Allowance, Delete, 4
+admin, 2019-10-17, 13:47:33, Transport Allowance, Delete, 3
+admin, 2019-10-17, 13:47:33, Transport Allowance, Delete, 1
+admin, 2019-10-17, 14:08:27, Meal Allowance, Add, 
+admin, 2019-10-17, 14:08:37, Meal Allowance, Delete, Staff
+admin, 2019-10-17, 14:08:37, Meal Allowance, Delete, 
+admin, 2019-10-17, 14:08:55, Meal Allowance, Add, 
+admin, 2019-10-17, 14:09:07, Meal Allowance, Delete, 
+admin, 2019-10-17, 14:12:37, Meal Allowance, Add, 
+admin, 2019-10-17, 14:13:58, Meal Allowance, Delete, 
+admin, 2019-10-17, 14:15:48, Meal Allowance, Add, Tes
+admin, 2019-10-17, 14:22:56, Meal Allowance, Update, TES
+admin, 2019-10-17, 14:23:46, Meal Allowance, Update, TES
+admin, 2019-10-17, 14:24:18, Meal Allowance, Add, 12313
+admin, 2019-10-17, 14:30:58, Meal Allowance, Add, 12313
+admin, 2019-10-17, 14:32:03, Meal Allowance, Delete, TES
+admin, 2019-10-17, 14:32:03, Meal Allowance, Delete, 12313
+admin, 2019-10-17, 14:32:03, Meal Allowance, Delete, 12313
+admin, 2019-10-17, 14:35:17, Meal Allowance, Add, tes
+admin, 2019-10-17, 14:45:37, Meal Allowance, Delete, tes
+admin, 2019-10-17, 14:45:57, Meal Allowance, Add, Tes
+admin, 2019-10-17, 14:55:01, Meal Allowance, Update, Tes
+admin, 2019-10-17, 14:56:32, Meal Allowance, Update, Tes
+admin, 2019-10-17, 15:04:20, Meal Allowance, Delete, Tes

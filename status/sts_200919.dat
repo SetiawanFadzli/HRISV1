@@ -1,0 +1,2042 @@
+20-Sep-19 07:34:54,modPublic,Sub Main,Start Program
+20-Sep-19 07:34:54,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 07:39:55,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 07:39:55,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 07:39:55,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 07:39:57,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 07:39:57,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 07:39:57,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 07:40:00,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 07:40:00,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 07:40:00,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 07:40:00,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 07:40:00,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 07:40:00,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 07:40:00,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 07:40:03,modPublic,Sub Main,Start Program
+20-Sep-19 07:40:03,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 07:45:04,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 07:45:04,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 07:45:04,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 07:45:05,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 07:45:05,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 07:45:05,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 07:45:07,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 07:45:07,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 07:45:07,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 07:45:07,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 07:45:07,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 07:45:07,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 07:45:07,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 07:45:10,modPublic,Sub Main,Start Program
+20-Sep-19 07:45:10,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 07:50:11,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 07:50:11,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 07:50:11,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 07:50:12,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 07:50:12,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 07:50:12,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 07:50:14,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 07:50:14,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 07:50:14,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 07:50:14,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 07:50:14,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 07:50:14,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 07:50:14,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 07:50:16,modPublic,Sub Main,Start Program
+20-Sep-19 07:50:16,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 07:55:17,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 07:55:17,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 07:55:17,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 07:55:18,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 07:55:18,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 07:55:18,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 07:55:20,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 07:55:20,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 07:55:20,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 07:55:20,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 07:55:20,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 07:55:20,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 07:55:20,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 07:55:23,modPublic,Sub Main,Start Program
+20-Sep-19 07:55:23,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 08:00:24,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 08:00:24,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 08:00:24,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:00:25,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 08:00:25,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:00:25,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:00:27,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 08:00:27,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:00:27,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 08:00:27,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 08:00:27,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 08:00:27,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 08:00:27,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 08:00:31,modPublic,Sub Main,Start Program
+20-Sep-19 08:00:31,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 08:05:32,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 08:05:32,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 08:05:32,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:05:33,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 08:05:33,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:05:33,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:05:34,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 08:05:34,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:05:34,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 08:05:34,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 08:05:34,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 08:05:34,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 08:05:34,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 08:05:40,modPublic,Sub Main,Start Program
+20-Sep-19 08:05:40,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 08:10:41,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 08:10:41,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 08:10:41,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:10:42,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 08:10:42,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:10:42,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:10:43,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 08:10:43,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:10:43,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 08:10:43,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 08:10:43,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 08:10:43,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 08:10:43,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 08:10:48,modPublic,Sub Main,Start Program
+20-Sep-19 08:10:48,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 08:15:49,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 08:15:49,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 08:15:49,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:15:50,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 08:15:50,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:15:50,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:15:52,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 08:15:52,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:15:52,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 08:15:52,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 08:15:52,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 08:15:52,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 08:15:52,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 08:15:56,modPublic,Sub Main,Start Program
+20-Sep-19 08:15:56,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 08:20:57,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 08:20:57,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 08:20:57,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:20:58,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 08:20:58,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:20:58,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:20:59,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 08:20:59,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:20:59,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 08:20:59,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 08:20:59,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 08:20:59,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 08:20:59,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 08:21:05,modPublic,Sub Main,Start Program
+20-Sep-19 08:21:05,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 08:26:06,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 08:26:06,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 08:26:06,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:26:07,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 08:26:07,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:26:07,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:26:08,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 08:26:08,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:26:08,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 08:26:08,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 08:26:08,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 08:26:08,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 08:26:08,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 08:26:13,modPublic,Sub Main,Start Program
+20-Sep-19 08:26:13,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 08:31:14,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 08:31:14,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 08:31:14,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:31:15,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 08:31:15,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:31:15,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:31:17,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 08:31:17,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:31:17,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 08:31:17,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 08:31:17,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 08:31:17,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 08:31:17,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 08:31:21,modPublic,Sub Main,Start Program
+20-Sep-19 08:31:21,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 08:36:22,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 08:36:22,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 08:36:22,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:36:23,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 08:36:23,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:36:23,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:36:24,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 08:36:24,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:36:24,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 08:36:24,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 08:36:24,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 08:36:24,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 08:36:24,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 08:36:30,modPublic,Sub Main,Start Program
+20-Sep-19 08:36:30,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 08:41:31,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 08:41:31,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 08:41:31,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:41:32,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 08:41:32,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:41:32,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:41:33,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 08:41:33,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:41:33,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 08:41:33,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 08:41:33,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 08:41:33,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 08:41:33,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 08:41:38,modPublic,Sub Main,Start Program
+20-Sep-19 08:41:38,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 08:46:39,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 08:46:39,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 08:46:39,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:46:40,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 08:46:40,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:46:40,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:46:41,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 08:46:41,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:46:41,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 08:46:41,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 08:46:41,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 08:46:41,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 08:46:41,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 08:46:47,modPublic,Sub Main,Start Program
+20-Sep-19 08:46:47,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 08:51:48,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 08:51:48,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 08:51:48,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:51:49,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 08:51:49,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:51:49,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:51:50,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 08:51:50,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:51:50,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 08:51:50,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 08:51:50,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 08:51:50,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 08:51:50,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 08:51:55,modPublic,Sub Main,Start Program
+20-Sep-19 08:51:55,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 08:56:56,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 08:56:56,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 08:56:56,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:56:57,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 08:56:57,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:56:57,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:56:58,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 08:56:58,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 08:56:58,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 08:56:58,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 08:56:58,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 08:56:58,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 08:56:58,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 08:57:03,modPublic,Sub Main,Start Program
+20-Sep-19 08:57:03,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 09:02:04,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 09:02:04,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 09:02:04,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:02:05,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 09:02:05,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:02:05,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:02:06,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 09:02:06,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:02:06,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 09:02:06,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 09:02:06,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 09:02:06,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 09:02:06,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 09:02:12,modPublic,Sub Main,Start Program
+20-Sep-19 09:02:12,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 09:07:13,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 09:07:13,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 09:07:13,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:07:14,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 09:07:14,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:07:14,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:07:15,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 09:07:15,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:07:15,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 09:07:15,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 09:07:15,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 09:07:15,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 09:07:15,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 09:07:20,modPublic,Sub Main,Start Program
+20-Sep-19 09:07:20,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 09:12:21,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 09:12:21,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 09:12:21,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:12:22,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 09:12:22,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:12:22,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:12:23,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 09:12:23,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:12:23,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 09:12:23,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 09:12:23,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 09:12:23,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 09:12:23,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 09:12:29,modPublic,Sub Main,Start Program
+20-Sep-19 09:12:29,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 09:17:30,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 09:17:30,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 09:17:30,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:17:31,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 09:17:31,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:17:31,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:17:32,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 09:17:32,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:17:32,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 09:17:32,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 09:17:32,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 09:17:32,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 09:17:32,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 09:17:37,modPublic,Sub Main,Start Program
+20-Sep-19 09:17:37,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 09:22:38,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 09:22:38,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 09:22:38,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:22:39,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 09:22:39,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:22:39,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:22:40,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 09:22:40,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:22:40,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 09:22:40,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 09:22:40,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 09:22:40,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 09:22:40,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 09:22:46,modPublic,Sub Main,Start Program
+20-Sep-19 09:22:46,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 09:27:47,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 09:27:47,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 09:27:47,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:27:48,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 09:27:48,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:27:48,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:27:49,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 09:27:49,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:27:49,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 09:27:49,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 09:27:49,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 09:27:49,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 09:27:49,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 09:27:54,modPublic,Sub Main,Start Program
+20-Sep-19 09:27:54,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 09:32:55,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 09:32:55,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 09:32:55,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:32:56,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 09:32:56,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:32:56,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:32:57,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 09:32:57,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:32:57,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 09:32:57,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 09:32:57,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 09:32:57,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 09:32:57,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 09:33:02,modPublic,Sub Main,Start Program
+20-Sep-19 09:33:02,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 09:38:03,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 09:38:03,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 09:38:03,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:38:04,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 09:38:04,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:38:04,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:38:06,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 09:38:06,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:38:06,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 09:38:06,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 09:38:06,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 09:38:06,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 09:38:06,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 09:38:10,modPublic,Sub Main,Start Program
+20-Sep-19 09:38:10,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 09:43:11,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 09:43:11,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 09:43:11,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:43:12,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 09:43:12,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:43:12,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:43:13,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 09:43:13,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:43:13,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 09:43:13,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 09:43:13,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 09:43:13,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 09:43:13,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 09:43:19,modPublic,Sub Main,Start Program
+20-Sep-19 09:43:19,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 09:48:20,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 09:48:20,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 09:48:20,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:48:21,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 09:48:21,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:48:21,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:48:23,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 09:48:23,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:48:23,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 09:48:23,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 09:48:23,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 09:48:23,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 09:48:23,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 09:48:27,modPublic,Sub Main,Start Program
+20-Sep-19 09:48:27,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 09:53:28,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 09:53:28,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 09:53:28,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:53:29,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 09:53:29,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:53:29,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:53:30,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 09:53:30,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:53:30,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 09:53:30,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 09:53:30,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 09:53:30,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 09:53:30,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 09:53:36,modPublic,Sub Main,Start Program
+20-Sep-19 09:53:36,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 09:58:37,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 09:58:37,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 09:58:37,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:58:38,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 09:58:38,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:58:38,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:58:40,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 09:58:40,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 09:58:40,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 09:58:40,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 09:58:40,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 09:58:40,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 09:58:40,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 09:58:44,modPublic,Sub Main,Start Program
+20-Sep-19 09:58:44,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 10:03:45,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 10:03:45,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 10:03:45,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:03:46,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 10:03:46,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:03:46,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:03:47,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 10:03:47,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:03:47,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 10:03:47,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 10:03:47,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 10:03:47,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 10:03:47,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 10:03:52,modPublic,Sub Main,Start Program
+20-Sep-19 10:03:52,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 10:08:53,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 10:08:53,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 10:08:53,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:08:54,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 10:08:54,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:08:54,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:08:55,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 10:08:55,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:08:55,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 10:08:55,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 10:08:55,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 10:08:55,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 10:08:55,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 10:09:01,modPublic,Sub Main,Start Program
+20-Sep-19 10:09:01,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 10:14:02,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 10:14:02,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 10:14:02,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:14:03,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 10:14:03,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:14:03,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:14:05,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 10:14:05,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:14:05,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 10:14:05,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 10:14:05,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 10:14:05,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 10:14:05,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 10:14:09,modPublic,Sub Main,Start Program
+20-Sep-19 10:14:09,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 10:19:10,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 10:19:10,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 10:19:10,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:19:11,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 10:19:11,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:19:11,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:19:13,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 10:19:13,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:19:13,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 10:19:13,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 10:19:13,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 10:19:13,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 10:19:13,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 10:19:18,modPublic,Sub Main,Start Program
+20-Sep-19 10:19:18,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 10:24:19,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 10:24:19,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 10:24:19,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:24:20,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 10:24:20,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:24:20,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:24:22,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 10:24:22,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:24:22,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 10:24:22,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 10:24:22,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 10:24:22,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 10:24:22,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 10:24:26,modPublic,Sub Main,Start Program
+20-Sep-19 10:24:26,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 10:29:27,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 10:29:27,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 10:29:27,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:29:28,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 10:29:28,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:29:28,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:29:30,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 10:29:30,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:29:30,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 10:29:30,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 10:29:30,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 10:29:30,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 10:29:30,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 10:29:35,modPublic,Sub Main,Start Program
+20-Sep-19 10:29:35,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 10:34:36,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 10:34:36,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 10:34:36,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:34:37,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 10:34:37,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:34:37,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:34:38,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 10:34:38,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:34:38,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 10:34:38,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 10:34:38,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 10:34:38,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 10:34:38,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 10:34:43,modPublic,Sub Main,Start Program
+20-Sep-19 10:34:43,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 10:39:44,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 10:39:44,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 10:39:44,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:39:45,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 10:39:45,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:39:45,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:39:46,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 10:39:46,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:39:46,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 10:39:46,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 10:39:46,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 10:39:46,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 10:39:46,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 10:39:52,modPublic,Sub Main,Start Program
+20-Sep-19 10:39:52,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 10:44:53,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 10:44:53,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 10:44:53,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:44:54,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 10:44:54,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:44:54,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:44:55,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 10:44:55,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:44:55,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 10:44:55,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 10:44:55,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 10:44:55,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 10:44:55,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 10:45:00,modPublic,Sub Main,Start Program
+20-Sep-19 10:45:00,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 10:50:01,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 10:50:01,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 10:50:01,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:50:02,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 10:50:02,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:50:02,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:50:03,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 10:50:03,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:50:03,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 10:50:03,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 10:50:03,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 10:50:03,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 10:50:03,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 10:50:08,modPublic,Sub Main,Start Program
+20-Sep-19 10:50:08,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 10:55:09,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 10:55:09,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 10:55:09,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:55:10,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 10:55:10,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:55:10,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:55:12,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 10:55:12,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 10:55:12,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 10:55:12,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 10:55:12,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 10:55:12,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 10:55:12,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 10:55:17,modPublic,Sub Main,Start Program
+20-Sep-19 10:55:17,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 11:00:18,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 11:00:18,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 11:00:18,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:00:19,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 11:00:19,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:00:19,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:00:20,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 11:00:20,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:00:20,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 11:00:20,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 11:00:20,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 11:00:20,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 11:00:20,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 11:00:26,modPublic,Sub Main,Start Program
+20-Sep-19 11:00:26,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 11:05:27,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 11:05:27,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 11:05:27,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:05:28,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 11:05:28,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:05:28,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:05:29,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 11:05:29,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:05:29,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 11:05:29,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 11:05:29,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 11:05:29,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 11:05:29,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 11:05:35,modPublic,Sub Main,Start Program
+20-Sep-19 11:05:35,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 11:10:36,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 11:10:36,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 11:10:36,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:10:37,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 11:10:37,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:10:37,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:10:38,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 11:10:38,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:10:38,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 11:10:38,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 11:10:38,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 11:10:38,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 11:10:38,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 11:10:43,modPublic,Sub Main,Start Program
+20-Sep-19 11:10:43,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 11:15:44,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 11:15:44,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 11:15:44,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:15:45,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 11:15:45,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:15:45,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:15:47,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 11:15:47,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:15:47,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 11:15:47,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 11:15:47,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 11:15:47,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 11:15:47,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 11:15:52,modPublic,Sub Main,Start Program
+20-Sep-19 11:15:52,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 11:20:53,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 11:20:53,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 11:20:53,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:20:54,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 11:20:54,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:20:54,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:20:56,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 11:20:56,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:20:56,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 11:20:56,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 11:20:56,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 11:20:56,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 11:20:56,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 11:21:01,modPublic,Sub Main,Start Program
+20-Sep-19 11:21:01,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 11:26:02,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 11:26:02,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 11:26:02,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:26:03,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 11:26:03,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:26:03,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:26:04,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 11:26:04,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:26:04,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 11:26:04,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 11:26:04,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 11:26:04,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 11:26:04,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 11:26:09,modPublic,Sub Main,Start Program
+20-Sep-19 11:26:09,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 11:31:10,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 11:31:10,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 11:31:10,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:31:11,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 11:31:11,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:31:11,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:31:12,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 11:31:12,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:31:12,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 11:31:12,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 11:31:12,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 11:31:12,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 11:31:12,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 11:31:18,modPublic,Sub Main,Start Program
+20-Sep-19 11:31:18,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 11:36:19,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 11:36:19,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 11:36:19,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:36:20,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 11:36:20,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:36:20,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:36:21,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 11:36:21,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:36:21,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 11:36:21,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 11:36:21,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 11:36:21,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 11:36:21,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 11:36:26,modPublic,Sub Main,Start Program
+20-Sep-19 11:36:26,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 11:41:27,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 11:41:27,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 11:41:27,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:41:28,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 11:41:28,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:41:28,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:41:30,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 11:41:30,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:41:30,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 11:41:30,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 11:41:30,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 11:41:30,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 11:41:30,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 11:41:35,modPublic,Sub Main,Start Program
+20-Sep-19 11:41:35,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 11:46:36,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 11:46:36,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 11:46:36,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:46:37,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 11:46:37,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:46:37,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:46:39,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 11:46:39,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:46:39,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 11:46:39,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 11:46:39,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 11:46:39,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 11:46:39,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 11:46:43,modPublic,Sub Main,Start Program
+20-Sep-19 11:46:43,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 11:51:44,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 11:51:44,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 11:51:44,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:51:45,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 11:51:45,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:51:45,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:51:47,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 11:51:47,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:51:47,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 11:51:47,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 11:51:47,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 11:51:47,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 11:51:47,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 11:51:52,modPublic,Sub Main,Start Program
+20-Sep-19 11:51:52,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 11:56:53,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 11:56:53,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 11:56:53,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:56:54,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 11:56:54,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:56:54,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:56:56,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 11:56:56,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 11:56:56,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 11:56:56,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 11:56:56,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 11:56:56,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 11:56:56,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 11:57:00,modPublic,Sub Main,Start Program
+20-Sep-19 11:57:00,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 12:02:01,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 12:02:01,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 12:02:01,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:02:02,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 12:02:02,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:02:02,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:02:04,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 12:02:04,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:02:04,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 12:02:04,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 12:02:04,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 12:02:04,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 12:02:04,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 12:02:09,modPublic,Sub Main,Start Program
+20-Sep-19 12:02:09,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 12:07:10,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 12:07:10,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 12:07:10,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:07:11,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 12:07:11,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:07:11,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:07:12,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 12:07:12,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:07:12,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 12:07:12,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 12:07:12,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 12:07:12,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 12:07:12,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 12:07:18,modPublic,Sub Main,Start Program
+20-Sep-19 12:07:18,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 12:12:19,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 12:12:19,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 12:12:19,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:12:20,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 12:12:20,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:12:20,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:12:22,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 12:12:22,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:12:22,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 12:12:22,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 12:12:22,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 12:12:22,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 12:12:22,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 12:12:26,modPublic,Sub Main,Start Program
+20-Sep-19 12:12:26,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 12:17:27,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 12:17:27,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 12:17:27,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:17:28,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 12:17:28,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:17:28,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:17:29,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 12:17:29,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:17:29,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 12:17:29,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 12:17:29,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 12:17:29,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 12:17:29,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 12:17:35,modPublic,Sub Main,Start Program
+20-Sep-19 12:17:35,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 12:22:36,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 12:22:36,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 12:22:36,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:22:37,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 12:22:37,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:22:37,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:22:38,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 12:22:38,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:22:38,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 12:22:38,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 12:22:38,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 12:22:38,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 12:22:38,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 12:22:43,modPublic,Sub Main,Start Program
+20-Sep-19 12:22:43,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 12:27:44,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 12:27:44,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 12:27:44,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:27:45,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 12:27:45,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:27:45,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:27:47,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 12:27:47,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:27:47,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 12:27:47,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 12:27:47,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 12:27:47,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 12:27:47,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 12:27:52,modPublic,Sub Main,Start Program
+20-Sep-19 12:27:52,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 12:32:53,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 12:32:53,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 12:32:53,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:32:54,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 12:32:54,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:32:54,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:32:55,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 12:32:55,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:32:55,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 12:32:55,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 12:32:55,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 12:32:55,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 12:32:55,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 12:33:00,modPublic,Sub Main,Start Program
+20-Sep-19 12:33:00,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 12:38:01,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 12:38:01,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 12:38:01,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:38:02,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 12:38:02,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:38:02,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:38:03,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 12:38:03,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:38:03,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 12:38:03,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 12:38:03,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 12:38:03,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 12:38:03,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 12:38:09,modPublic,Sub Main,Start Program
+20-Sep-19 12:38:09,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 12:43:10,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 12:43:10,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 12:43:10,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:43:11,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 12:43:11,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:43:11,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:43:12,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 12:43:12,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:43:12,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 12:43:12,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 12:43:12,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 12:43:12,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 12:43:12,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 12:43:17,modPublic,Sub Main,Start Program
+20-Sep-19 12:43:17,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 12:48:18,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 12:48:18,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 12:48:18,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:48:19,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 12:48:19,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:48:19,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:48:21,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 12:48:21,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:48:21,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 12:48:21,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 12:48:21,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 12:48:21,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 12:48:21,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 12:48:26,modPublic,Sub Main,Start Program
+20-Sep-19 12:48:26,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 12:53:27,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 12:53:27,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 12:53:27,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:53:28,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 12:53:28,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:53:28,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:53:30,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 12:53:30,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:53:30,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 12:53:30,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 12:53:30,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 12:53:30,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 12:53:30,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 12:53:35,modPublic,Sub Main,Start Program
+20-Sep-19 12:53:35,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 12:58:36,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 12:58:36,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 12:58:36,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:58:37,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 12:58:37,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:58:37,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:58:38,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 12:58:38,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 12:58:38,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 12:58:38,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 12:58:38,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 12:58:38,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 12:58:38,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 12:58:39,modPublic,Sub Main,Start Program
+20-Sep-19 12:58:39,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 13:03:40,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 13:03:40,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 13:03:40,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:03:41,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 13:03:41,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:03:41,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:03:42,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 13:03:42,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:03:42,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 13:03:42,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 13:03:42,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 13:03:42,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 13:03:42,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 13:03:47,modPublic,Sub Main,Start Program
+20-Sep-19 13:03:47,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 13:08:48,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 13:08:48,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 13:08:48,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:08:49,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 13:08:49,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:08:49,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:08:50,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 13:08:50,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:08:50,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 13:08:50,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 13:08:50,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 13:08:50,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 13:08:50,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 13:08:56,modPublic,Sub Main,Start Program
+20-Sep-19 13:08:56,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 13:13:57,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 13:13:57,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 13:13:57,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:13:58,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 13:13:58,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:13:58,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:13:59,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 13:13:59,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:13:59,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 13:13:59,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 13:13:59,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 13:13:59,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 13:13:59,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 13:14:05,modPublic,Sub Main,Start Program
+20-Sep-19 13:14:05,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 13:19:06,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 13:19:06,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 13:19:06,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:19:07,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 13:19:07,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:19:07,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:19:09,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 13:19:09,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:19:09,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 13:19:09,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 13:19:09,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 13:19:09,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 13:19:09,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 13:19:14,modPublic,Sub Main,Start Program
+20-Sep-19 13:19:14,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 13:24:15,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 13:24:15,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 13:24:15,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:24:16,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 13:24:16,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:24:16,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:24:17,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 13:24:17,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:24:17,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 13:24:17,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 13:24:17,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 13:24:17,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 13:24:17,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 13:24:22,modPublic,Sub Main,Start Program
+20-Sep-19 13:24:22,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 13:29:23,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 13:29:23,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 13:29:23,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:29:24,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 13:29:24,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:29:24,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:29:25,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 13:29:25,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:29:25,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 13:29:25,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 13:29:25,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 13:29:25,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 13:29:25,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 13:29:31,modPublic,Sub Main,Start Program
+20-Sep-19 13:29:31,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 13:34:32,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 13:34:32,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 13:34:32,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:34:33,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 13:34:33,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:34:33,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:34:34,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 13:34:34,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:34:34,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 13:34:34,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 13:34:34,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 13:34:34,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 13:34:34,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 13:34:40,modPublic,Sub Main,Start Program
+20-Sep-19 13:34:40,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 13:39:41,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 13:39:41,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 13:39:41,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:39:42,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 13:39:42,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:39:42,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:39:44,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 13:39:44,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:39:44,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 13:39:44,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 13:39:44,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 13:39:44,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 13:39:44,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 13:39:49,modPublic,Sub Main,Start Program
+20-Sep-19 13:39:49,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 13:44:50,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 13:44:50,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 13:44:50,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:44:51,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 13:44:51,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:44:51,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:44:52,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 13:44:52,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:44:52,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 13:44:52,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 13:44:52,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 13:44:52,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 13:44:52,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 13:44:57,modPublic,Sub Main,Start Program
+20-Sep-19 13:44:58,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 13:49:59,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 13:49:59,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 13:49:59,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:50:00,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 13:50:00,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:50:00,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:50:02,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 13:50:02,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:50:02,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 13:50:02,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 13:50:02,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 13:50:02,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 13:50:02,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 13:50:06,modPublic,Sub Main,Start Program
+20-Sep-19 13:50:06,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 13:55:07,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 13:55:07,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 13:55:07,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:55:08,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 13:55:08,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:55:08,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:55:09,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 13:55:09,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 13:55:09,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 13:55:09,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 13:55:09,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 13:55:09,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 13:55:09,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 13:55:15,modPublic,Sub Main,Start Program
+20-Sep-19 13:55:15,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 14:00:16,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 14:00:16,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 14:00:16,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:00:17,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 14:00:17,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:00:17,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:00:19,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 14:00:19,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:00:19,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 14:00:19,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 14:00:19,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 14:00:19,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 14:00:19,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 14:00:24,modPublic,Sub Main,Start Program
+20-Sep-19 14:00:24,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 14:05:25,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 14:05:25,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 14:05:25,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:05:26,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 14:05:26,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:05:26,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:05:28,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 14:05:28,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:05:28,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 14:05:28,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 14:05:28,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 14:05:28,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 14:05:28,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 14:05:32,modPublic,Sub Main,Start Program
+20-Sep-19 14:05:33,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 14:10:34,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 14:10:34,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 14:10:34,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:10:35,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 14:10:35,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:10:35,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:10:36,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 14:10:36,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:10:36,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 14:10:36,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 14:10:36,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 14:10:36,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 14:10:36,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 14:10:43,modPublic,Sub Main,Start Program
+20-Sep-19 14:10:43,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 14:15:44,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 14:15:44,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 14:15:44,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:15:45,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 14:15:45,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:15:45,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:15:46,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 14:15:46,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:15:46,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 14:15:46,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 14:15:46,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 14:15:46,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 14:15:46,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 14:15:52,modPublic,Sub Main,Start Program
+20-Sep-19 14:15:52,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 14:20:53,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 14:20:53,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 14:20:53,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:20:54,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 14:20:54,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:20:54,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:20:56,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 14:20:56,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:20:56,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 14:20:56,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 14:20:56,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 14:20:56,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 14:20:56,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 14:21:01,modPublic,Sub Main,Start Program
+20-Sep-19 14:21:01,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 14:26:02,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 14:26:02,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 14:26:02,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:26:03,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 14:26:03,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:26:03,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:26:04,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 14:26:04,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:26:04,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 14:26:04,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 14:26:04,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 14:26:04,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 14:26:04,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 14:26:10,modPublic,Sub Main,Start Program
+20-Sep-19 14:26:10,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 14:31:11,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 14:31:11,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 14:31:11,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:31:12,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 14:31:12,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:31:12,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:31:13,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 14:31:13,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:31:13,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 14:31:13,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 14:31:13,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 14:31:13,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 14:31:13,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 14:31:19,modPublic,Sub Main,Start Program
+20-Sep-19 14:31:19,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 14:36:20,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 14:36:20,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 14:36:20,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:36:21,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 14:36:21,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:36:21,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:36:22,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 14:36:22,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:36:22,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 14:36:22,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 14:36:22,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 14:36:22,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 14:36:22,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 14:36:27,modPublic,Sub Main,Start Program
+20-Sep-19 14:36:27,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 14:41:28,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 14:41:28,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 14:41:28,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:41:29,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 14:41:29,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:41:29,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:41:31,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 14:41:31,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:41:31,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 14:41:31,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 14:41:31,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 14:41:31,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 14:41:31,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 14:41:36,modPublic,Sub Main,Start Program
+20-Sep-19 14:41:36,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 14:46:37,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 14:46:37,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 14:46:37,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:46:38,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 14:46:38,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:46:38,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:46:39,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 14:46:39,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:46:39,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 14:46:39,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 14:46:39,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 14:46:39,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 14:46:39,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 14:46:45,modPublic,Sub Main,Start Program
+20-Sep-19 14:46:45,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 14:51:46,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 14:51:46,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 14:51:46,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:51:47,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 14:51:47,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:51:47,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:51:48,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 14:51:48,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:51:48,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 14:51:48,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 14:51:48,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 14:51:48,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 14:51:48,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 14:51:54,modPublic,Sub Main,Start Program
+20-Sep-19 14:51:54,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 14:56:55,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 14:56:55,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 14:56:55,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:56:56,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 14:56:56,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:56:56,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:56:57,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 14:56:57,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 14:56:57,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 14:56:57,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 14:56:57,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 14:56:57,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 14:56:57,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 14:57:03,modPublic,Sub Main,Start Program
+20-Sep-19 14:57:03,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 15:02:04,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 15:02:04,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 15:02:04,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:02:05,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 15:02:05,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:02:05,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:02:07,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 15:02:07,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:02:07,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 15:02:07,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 15:02:07,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 15:02:07,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 15:02:07,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 15:02:11,modPublic,Sub Main,Start Program
+20-Sep-19 15:02:11,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 15:07:12,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 15:07:12,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 15:07:12,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:07:13,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 15:07:13,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:07:13,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:07:14,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 15:07:14,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:07:14,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 15:07:14,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 15:07:14,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 15:07:14,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 15:07:14,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 15:07:20,modPublic,Sub Main,Start Program
+20-Sep-19 15:07:20,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 15:12:21,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 15:12:21,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 15:12:21,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:12:22,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 15:12:22,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:12:22,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:12:23,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 15:12:23,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:12:23,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 15:12:23,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 15:12:23,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 15:12:23,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 15:12:23,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 15:12:29,modPublic,Sub Main,Start Program
+20-Sep-19 15:12:29,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 15:17:30,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 15:17:30,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 15:17:30,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:17:31,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 15:17:31,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:17:31,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:17:32,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 15:17:32,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:17:32,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 15:17:32,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 15:17:32,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 15:17:32,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 15:17:32,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 15:17:38,modPublic,Sub Main,Start Program
+20-Sep-19 15:17:38,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 15:22:39,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 15:22:39,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 15:22:39,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:22:40,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 15:22:40,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:22:40,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:22:41,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 15:22:41,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:22:41,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 15:22:41,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 15:22:41,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 15:22:41,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 15:22:41,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 15:22:47,modPublic,Sub Main,Start Program
+20-Sep-19 15:22:47,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 15:27:48,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 15:27:48,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 15:27:48,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:27:49,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 15:27:49,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:27:49,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:27:51,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 15:27:51,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:27:51,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 15:27:51,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 15:27:51,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 15:27:51,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 15:27:51,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 15:27:55,modPublic,Sub Main,Start Program
+20-Sep-19 15:27:55,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 15:32:56,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 15:32:56,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 15:32:56,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:32:57,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 15:32:57,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:32:57,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:32:58,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 15:32:58,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:32:58,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 15:32:58,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 15:32:58,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 15:32:58,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 15:32:58,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 15:33:04,modPublic,Sub Main,Start Program
+20-Sep-19 15:33:04,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 15:38:05,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 15:38:05,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 15:38:05,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:38:06,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 15:38:06,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:38:06,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:38:07,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 15:38:07,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:38:07,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 15:38:07,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 15:38:07,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 15:38:07,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 15:38:07,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 15:38:13,modPublic,Sub Main,Start Program
+20-Sep-19 15:38:13,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 15:43:14,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 15:43:14,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 15:43:14,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:43:15,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 15:43:15,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:43:15,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:43:16,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 15:43:16,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:43:16,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 15:43:16,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 15:43:16,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 15:43:16,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 15:43:16,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 15:43:22,modPublic,Sub Main,Start Program
+20-Sep-19 15:43:22,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 15:48:23,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 15:48:23,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 15:48:23,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:48:24,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 15:48:24,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:48:24,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:48:25,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 15:48:25,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:48:25,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 15:48:25,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 15:48:25,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 15:48:25,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 15:48:25,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 15:48:31,modPublic,Sub Main,Start Program
+20-Sep-19 15:48:31,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 15:53:32,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 15:53:32,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 15:53:32,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:53:33,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 15:53:33,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:53:33,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:53:34,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 15:53:34,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:53:34,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 15:53:34,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 15:53:34,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 15:53:34,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 15:53:34,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 15:53:40,modPublic,Sub Main,Start Program
+20-Sep-19 15:53:40,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 15:58:41,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 15:58:41,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 15:58:41,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:58:42,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 15:58:42,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:58:42,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:58:43,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 15:58:43,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 15:58:43,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 15:58:43,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 15:58:43,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 15:58:43,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 15:58:43,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 15:58:49,modPublic,Sub Main,Start Program
+20-Sep-19 15:58:49,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 16:03:50,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 16:03:50,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 16:03:50,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:03:51,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 16:03:51,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:03:51,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:03:52,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 16:03:52,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:03:52,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 16:03:52,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 16:03:52,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 16:03:52,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 16:03:52,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 16:03:58,modPublic,Sub Main,Start Program
+20-Sep-19 16:03:58,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 16:08:59,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 16:08:59,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 16:08:59,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:09:00,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 16:09:00,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:09:00,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:09:01,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 16:09:01,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:09:01,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 16:09:01,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 16:09:01,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 16:09:01,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 16:09:01,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 16:09:07,modPublic,Sub Main,Start Program
+20-Sep-19 16:09:07,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 16:14:08,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 16:14:08,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 16:14:08,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:14:09,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 16:14:09,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:14:09,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:14:10,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 16:14:10,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:14:10,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 16:14:10,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 16:14:10,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 16:14:10,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 16:14:10,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 16:14:16,modPublic,Sub Main,Start Program
+20-Sep-19 16:14:16,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 16:19:17,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 16:19:17,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 16:19:17,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:19:18,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 16:19:18,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:19:18,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:19:19,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 16:19:19,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:19:19,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 16:19:19,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 16:19:19,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 16:19:19,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 16:19:19,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 16:19:25,modPublic,Sub Main,Start Program
+20-Sep-19 16:19:25,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 16:24:26,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 16:24:26,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 16:24:26,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:24:27,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 16:24:27,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:24:27,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:24:29,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 16:24:29,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:24:29,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 16:24:29,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 16:24:29,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 16:24:29,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 16:24:29,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 16:24:34,modPublic,Sub Main,Start Program
+20-Sep-19 16:24:34,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 16:29:35,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 16:29:35,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 16:29:35,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:29:36,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 16:29:36,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:29:36,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:29:37,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 16:29:37,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:29:37,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 16:29:37,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 16:29:37,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 16:29:37,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 16:29:37,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 16:29:43,modPublic,Sub Main,Start Program
+20-Sep-19 16:29:43,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 16:34:44,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 16:34:44,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 16:34:44,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:34:45,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 16:34:45,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:34:45,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:34:47,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 16:34:47,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:34:47,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 16:34:47,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 16:34:47,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 16:34:47,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 16:34:47,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 16:34:53,modPublic,Sub Main,Start Program
+20-Sep-19 16:34:53,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 16:39:54,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 16:39:54,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 16:39:54,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:39:55,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 16:39:55,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:39:55,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:39:56,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 16:39:56,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:39:56,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 16:39:56,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 16:39:56,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 16:39:56,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 16:39:56,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 16:40:02,modPublic,Sub Main,Start Program
+20-Sep-19 16:40:02,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 16:45:03,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 16:45:03,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 16:45:03,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:45:04,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 16:45:04,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:45:04,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:45:05,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 16:45:05,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:45:05,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 16:45:05,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 16:45:05,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 16:45:05,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 16:45:05,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 16:45:10,modPublic,Sub Main,Start Program
+20-Sep-19 16:45:10,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 16:50:11,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 16:50:11,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 16:50:11,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:50:12,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 16:50:12,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:50:12,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:50:13,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 16:50:13,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:50:13,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 16:50:13,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 16:50:13,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 16:50:13,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 16:50:13,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 16:50:19,modPublic,Sub Main,Start Program
+20-Sep-19 16:50:19,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 16:55:20,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 16:55:20,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 16:55:20,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:55:21,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 16:55:21,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:55:21,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:55:22,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 16:55:22,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 16:55:22,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 16:55:22,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 16:55:22,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 16:55:22,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 16:55:22,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 16:55:27,modPublic,Sub Main,Start Program
+20-Sep-19 16:55:27,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 17:00:28,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 17:00:28,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 17:00:28,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:00:29,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 17:00:29,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:00:29,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:00:30,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 17:00:30,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:00:30,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 17:00:30,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 17:00:30,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 17:00:30,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 17:00:30,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 17:00:35,modPublic,Sub Main,Start Program
+20-Sep-19 17:00:35,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 17:05:36,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 17:05:36,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 17:05:36,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:05:37,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 17:05:37,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:05:37,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:05:38,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 17:05:38,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:05:38,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 17:05:38,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 17:05:38,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 17:05:38,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 17:05:38,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 17:05:44,modPublic,Sub Main,Start Program
+20-Sep-19 17:05:44,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 17:10:45,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 17:10:45,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 17:10:45,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:10:46,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 17:10:46,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:10:46,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:10:47,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 17:10:47,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:10:47,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 17:10:47,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 17:10:47,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 17:10:47,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 17:10:47,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 17:10:52,modPublic,Sub Main,Start Program
+20-Sep-19 17:10:52,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 17:15:53,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 17:15:53,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 17:15:53,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:15:54,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 17:15:54,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:15:54,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:15:55,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 17:15:55,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:15:55,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 17:15:55,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 17:15:55,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 17:15:55,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 17:15:55,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 17:16:00,modPublic,Sub Main,Start Program
+20-Sep-19 17:16:00,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 17:21:01,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 17:21:01,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 17:21:01,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:21:02,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 17:21:02,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:21:02,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:21:04,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 17:21:04,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:21:04,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 17:21:04,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 17:21:04,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 17:21:04,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 17:21:04,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 17:21:08,modPublic,Sub Main,Start Program
+20-Sep-19 17:21:08,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 17:26:09,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 17:26:09,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 17:26:09,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:26:10,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 17:26:10,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:26:10,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:26:11,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 17:26:11,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:26:11,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 17:26:11,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 17:26:11,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 17:26:11,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 17:26:11,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 17:26:17,modPublic,Sub Main,Start Program
+20-Sep-19 17:26:17,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 17:31:18,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 17:31:18,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 17:31:18,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:31:19,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 17:31:19,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:31:19,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:31:21,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 17:31:21,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:31:21,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 17:31:21,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 17:31:21,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 17:31:21,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 17:31:21,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 17:31:25,modPublic,Sub Main,Start Program
+20-Sep-19 17:31:25,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 17:36:26,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 17:36:26,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 17:36:26,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:36:27,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 17:36:27,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:36:27,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:36:29,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 17:36:29,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:36:29,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 17:36:29,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 17:36:29,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 17:36:29,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 17:36:29,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 17:36:33,modPublic,Sub Main,Start Program
+20-Sep-19 17:36:33,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 17:41:34,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 17:41:34,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 17:41:34,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:41:35,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 17:41:35,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:41:35,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:41:37,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 17:41:37,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:41:37,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 17:41:37,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 17:41:37,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 17:41:37,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 17:41:37,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 17:41:41,modPublic,Sub Main,Start Program
+20-Sep-19 17:41:41,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 17:46:42,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 17:46:42,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 17:46:42,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:46:43,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 17:46:43,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:46:43,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:46:45,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 17:46:45,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:46:45,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 17:46:45,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 17:46:45,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 17:46:45,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 17:46:45,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 17:46:49,modPublic,Sub Main,Start Program
+20-Sep-19 17:46:49,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute
+20-Sep-19 17:51:50,frmMain,Timer1_Timer,Execute Timer and OpenTextFileC:\xampp\htdocs\hrms_rider\setting\Setip.dat
+20-Sep-19 17:51:50,frmMain,OpenKoneksiMesin,Read Status Machine
+20-Sep-19 17:51:50,frmMain,OpenKoneksiMesin,Connect 192.168.1.211   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:51:51,frmMain,OpenKoneksiMesin,192.168.1.211 Request Time OUT  
+20-Sep-19 17:51:51,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:51:51,frmMain,OpenKoneksiMesin,Connect 192.168.1.212   C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:51:52,frmMain,OpenKoneksiMesin,192.168.1.212 Request Time OUT  
+20-Sep-19 17:51:52,frmMain,OpenKoneksiMesin,END SAVE STATUS To C:\xampp\htdocs\hrms_rider\setting\..\Status\Status.dat
+20-Sep-19 17:51:52,frmMain,TarikData,Start Collect Data from 192.168.1.211    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 17:51:52,frmMain,TarikData,MAchine Not Online from 1
+20-Sep-19 17:51:52,frmMain,TarikData,Start Collect Data from 192.168.1.212    C:\xampp\htdocs\hrms_rider\setting\..\RD\20190920.dat
+20-Sep-19 17:51:52,frmMain,TarikData,MAchine Not Online from 2
+20-Sep-19 17:51:52,frmMain,Timer1,PROGRAM WILL BE CLOSE 
+
+
+20-Sep-19 17:51:57,modPublic,Sub Main,Start Program
+20-Sep-19 17:51:57,frmMain,Form_Load,Loading Form and active Timer2 Interval 1000 and wait 5 minute

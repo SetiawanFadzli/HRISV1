@@ -1,0 +1,16 @@
+dodi, 2021-04-14, 09:49:24, Approve Request Leave Permit, Add, 10000083 | 2021-04-07
+dodi, 2021-04-14, 09:49:24, Approve Request Leave Permit, Add, 10000083 | 2021-04-08
+dodi, 2021-04-14, 09:49:24, Approve Request Leave Permit, Add, 10000083 | 2021-04-09
+dodi, 2021-04-14, 10:04:56, Delete Request Leave Permit, Canceled, 10000083 | 2021-04-07
+dodi, 2021-04-14, 10:07:44, Delete Request Leave Permit, Canceled, 10000083 | 2021-04-08
+admin, 2021-04-14, 11:09:54, Table Annual Leave, Delete, 
+admin, 2021-04-14, 11:10:39, Table Annual Leave, Delete, 
+admin, 2021-04-14, 11:19:35, Setting Annual Leave, Update,  => 6
+admin, 2021-04-14, 11:20:57, Setting Annual Leave, Update,  => 6
+admin, 2021-04-14, 11:21:12, Setting Annual Leave, Update,  => 6
+admin, 2021-04-14, 11:24:23, Setting Annual Leave, Update, 2021 => 6
+admin, 2021-04-14, 11:24:46, Setting Annual Leave, Update,  => 6
+admin, 2021-04-14, 11:29:57, Setting Annual Leave, Update,  => 6
+admin, 2021-04-14, 11:45:11, Setting Annual Leave, Update,  => 6
+admin, 2021-04-14, 11:45:39, Setting Annual Leave, Update,  => 6
+dodi, 2021-04-14, 14:55:43, Approve Request Leave Permit, Add, 10000367 | 2021-04-09

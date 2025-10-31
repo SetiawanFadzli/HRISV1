@@ -1,0 +1,55 @@
+admin, 2019-12-05, 08:27:57, Attendance Shift Change, Add, 201912050827571
+admin, 2019-12-05, 08:28:28, Attendance Shift Change, Add, 201912050828281
+admin, 2019-12-05, 08:32:42, Attendance Shift Change, Add, 201912050832421
+admin, 2019-12-05, 08:33:06, Attendance Shift Change, Add, 201912050833061
+admin, 2019-12-05, 08:58:40, Attendance Shift Change, Add, 201912050858401
+dodi, 2019-12-05, 09:20:00, Master Employee, Update, 31000044
+dodi, 2019-12-05, 09:20:00, Change ID, Update, 31000044 To 31000044
+dodi, 2019-12-05, 09:24:36, Master Employee, Update, 31000044
+dodi, 2019-12-05, 09:24:36, Change ID, Update, 31000044 To 31000044
+dodi, 2019-12-05, 09:29:15, Master Employee, Update, 31000044
+dodi, 2019-12-05, 09:29:15, Change ID, Update, 31000044 To 31000044
+dodi, 2019-12-05, 09:31:50, Master Employee, Update, 31000044
+dodi, 2019-12-05, 09:31:50, Change ID, Update, 31000044 To 31000044
+dodi, 2019-12-05, 09:32:15, Master Employee, Update, 31000044
+dodi, 2019-12-05, 09:32:15, Change ID, Update, 31000044 To 31000044
+admin, 2019-12-05, 10:02:17, Payroll Lock Process, Add/Update, -----
+admin, 2019-12-05, 10:11:18, Payroll Lock Process, Add/Update, -----
+admin, 2019-12-05, 10:12:33, Payroll Lock Process, Add/Update, -----
+admin, 2019-12-05, 10:15:04, Payroll Lock Process, Add/Update, -----
+toto, 2019-12-05, 10:24:51, Attendance Shift Change, Add, 201912051024511
+admin, 2019-12-05, 10:35:46, Payroll Lock Process, Add/Update, -----
+admin, 2019-12-05, 10:35:58, Payroll Lock Process, Add/Update, -----
+admin, 2019-12-05, 10:36:43, Payroll Lock Process, Add/Update, -----
+admin, 2019-12-05, 10:37:44, Payroll Lock Process, Add/Update, -----
+admin, 2019-12-05, 10:38:26, Payroll Lock Process, Add/Update, -----
+admin, 2019-12-05, 10:39:27, Payroll Lock Process, Add/Update, -----
+admin, 2019-12-05, 10:39:37, Payroll Lock Process, Add/Update, -----
+admin, 2019-12-05, 10:40:06, Payroll Lock Process, Add/Update, -----
+admin, 2019-12-05, 11:15:41, Attendance Late Permit, Add, 10000366
+admin, 2019-12-05, 11:27:08, Attendance Late Permit, Add, 61000512
+admin, 2019-12-05, 11:34:16, Attendance Late Permit, Delete, 201909090929006
+admin, 2019-12-05, 11:51:09, Attendance Leave Permit, Add, 41000110
+admin, 2019-12-05, 13:09:57, Attendance Manual Input, Add, 31000085
+admin, 2019-12-05, 13:13:11, Attendance Manual Input, Add, 31000085
+admin, 2019-12-05, 13:24:02, Attendance Manual Input, Delete, 31000085
+admin, 2019-12-05, 13:24:02, Attendance Manual Input, Delete, 31000085
+admin, 2019-12-05, 13:27:23, Attendance Manual Input, Delete, 31000044
+admin, 2019-12-05, 13:27:39, Attendance Manual Input, Delete, 10000369
+admin, 2019-12-05, 13:29:14, Attendance Manual Input, Delete, 31000044
+admin, 2019-12-05, 13:30:41, Attendance Manual Input, Delete, 41000095
+admin, 2019-12-05, 13:31:06, Attendance Manual Input, Delete, 10000084
+admin, 2019-12-05, 14:20:51, Attendance Overtime Letter, Update, 20191217100000301 
+admin, 2019-12-05, 14:56:51, Attendance Shift Change, Add, 201912051456511
+admin, 2019-12-05, 14:56:51, Attendance Shift Change, Add, 201912051456512
+admin, 2019-12-05, 14:56:51, Attendance Shift Change, Add, 201912051456513
+admin, 2019-12-05, 16:03:18, Payroll Lock Process, Add/Update, -----
+admin, 2019-12-05, 16:03:27, Payroll Lock Process, Add/Update, -----
+admin, 2019-12-05, 16:03:38, Payroll Lock Process, Add/Update, -----
+admin, 2019-12-05, 16:03:57, Payroll Lock Process, Add/Update, -----
+admin, 2019-12-05, 16:04:13, Attendance Late Permit, Add, 51000024
+admin, 2019-12-05, 16:04:19, Attendance Late Permit, Delete, 201912051115419
+admin, 2019-12-05, 16:05:19, Attendance Leave Permit, Add, 41000085
+admin, 2019-12-05, 16:10:40, Attendance Leave Permit, Delete, 201912051605196
+admin, 2019-12-05, 16:15:16, Attendance Manual Input, Add, 31000086
+admin, 2019-12-05, 16:16:24, Attendance Manual Input, Delete, 31000086

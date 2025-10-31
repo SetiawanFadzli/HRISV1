@@ -1,0 +1,5 @@
+toto, 2019-11-20, 08:46:00, Payroll Lock Process, Add/Update, -----
+toto, 2019-11-20, 13:39:12, Payroll BPJS Transaction List, Delete, 21000092201911201328310r7Q9
+toto, 2019-11-20, 13:40:20, Payroll BPJS Transaction List, Delete, 2100050120191120134000qTKyi
+admin, 2019-11-20, 15:19:05, Periode Payroll, Payroll, admin
+admin, 2019-11-20, 15:24:15, Periode Payroll, Payroll, admin

@@ -1,0 +1,32 @@
+dodi, 2020-08-05, 09:35:46, Employee External, Add, 
+dodi, 2020-08-05, 09:35:59, Employee External, Add, 
+dodi, 2020-08-05, 09:36:13, Employee External, Add, 
+dodi, 2020-08-05, 09:36:54, Employee External, Add, 
+toto, 2020-08-05, 09:42:43, Attendance Shift Change, Add, 202008050942431
+toto, 2020-08-05, 09:47:50, Attendance Shift Change, Add, 20200805094750
+admin, 2020-08-05, 11:32:21, Attendance Leave Permit, Add, 21000057
+admin, 2020-08-05, 11:32:21, Attendance Leave Permit, Add, 31000928
+admin, 2020-08-05, 11:32:21, Attendance Leave Permit, Add, 31000106
+admin, 2020-08-05, 11:52:39, Master Employee, Update, 21000057
+admin, 2020-08-05, 11:52:39, Change ID, Update, 21000057 To 21000057
+admin, 2020-08-05, 11:53:26, Master Employee, Update, 21000057
+admin, 2020-08-05, 11:53:26, Change ID, Update, 21000057 To 21000057
+admin, 2020-08-05, 13:24:24, Employee External, Delete, 
+admin, 2020-08-05, 13:24:24, Employee External, Delete, 
+admin, 2020-08-05, 13:24:24, Employee External, Delete, 
+admin, 2020-08-05, 13:31:14, Employee External, Delete, 
+admin, 2020-08-05, 13:31:14, Employee External, Delete, 
+admin, 2020-08-05, 13:32:10, Employee External, Delete, 10
+admin, 2020-08-05, 13:32:10, Employee External, Delete, 11
+admin, 2020-08-05, 13:33:29, Employee External, Delete, 9
+admin, 2020-08-05, 13:33:29, Employee External, Delete, 12
+admin, 2020-08-05, 13:33:30, Employee External, Delete, 13
+admin, 2020-08-05, 14:03:05, Employee External, Delete, 17
+admin, 2020-08-05, 14:04:50, Employee External, Delete, 18
+admin, 2020-08-05, 14:07:42, Employee External, Delete, 4
+admin, 2020-08-05, 14:08:18, Employee External, Delete, 19
+admin, 2020-08-05, 14:08:47, Employee External, Delete, 20
+admin, 2020-08-05, 14:10:00, Employee External, Delete, 21
+admin, 2020-08-05, 14:13:03, Employee External, Delete, 21
+admin, 2020-08-05, 14:13:51, Employee External, Delete, 21
+toto, 2020-08-05, 14:58:22, Periode Payroll, Payroll, toto

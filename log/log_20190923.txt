@@ -1,0 +1,60 @@
+admin, 2019-09-23, 08:30:08, Log Sick Employee, Add, 31000085
+admin, 2019-09-23, 08:30:08, Log Sick Employee, Add, 31000085
+admin, 2019-09-23, 09:04:55, Table Skill, Add, 
+admin, 2019-09-23, 09:04:55, Table Skill, Add, 
+admin, 2019-09-23, 09:27:18, Table Skill, Add, 1.jpg
+admin, 2019-09-23, 09:27:18, Table Skill, Add, 1.jpg
+admin, 2019-09-23, 09:29:52, Table Skill, Add, 1.jpg
+admin, 2019-09-23, 09:29:53, Table Skill, Add, 1.jpg
+admin, 2019-09-23, 09:44:59, Table Skill, Add, 1.jpg
+admin, 2019-09-23, 09:44:59, Table Skill, Add, 1.jpg
+admin, 2019-09-23, 09:52:00, Table Skill, Add, 1.jpg
+admin, 2019-09-23, 09:52:00, Table Skill, Add, 1.jpg
+toto, 2019-09-23, 10:19:29, Attendance Overtime Letter, Delete, 20190925031001645793
+toto, 2019-09-23, 10:19:29, Attendance Overtime Letter, Delete, 20190925031001645815
+toto, 2019-09-23, 10:19:29, Attendance Overtime Letter, Delete, 20190925031001645807
+toto, 2019-09-23, 10:19:29, Attendance Overtime Letter, Delete, 20190925031001645163
+toto, 2019-09-23, 10:19:29, Attendance Overtime Letter, Delete, 20190925031001645526
+toto, 2019-09-23, 10:19:29, Attendance Overtime Letter, Delete, 20190925031001645508
+toto, 2019-09-23, 10:19:29, Attendance Overtime Letter, Delete, 2019092503100164582
+toto, 2019-09-23, 10:19:29, Attendance Overtime Letter, Delete, 20190925031001645686
+dodi, 2019-09-23, 10:20:24, Master Employee, Add, 99999999
+dodi, 2019-09-23, 10:20:24, Change ID, Update, 99999999 To 99999999
+dodi, 2019-09-23, 10:30:19, Master Employee AND Master Personal, Delete, 99999999
+admin, 2019-09-23, 10:40:53, Table Skill, Add, 1
+admin, 2019-09-23, 10:40:54, Table Skill, Add, 1
+admin, 2019-09-23, 11:20:43, Table Skill, Delete, 1
+admin, 2019-09-23, 11:20:43, Table Skill, Delete, 2
+admin, 2019-09-23, 11:25:30, Table Skill, Add, 21000092
+admin, 2019-09-23, 11:25:30, Table Skill, Add, 21000092
+admin, 2019-09-23, 11:28:12, Table Skill, Add, 21000092
+admin, 2019-09-23, 11:28:12, Table Skill, Add, 21000092
+admin, 2019-09-23, 11:32:20, Table Skill, Delete, 5
+admin, 2019-09-23, 11:32:20, Table Skill, Delete, 6
+admin, 2019-09-23, 11:33:37, Table Skill, Add, 21000092
+admin, 2019-09-23, 11:33:38, Table Skill, Add, 21000092
+admin, 2019-09-23, 11:33:44, Table Skill, Delete, 7
+admin, 2019-09-23, 11:33:45, Table Skill, Delete, 8
+admin, 2019-09-23, 13:15:59, Table Skill, Add, 21000092
+admin, 2019-09-23, 13:15:59, Table Skill, Add, 21000092
+dodi, 2019-09-23, 13:25:44, Attendance Shift Change, Update, 20190911164243 => 20190911164243
+dodi, 2019-09-23, 13:32:08, Attendance Shift Change, Add, 20190923133208
+admin, 2019-09-23, 13:51:37, Table Skill, Delete, 10
+admin, 2019-09-23, 13:52:19, Log Sick Employee, Add, 21000092
+admin, 2019-09-23, 13:52:42, Table Skill, Delete, 11
+admin, 2019-09-23, 13:53:31, Log Sick Employee, Add, 21000092
+admin, 2019-09-23, 13:54:18, Table Skill, Delete, 12
+admin, 2019-09-23, 13:55:04, Log Sick Employee, Add, 21000092
+admin, 2019-09-23, 14:00:54, Table Skill, Delete, 13
+admin, 2019-09-23, 14:22:49, Log Sick Employee, Add, 21000092
+admin, 2019-09-23, 14:24:02, Table Skill, Delete, 14
+admin, 2019-09-23, 14:27:18, Log Sick Employee, Add, 21000092
+admin, 2019-09-23, 14:30:15, Table Skill, Delete, 15
+admin, 2019-09-23, 14:32:54, Log Sick Employee, Add, 21000092
+admin, 2019-09-23, 14:44:45, Log Sick Employee, Add, 41000134
+admin, 2019-09-23, 14:56:37, Attendance Overtime Letter, Add, 31001110
+admin, 2019-09-23, 14:56:47, Attendance Overtime Letter, Update, 20190706031001110983
+dodi, 2019-09-23, 15:46:34, Payroll Overtime, Update, Staff | everyday | 
+dodi, 2019-09-23, 15:46:53, Payroll Overtime, Update, Staff | holiday |  
+admin, 2019-09-23, 16:09:18, Master Employee, Update, 31001110
+admin, 2019-09-23, 16:09:18, Change ID, Update, 31001110 To 31001110

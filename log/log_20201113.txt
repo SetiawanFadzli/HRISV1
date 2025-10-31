@@ -1,0 +1,5 @@
+admin, 2020-11-13, 09:15:51, , Delete, 81
+admin, 2020-11-13, 09:15:51, , Delete, 
+admin, 2020-11-13, 09:20:54, , Delete, 82
+admin, 2020-11-13, 09:20:54, , Delete, 
+santi, 2020-11-13, 14:32:40, Attendance Leave Permit, Add, 10000082

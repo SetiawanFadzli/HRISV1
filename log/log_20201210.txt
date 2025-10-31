@@ -1,0 +1,16 @@
+admin, 2020-12-10, 08:15:10, Employee External, Delete, 1
+admin, 2020-12-10, 08:24:26, Table Grade, Delete, 14
+admin, 2020-12-10, 08:24:26, Table Grade, Delete, 
+admin, 2020-12-10, 08:24:35, Table Grade, Delete, 9
+admin, 2020-12-10, 08:24:47, Table Grade, Delete, 1
+admin, 2020-12-10, 08:25:04, Table Grade, Delete, 1
+admin, 2020-12-10, 08:32:12, Transport Allowance, Delete, 2
+admin, 2020-12-10, 08:32:34, Transport Allowance, Delete, 2
+admin, 2020-12-10, 08:44:38, Transport Allowance, Delete, PR30K
+admin, 2020-12-10, 08:44:44, Transport Allowance, Delete, PR20K
+admin, 2020-12-10, 08:48:21, Meal Allowance, Delete, Staff
+admin, 2020-12-10, 08:48:46, Meal Allowance, Delete, Staff
+admin, 2020-12-10, 08:56:07, Attendance Leave Permit, Delete, 7
+admin, 2020-12-10, 08:56:32, Attendance Leave Permit, Delete, 7
+admin, 2020-12-10, 08:59:46, Attendance Leave Permit, Delete, 4
+admin, 2020-12-10, 09:00:17, Attendance Leave Permit, Delete, 4

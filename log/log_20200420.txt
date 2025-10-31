@@ -1,0 +1,8 @@
+dodi, 2020-04-20, 09:46:16, Payroll Lock Process, Add/Update, -----
+dodi, 2020-04-20, 09:46:28, Payroll Lock Process, Add/Update, -----
+dodi, 2020-04-20, 09:46:32, Attendance Manual Input, Add, 21000057
+dodi, 2020-04-20, 09:46:32, Attendance Manual Input, Add, 21000058
+dodi, 2020-04-20, 09:46:32, Attendance Manual Input, Add, 31000229
+dodi, 2020-04-20, 10:19:23, Attendance Manual Input, Add, 31001645
+dodi, 2020-04-20, 10:19:23, Attendance Manual Input, Add, 21000058
+dodi, 2020-04-20, 10:19:23, Attendance Manual Input, Add, 31000229

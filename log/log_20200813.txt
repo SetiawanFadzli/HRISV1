@@ -1,0 +1,15 @@
+dodi, 2020-08-13, 09:26:04, Table Language, Add, 
+dodi, 2020-08-13, 09:26:19, Table Language, Add, 
+dodi, 2020-08-13, 09:26:50, Table Language, Add, 
+dodi, 2020-08-13, 09:27:27, Log Language Employee, Add, 21000092
+dodi, 2020-08-13, 09:34:37, Log Language Employee, Update, 21000092 | 1,English
+dodi, 2020-08-13, 09:40:08, Table Language, Update, 3 => 3
+dodi, 2020-08-13, 11:01:41, Employee External, Update,  => 5
+dodi, 2020-08-13, 11:02:09, Employee External, Delete, 5
+dodi, 2020-08-13, 11:02:09, Employee External, Delete, 6
+dodi, 2020-08-13, 11:02:09, Employee External, Delete, 7
+dodi, 2020-08-13, 11:02:09, Employee External, Delete, 8
+dodi, 2020-08-13, 11:02:31, Employee External, Add, 
+dodi, 2020-08-13, 11:08:57, Employee External, Add, 
+dodi, 2020-08-13, 11:09:17, Employee External, Add, 
+dodi, 2020-08-13, 11:09:36, Employee External, Add, 

@@ -1,0 +1,16 @@
+toto, 2020-06-30, 09:18:02, Manual Input Hari/Waktu Payroll, Add, 61000518
+toto, 2020-06-30, 11:04:20, Manual Input Hari/Waktu Payroll, Update, 61000518 | 
+toto, 2020-06-30, 11:06:58, Attendance Leave Permit, Delete, 1
+toto, 2020-06-30, 11:07:30, Manual Input Hari/Waktu Payroll, Add, 61000518
+admin, 2020-06-30, 11:14:42, Manual Input Hari/Waktu Payroll, Update, 61000518 | 
+admin, 2020-06-30, 11:14:56, Manual Input Hari/Waktu Payroll, Update, 61000518 | 
+toto, 2020-06-30, 11:15:35, Manual Input Hari/Waktu Payroll, Update, 61000518 | 
+toto, 2020-06-30, 11:25:12, Attendance Leave Permit, Delete, 2
+toto, 2020-06-30, 11:25:37, Manual Input Hari/Waktu Payroll, Add, 61000518
+toto, 2020-06-30, 11:25:56, Manual Input Hari/Waktu Payroll, Update, 61000518 | 
+toto, 2020-06-30, 11:26:11, Manual Input Hari/Waktu Payroll, Update, 61000518 | 
+toto, 2020-06-30, 13:07:34, Attendance Manual Input, Add, 71001170
+toto, 2020-06-30, 13:07:34, Attendance Manual Input, Add, 71001170
+toto, 2020-06-30, 13:10:49, Attendance Shift Change, Add, 202006301310491
+admin, 2020-06-30, 14:29:41, Manual Input Hari/Waktu Payroll, Add, 71001847
+toto, 2020-06-30, 14:45:35, Manual Input Hari/Waktu Payroll, Add, 71001802

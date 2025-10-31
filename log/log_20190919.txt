@@ -1,0 +1,108 @@
+admin, 2019-09-19, 08:28:11, Attendance Shift Change, Add, 20190919082811
+admin, 2019-09-19, 08:37:26, Attendance Shift Change, Add, 20190919083726
+admin, 2019-09-19, 08:41:26, Attendance Shift Change, Add, 20190919084126
+admin, 2019-09-19, 08:58:04, Attendance Shift Change, Update, 20190919084308 => 20190919084308
+admin, 2019-09-19, 08:58:15, Attendance Shift Change, Delete, 20190919084308
+admin, 2019-09-19, 08:58:15, Attendance Shift Change, Delete, 20190919084126
+admin, 2019-09-19, 08:58:15, Attendance Shift Change, Delete, 20190919083726
+admin, 2019-09-19, 08:58:15, Attendance Shift Change, Delete, 20190919082811
+admin, 2019-09-19, 08:58:15, Attendance Shift Change, Delete, 20190911164330
+admin, 2019-09-19, 08:58:15, Attendance Shift Change, Delete, 20190911164314
+admin, 2019-09-19, 08:58:15, Attendance Shift Change, Delete, 20190911164259
+toto, 2019-09-19, 11:21:06, Attendance Overtime Letter, Add, 10000365,10000128,10000129
+toto, 2019-09-19, 11:48:13, Master Employee, Update, 31001645
+toto, 2019-09-19, 11:48:13, Change ID, Update, 31001645 To 31001645
+toto, 2019-09-19, 11:48:36, Master Employee, Update, 10000365
+toto, 2019-09-19, 11:48:36, Change ID, Update, 10000365 To 10000365
+toto, 2019-09-19, 11:48:51, Master Employee, Update, 10000208
+toto, 2019-09-19, 11:48:51, Change ID, Update, 10000208 To 10000208
+toto, 2019-09-19, 13:19:59, Attendance Overtime Letter, Add, 31001645
+toto, 2019-09-19, 13:19:59, Attendance Overtime Letter, Add, 10000365
+toto, 2019-09-19, 13:19:59, Attendance Overtime Letter, Add, 10000208
+toto, 2019-09-19, 13:19:59, Attendance Overtime Letter, Add, 10000129
+toto, 2019-09-19, 13:19:59, Attendance Overtime Letter, Add, 31001645,10000365,10000208,10000129
+toto, 2019-09-19, 13:33:24, , Add, Overtime item 
+toto, 2019-09-19, 13:34:29, Payroll Loan List, Delete, 4
+toto, 2019-09-19, 13:36:34, , Add, Overtime item 
+toto, 2019-09-19, 13:44:36, , Add, Overtime item 
+toto, 2019-09-19, 14:48:04, Attendance Overtime Letter, Add, 
+toto, 2019-09-19, 14:48:04, Attendance Overtime Letter, Add, 
+dodi, 2019-09-19, 14:54:44, Attendance Leave Permit, Add, 21000092
+toto, 2019-09-19, 14:56:27, Attendance Overtime Letter, Add, 10000365
+toto, 2019-09-19, 14:56:27, Attendance Overtime Letter, Add, 10000365
+toto, 2019-09-19, 14:56:35, Attendance Overtime Letter, Delete, 2019091901000036586
+toto, 2019-09-19, 15:21:14, Attendance Overtime Letter, Add, 10000365
+toto, 2019-09-19, 15:21:40, Attendance Overtime Letter, Delete, 20190919010000365109
+toto, 2019-09-19, 15:22:28, Attendance Overtime Letter, Add, 10000208
+toto, 2019-09-19, 15:23:06, Attendance Overtime Letter, Delete, 20190919010000208212
+toto, 2019-09-19, 15:25:09, Attendance Overtime Letter, Add, 10000208
+toto, 2019-09-19, 15:25:39, Attendance Overtime Letter, Delete, 20190919010000208577
+toto, 2019-09-19, 15:25:43, Attendance Overtime Letter, Add, 10000365
+toto, 2019-09-19, 15:26:31, Attendance Overtime Letter, Delete, 20190919010000208577
+toto, 2019-09-19, 15:26:35, Attendance Overtime Letter, Delete, 20190919010000365740
+toto, 2019-09-19, 15:26:59, Attendance Overtime Letter, Add, 10000365
+toto, 2019-09-19, 15:29:02, Attendance Overtime Letter, Add, 10000365
+toto, 2019-09-19, 15:29:27, Attendance Overtime Letter, Add, 10000365
+toto, 2019-09-19, 15:29:46, Attendance Overtime Letter, Delete, 20190919010000365587
+toto, 2019-09-19, 15:29:46, Attendance Overtime Letter, Delete, 20190919010000365686
+toto, 2019-09-19, 15:29:46, Attendance Overtime Letter, Delete, 20190919010000365100
+toto, 2019-09-19, 15:29:58, Attendance Overtime Letter, Add, 10000365
+toto, 2019-09-19, 15:30:33, Attendance Overtime Letter, Add, 10000365
+toto, 2019-09-19, 15:30:55, Attendance Overtime Letter, Delete, 20190919010000365318
+toto, 2019-09-19, 15:30:56, Attendance Overtime Letter, Delete, 20190919010000365605
+toto, 2019-09-19, 15:31:58, Attendance Overtime Letter, Add, 10000208
+toto, 2019-09-19, 15:32:05, Attendance Overtime Letter, Delete, 20190919010000208851
+toto, 2019-09-19, 15:37:34, Attendance Overtime Letter, Add, 10000208
+toto, 2019-09-19, 15:38:02, Attendance Overtime Letter, Delete, 20190919010000208150
+toto, 2019-09-19, 15:38:10, Attendance Overtime Letter, Add, 10000127
+toto, 2019-09-19, 15:38:39, Attendance Overtime Letter, Delete, 20190919010000127313
+toto, 2019-09-19, 15:38:45, Attendance Overtime Letter, Add, 10000127
+toto, 2019-09-19, 15:38:51, Attendance Overtime Letter, Delete, 20190919010000127998
+toto, 2019-09-19, 15:40:51, Attendance Overtime Letter, Add, 10000208
+toto, 2019-09-19, 15:40:57, Attendance Overtime Letter, Delete, 20190919010000208765
+toto, 2019-09-19, 15:42:30, Attendance Overtime Letter, Delete, 20190919010000208765
+toto, 2019-09-19, 15:49:07, Attendance Overtime Letter, Delete, 20190925210000208880
+toto, 2019-09-19, 15:49:07, Attendance Overtime Letter, Delete, 20190925110000365413
+toto, 2019-09-19, 15:49:07, Attendance Overtime Letter, Delete, 20190925031001645112
+toto, 2019-09-19, 15:49:29, Attendance Overtime Letter, Add, 31001645
+toto, 2019-09-19, 15:49:39, Attendance Overtime Letter, Add, 31001645
+toto, 2019-09-19, 15:51:36, Attendance Overtime Letter, Add, 31001645
+toto, 2019-09-19, 15:52:26, Attendance Overtime Letter, Add, 31001645
+toto, 2019-09-19, 15:52:32, Attendance Overtime Letter, Add, 31001645
+toto, 2019-09-19, 15:53:17, Attendance Overtime Letter, Add, 31001645
+toto, 2019-09-19, 15:54:01, Attendance Overtime Letter, Add, 31001645
+toto, 2019-09-19, 15:54:22, Attendance Overtime Letter, Add, 31001645
+toto, 2019-09-19, 15:55:40, Attendance Overtime Letter, Add, 31001645
+toto, 2019-09-19, 15:59:51, Attendance Overtime Letter, Delete, 20190925031001645117
+toto, 2019-09-19, 15:59:51, Attendance Overtime Letter, Delete, 20190925031001645599
+toto, 2019-09-19, 15:59:51, Attendance Overtime Letter, Delete, 20190925031001645485
+toto, 2019-09-19, 15:59:51, Attendance Overtime Letter, Delete, 20190925031001645281
+toto, 2019-09-19, 15:59:51, Attendance Overtime Letter, Delete, 20190925031001645403
+toto, 2019-09-19, 15:59:51, Attendance Overtime Letter, Delete, 20190925031001645568
+toto, 2019-09-19, 15:59:51, Attendance Overtime Letter, Delete, 20190925031001645144
+admin, 2019-09-19, 16:03:25, Master Employee, Update, 21000092
+admin, 2019-09-19, 16:03:25, Change ID, Update, 21000092 To 21000092
+admin, 2019-09-19, 16:03:37, Master Employee, Update, 21000092
+admin, 2019-09-19, 16:03:37, Change ID, Update, 21000092 To 21000092
+toto, 2019-09-19, 16:04:42, Attendance Overtime Letter, Add, 31001645
+toto, 2019-09-19, 16:05:09, Attendance Overtime Letter, Delete, 20190925031001645361
+toto, 2019-09-19, 16:05:09, Attendance Overtime Letter, Delete, 20190925031001645581
+toto, 2019-09-19, 16:05:09, Attendance Overtime Letter, Delete, 20190925031001645155
+toto, 2019-09-19, 16:05:38, Attendance Overtime Letter, Add, 31001645
+toto, 2019-09-19, 16:08:13, Attendance Overtime Letter, Add, 31001645
+toto, 2019-09-19, 16:08:45, Attendance Overtime Letter, Delete, 20190925031001645454
+toto, 2019-09-19, 16:08:45, Attendance Overtime Letter, Delete, 20190925031001645519
+toto, 2019-09-19, 16:14:32, Attendance Overtime Letter, Add, 31001645
+toto, 2019-09-19, 16:16:41, Attendance Overtime Letter, Delete, 2019092503100164528
+toto, 2019-09-19, 16:16:55, Attendance Overtime Letter, Add, 31001645
+toto, 2019-09-19, 16:19:03, Attendance Overtime Letter, Add, 31001645
+toto, 2019-09-19, 16:19:16, Attendance Overtime Letter, Delete, 20190925031001645170
+toto, 2019-09-19, 16:19:16, Attendance Overtime Letter, Delete, 20190925031001645499
+toto, 2019-09-19, 16:19:31, Attendance Overtime Letter, Add, 31001645
+toto, 2019-09-19, 16:19:56, Attendance Overtime Letter, Add, 31001645
+toto, 2019-09-19, 16:20:10, Attendance Overtime Letter, Add, 31001645
+toto, 2019-09-19, 16:20:24, Attendance Overtime Letter, Add, 31001645
+toto, 2019-09-19, 16:26:25, Attendance Overtime Letter, Add, 31001645
+toto, 2019-09-19, 16:42:01, Attendance Overtime Letter, Add, 31001645
+toto, 2019-09-19, 16:42:54, Attendance Overtime Letter, Add, 31001645
+toto, 2019-09-19, 16:43:08, Attendance Overtime Letter, Add, 31001645

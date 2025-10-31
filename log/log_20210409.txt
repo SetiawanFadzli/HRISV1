@@ -1,0 +1,5 @@
+everyone, 2021-04-09, 10:04:23, Insert Request Leave Permit, Add, 10000206 | 2021-04-09
+dodi, 2021-04-09, 10:16:17, Pending Request Leave Permit, Pending, No Letter =>202104081321272
+dodi, 2021-04-09, 13:52:48, Cancel Request Leave Permit, Cancel, No Letter =>202104081321272
+dodi, 2021-04-09, 13:53:20, Cancel Request Leave Permit, Cancel, No Letter =>202104071637418
+dodi, 2021-04-09, 14:25:04, Cancel Request Leave Permit, Cancel, No Letter =>202104081513309

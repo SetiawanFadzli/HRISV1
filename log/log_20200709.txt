@@ -1,0 +1,7 @@
+admin, 2020-07-09, 09:58:04, Attendance Leave Permit, Add, 61000538
+dodi, 2020-07-09, 10:05:39, Attendance Leave Permit, Add, 31000388
+admin, 2020-07-09, 11:02:05, Payroll Loan List, Update, 201912271629378
+admin, 2020-07-09, 11:22:34, Setting Parameter, Payroll, 
+toto, 2020-07-09, 11:25:52, Payroll Lock Process, Add/Update, -----
+elva, 2020-07-09, 11:28:33, , Add, 202007091128338
+santi, 2020-07-09, 11:34:43, , Add, 202007091134439

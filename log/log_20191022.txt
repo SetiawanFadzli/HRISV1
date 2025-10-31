@@ -1,0 +1,48 @@
+admin, 2019-10-22, 08:54:38, Table Grade, Add, 
+admin, 2019-10-22, 08:55:06, Table Grade, Add, 
+azzli, 2019-10-22, 10:49:54, Meal Allowance, Add, Tes
+azzli, 2019-10-22, 11:05:58, Meal Allowance, Delete, 
+azzli, 2019-10-22, 11:06:15, Meal Allowance, Delete, 
+azzli, 2019-10-22, 11:06:17, Meal Allowance, Delete, Tes
+azzli, 2019-10-22, 11:07:18, Meal Allowance, Delete, Tes
+azzli, 2019-10-22, 11:07:25, Meal Allowance, Delete, Tes
+azzli, 2019-10-22, 11:07:40, Meal Allowance, Delete, Tes
+azzli, 2019-10-22, 11:08:11, Meal Allowance, Delete, Tes
+azzli, 2019-10-22, 11:12:45, Meal Allowance, Delete, Tes
+admin, 2019-10-22, 11:46:13, Table Other Allowance, Update, ShiftOPR => ShiftOPR
+admin, 2019-10-22, 11:48:22, Table Other Allowance, Update, ShiftOPR => ShiftOPR
+admin, 2019-10-22, 11:48:55, Table Other Allowance, Update, ShiftOPR => ShiftOPR
+azzli, 2019-10-22, 13:24:20, Meal Allowance, Delete, 51000134
+azzli, 2019-10-22, 13:24:20, Meal Allowance, Delete, 51000133
+azzli, 2019-10-22, 13:37:09, Meal Allowance, Delete, 51000134
+azzli, 2019-10-22, 13:37:09, Meal Allowance, Delete, 51000133
+azzli, 2019-10-22, 13:38:56, Meal Allowance, Delete, 51000134
+azzli, 2019-10-22, 13:38:56, Meal Allowance, Delete, 51000133
+azzli, 2019-10-22, 13:38:56, Meal Allowance, Delete, 51000128
+azzli, 2019-10-22, 13:41:33, Meal Allowance, Save, 51000134
+azzli, 2019-10-22, 13:41:33, Meal Allowance, Save, 51000133
+azzli, 2019-10-22, 13:41:33, Meal Allowance, Save, 51000128
+azzli, 2019-10-22, 13:41:45, Meal Allowance, Save, 51000134
+azzli, 2019-10-22, 13:41:45, Meal Allowance, Save, 51000133
+azzli, 2019-10-22, 13:41:45, Meal Allowance, Save, 51000128
+azzli, 2019-10-22, 13:41:45, Meal Allowance, Save, 51000127
+azzli, 2019-10-22, 14:15:46, Meal Allowance, Add, TES
+azzli, 2019-10-22, 14:20:55, Meal Allowance, Delete, TES
+azzli, 2019-10-22, 14:22:27, Meal Allowance, Delete, TES
+azzli, 2019-10-22, 14:29:35, Meal Allowance, Delete, TES
+azzli, 2019-10-22, 14:30:13, Meal Allowance, Save, 51000134
+azzli, 2019-10-22, 14:30:13, Meal Allowance, Save, 51000133
+azzli, 2019-10-22, 14:30:50, Meal Allowance, Save, 51000134
+azzli, 2019-10-22, 14:30:50, Meal Allowance, Save, 51000133
+azzli, 2019-10-22, 14:37:29, Meal Allowance, Save, 51000134
+azzli, 2019-10-22, 14:37:29, Meal Allowance, Save, 51000133
+azzli, 2019-10-22, 14:37:29, Meal Allowance, Save, 51000128
+azzli, 2019-10-22, 14:37:29, Meal Allowance, Save, 51000127
+azzli, 2019-10-22, 15:05:20, Table Transport Allowance, Update,  => 
+azzli, 2019-10-22, 15:28:40, Transport Allowance, Delete, Tes
+azzli, 2019-10-22, 15:31:59, Transport Allowance, Delete, Tes
+azzli, 2019-10-22, 15:34:04, Transport Allowance, Delete, Tes
+azzli, 2019-10-22, 16:14:12, Meal Allowance, Save, 51000134
+azzli, 2019-10-22, 16:14:12, Meal Allowance, Save, 51000133
+azzli, 2019-10-22, 16:17:22, Meal Allowance, Save, 51000134
+azzli, 2019-10-22, 16:17:22, Meal Allowance, Save, 51000133

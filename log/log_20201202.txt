@@ -1,0 +1,63 @@
+dodi, 2020-12-02, 08:17:53, Master Employee AND Master Personal, Delete, 51000410
+dodi, 2020-12-02, 09:59:58, Master Employee, Add, 3
+dodi, 2020-12-02, 09:59:58, Change ID, Update, 3 To 3
+dodi, 2020-12-02, 10:00:43, Master Employee, Update, 3
+dodi, 2020-12-02, 10:00:43, Change ID, Update, 3 To 3
+toto, 2020-12-02, 11:12:54, Table Grade, Update, 6 => 
+toto, 2020-12-02, 13:54:08, Table Other Allowance, Update, staff => staff
+toto, 2020-12-02, 13:59:24, Meal Allowance, Save, 82011245
+toto, 2020-12-02, 13:59:24, Meal Allowance, Save, 82009027
+toto, 2020-12-02, 13:59:24, Meal Allowance, Save, 82009031
+toto, 2020-12-02, 13:59:24, Meal Allowance, Save, 82009029
+toto, 2020-12-02, 13:59:24, Meal Allowance, Save, 82011246
+toto, 2020-12-02, 13:59:24, Meal Allowance, Save, 82008024
+toto, 2020-12-02, 13:59:24, Meal Allowance, Save, 82010241
+toto, 2020-12-02, 13:59:24, Meal Allowance, Save, 82008017
+toto, 2020-12-02, 13:59:24, Meal Allowance, Save, 82008016
+toto, 2020-12-02, 13:59:24, Meal Allowance, Save, 82008018
+toto, 2020-12-02, 13:59:24, Meal Allowance, Save, 82009025
+toto, 2020-12-02, 13:59:24, Meal Allowance, Save, 82008010
+toto, 2020-12-02, 13:59:24, Meal Allowance, Save, 82011248
+toto, 2020-12-02, 13:59:24, Meal Allowance, Save, 82009030
+toto, 2020-12-02, 13:59:24, Meal Allowance, Save, 82012250
+toto, 2020-12-02, 13:59:24, Meal Allowance, Save, 82010238
+toto, 2020-12-02, 13:59:24, Meal Allowance, Save, 82008022
+toto, 2020-12-02, 13:59:24, Meal Allowance, Save, 82008019
+toto, 2020-12-02, 13:59:24, Meal Allowance, Save, 82011243
+toto, 2020-12-02, 13:59:24, Meal Allowance, Save, 82009237
+toto, 2020-12-02, 13:59:24, Meal Allowance, Save, 82009026
+toto, 2020-12-02, 13:59:24, Meal Allowance, Save, 82008013
+toto, 2020-12-02, 13:59:24, Meal Allowance, Save, 82008021
+toto, 2020-12-02, 13:59:24, Meal Allowance, Save, 82009028
+toto, 2020-12-02, 13:59:24, Meal Allowance, Save, 82011247
+toto, 2020-12-02, 13:59:24, Meal Allowance, Save, 82008023
+toto, 2020-12-02, 13:59:24, Meal Allowance, Save, 82010240
+toto, 2020-12-02, 13:59:24, Meal Allowance, Save, 82008015
+toto, 2020-12-02, 13:59:24, Meal Allowance, Save, 82008020
+toto, 2020-12-02, 13:59:24, Meal Allowance, Save, 82007008
+toto, 2020-12-02, 13:59:24, Meal Allowance, Save, 82012249
+toto, 2020-12-02, 13:59:24, Meal Allowance, Save, 82008012
+toto, 2020-12-02, 13:59:25, Meal Allowance, Save, 82008011
+toto, 2020-12-02, 13:59:25, Meal Allowance, Save, 82007006
+toto, 2020-12-02, 13:59:25, Meal Allowance, Save, 82010239
+toto, 2020-12-02, 13:59:25, Meal Allowance, Save, 82011244
+toto, 2020-12-02, 13:59:25, Meal Allowance, Save, 82008014
+toto, 2020-12-02, 13:59:25, Meal Allowance, Save, 82008009
+toto, 2020-12-02, 13:59:25, Meal Allowance, Save, 82010242
+toto, 2020-12-02, 13:59:25, Meal Allowance, Save, 82007007
+toto, 2020-12-02, 14:00:05, Table Grade, Add, 
+toto, 2020-12-02, 14:00:12, Table Grade, Delete, 10
+toto, 2020-12-02, 16:15:09, Table Grade, Add, 
+toto, 2020-12-02, 16:15:24, Table Grade, Update, 11 => 
+toto, 2020-12-02, 16:15:35, Table Grade, Delete, 11
+toto, 2020-12-02, 16:23:19, Table Grade, Update, 6 => 
+toto, 2020-12-02, 16:23:41, Table Grade, Add, 
+toto, 2020-12-02, 16:23:54, Table Grade, Update, 12 => 
+toto, 2020-12-02, 16:26:17, Table Grade, Update, 6 => 
+toto, 2020-12-02, 16:30:42, Table Grade, Delete, 12
+toto, 2020-12-02, 16:31:14, Table Grade, Add, 
+toto, 2020-12-02, 16:31:30, Table Grade, Update, 13 => 
+toto, 2020-12-02, 16:38:16, Table Grade, Update, 6 => 
+toto, 2020-12-02, 16:43:16, Table Grade, Delete, 13
+toto, 2020-12-02, 16:43:38, Table Grade, Add, 
+toto, 2020-12-02, 16:43:53, Table Grade, Update, 14 => 

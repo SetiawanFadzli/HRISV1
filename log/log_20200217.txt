@@ -1,0 +1,8 @@
+dodi, 2020-02-17, 14:03:10, Import Data Master Employee, -----, -----
+dodi, 2020-02-17, 14:23:09, Import Data Master Employee, -----, -----
+dodi, 2020-02-17, 14:24:47, Import Data Master Employee, -----, -----
+dodi, 2020-02-17, 14:29:24, Import Data Master Employee, -----, -----
+dodi, 2020-02-17, 14:42:55, Table Department, Add, BGN
+dodi, 2020-02-17, 14:43:25, Table Department, Add, RES
+dodi, 2020-02-17, 14:43:44, Table Department, Add, KRR
+dodi, 2020-02-17, 14:44:07, Import Data Master Employee, -----, -----

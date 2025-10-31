@@ -1,0 +1,28 @@
+admin, 2019-11-27, 08:49:55, Attendance Leave Permit, Add, 21000092
+admin, 2019-11-27, 08:50:29, Attendance Leave Permit, Add, 41000134
+admin, 2019-11-27, 09:05:18, Attendance Leave Permit, Add, 21000092
+admin, 2019-11-27, 09:13:12, Attendance Leave Permit, Add, 41000134
+admin, 2019-11-27, 09:16:19, Attendance Leave Permit, Update, 41000134 | 2019-11-27
+admin, 2019-11-27, 09:23:37, Attendance Leave Permit, Delete, 2
+admin, 2019-11-27, 09:26:06, Attendance Leave Permit, Delete, 2
+admin, 2019-11-27, 09:26:24, Attendance Leave Permit, Delete, 2
+dodi, 2019-11-27, 09:56:52, Table Department, Update, UMUM => UMUM
+dodi, 2019-11-27, 09:57:03, Table Department, Update, SW => SW
+dodi, 2019-11-27, 09:57:12, Table Department, Update, STPM => STPM
+dodi, 2019-11-27, 09:58:17, Table Department, Update, GDA => GDA
+dodi, 2019-11-27, 09:58:27, Table Department, Update, KANTOR => KANTOR
+dodi, 2019-11-27, 09:58:39, Table Department, Update, KNIT => KNIT
+dodi, 2019-11-27, 09:59:43, Table Department, Update, IPAL => IPAL
+dodi, 2019-11-27, 10:00:33, Table Department, Update, SPR => SPR
+dodi, 2019-11-27, 11:06:12, Table Department, Update, AGM => AGM
+admin, 2019-11-27, 11:07:54, Attendance Leave Permit, Update, 21000092 | 2019-11-27
+admin, 2019-11-27, 11:08:27, Attendance Leave Permit, Update, 21000092 | 2019-11-27
+admin, 2019-11-27, 11:11:06, Attendance Leave Permit, Add, 21000092
+dodi, 2019-11-27, 11:16:17, Table Department, Update, AGM => AGM
+admin, 2019-11-27, 11:20:33, Attendance Leave Permit, Add, 21000092
+admin, 2019-11-27, 11:27:34, Attendance Leave Permit, Update, 21000092 | 2019-11-27
+admin, 2019-11-27, 13:17:03, Attendance Leave Permit, Delete, 2
+admin, 2019-11-27, 13:17:16, Attendance Leave Permit, Add, 21000092
+admin, 2019-11-27, 13:52:14, Attendance Leave Permit, Add, 21000092
+admin, 2019-11-27, 13:52:50, Attendance Leave Permit, Delete, 4
+admin, 2019-11-27, 13:52:57, Attendance Leave Permit, Update, 21000092 | 2019-11-28

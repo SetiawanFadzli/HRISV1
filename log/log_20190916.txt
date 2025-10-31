@@ -1,0 +1,28 @@
+admin, 2019-09-16, 08:55:32, , Add, Leave item 
+toto, 2019-09-16, 08:58:56, , Add, Leave item 
+AZZLI, 2019-09-16, 10:59:18, , Add, Overtime item 
+admin, 2019-09-16, 11:01:18, , Add, Overtime item 
+azzli, 2019-09-16, 11:20:55, Attendance Overtime Letter, Update, 20191214100000302
+azzli, 2019-09-16, 11:23:03, Attendance Overtime Letter, Update, 20191214100000302
+azzli, 2019-09-16, 11:23:13, Attendance Overtime Letter, Update, 20191214100000302
+admin, 2019-09-16, 13:11:54, Attendance Overtime Letter, Add, 31000229
+admin, 2019-09-16, 13:14:11, Attendance Overtime Letter, Add, 31000229
+admin, 2019-09-16, 13:16:12, Attendance Overtime Letter, Add, 10000030
+azzli, 2019-09-16, 13:21:28, Attendance Overtime Letter, Update, 20191214100000302
+azzli, 2019-09-16, 13:30:10, Attendance Overtime Letter, Update, 20191214100000302
+azzli, 2019-09-16, 13:46:50, Attendance Overtime Letter, Update, 20191214100000302
+azzli, 2019-09-16, 14:07:17, Attendance Overtime Letter, Update, 201909161316124
+azzli, 2019-09-16, 14:07:21, Attendance Overtime Letter, Update, 201909161316124
+azzli, 2019-09-16, 14:13:08, Attendance Overtime Letter, Update, 201909161316124
+admin, 2019-09-16, 14:25:33, , Add, Overtime item 
+azzli, 2019-09-16, 14:26:03, Attendance Overtime Letter, Update, 201909161316124
+azzli, 2019-09-16, 14:26:08, Attendance Overtime Letter, Update, 201909161316124
+dodi, 2019-09-16, 14:26:09, Import Data Master Employee Contract, -----, -----
+admin, 2019-09-16, 14:30:07, , Add, Overtime item 
+Azzli2, 2019-09-16, 14:30:32, Attendance Overtime Letter, Update, 201909161316124
+dodi, 2019-09-16, 14:40:29, Import Data Master Employee Contract, -----, -----
+Azzli2, 2019-09-16, 15:03:03, Attendance Overtime Letter, Update, 201909161316124
+azzli2, 2019-09-16, 15:22:16, Attendance Overtime Letter, Update, 201909161316124
+azzli2, 2019-09-16, 16:01:43, Attendance Overtime Letter, Update, 201909161316124
+azzli2, 2019-09-16, 16:07:45, Attendance Overtime Letter, Delete, 201909161316124
+azzli2, 2019-09-16, 16:15:28, Attendance Overtime Letter, Delete, 20191214100000302

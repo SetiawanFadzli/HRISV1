@@ -1,0 +1,32 @@
+toto, 2020-08-14, 08:16:26, Employee External, Update,  => 2
+admin, 2020-08-14, 10:00:59, Employee External, Update,  => 2
+admin, 2020-08-14, 10:21:59, Employee External, Delete, 1
+admin, 2020-08-14, 10:22:10, Employee External, Delete, 2
+admin, 2020-08-14, 10:22:22, Employee External, Delete, 2
+admin, 2020-08-14, 10:22:22, Employee External, Delete, 3
+admin, 2020-08-14, 10:22:22, Employee External, Delete, 4
+admin, 2020-08-14, 10:22:22, Employee External, Delete, 5
+admin, 2020-08-14, 10:22:22, Employee External, Delete, 6
+admin, 2020-08-14, 10:22:22, Employee External, Delete, 7
+admin, 2020-08-14, 10:22:22, Employee External, Delete, 8
+admin, 2020-08-14, 10:22:22, Employee External, Delete, 9
+admin, 2020-08-14, 10:22:23, Employee External, Delete, 10
+admin, 2020-08-14, 10:22:23, Employee External, Delete, 11
+admin, 2020-08-14, 10:22:23, Employee External, Delete, 12
+admin, 2020-08-14, 10:22:23, Employee External, Delete, 17
+admin, 2020-08-14, 10:51:26, Employee External, Update,  => 1
+dodi, 2020-08-14, 10:51:32, Attendance Leave Permit, Add, 10000024
+dodi, 2020-08-14, 10:52:10, , Add, Leave item 
+dodi, 2020-08-14, 10:52:22, Attendance Leave Permit, Delete, 2020081410513171
+dodi, 2020-08-14, 10:52:46, Attendance Leave Permit, Add, 10000024
+admin, 2020-08-14, 10:57:23, Employee External, Add, 
+admin, 2020-08-14, 10:57:27, Employee External, Delete, 13
+dodi, 2020-08-14, 10:59:43, Attendance Leave Permit, Add, 10000024
+dodi, 2020-08-14, 11:00:00, Attendance Leave Permit, Delete, 2020081410524671
+admin, 2020-08-14, 11:00:53, Employee External, Add, 
+admin, 2020-08-14, 11:02:52, Employee External, Add, 
+dodi, 2020-08-14, 11:08:07, Attendance Leave Permit, Add, 10000024
+dodi, 2020-08-14, 11:16:28, Attendance Leave Permit, Update, 2020081411080781
+dodi, 2020-08-14, 11:16:37, Attendance Leave Permit, Delete, 2020081411080781
+dodi, 2020-08-14, 11:20:19, Attendance Leave Permit, Add, 10000024
+putri, 2020-08-14, 11:21:32, Attendance Leave Permit, Add, 10000206

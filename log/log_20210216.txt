@@ -1,0 +1,13 @@
+dodi, 2021-02-16, 12:51:10, Insert Personal Shift Change, Add, No letter=>2021020121000057
+dodi, 2021-02-16, 13:04:10, Attendance Manual Input, Add, 21000057
+dodi, 2021-02-16, 13:04:10, Attendance Manual Input, Add, 21000057
+dodi, 2021-02-16, 13:08:14, Attendance Manual Input, Delete, 21000057
+dodi, 2021-02-16, 13:08:14, Attendance Manual Input, Delete, 21000057
+dodi, 2021-02-16, 13:08:14, Attendance Manual Input, Delete, 
+dodi, 2021-02-16, 13:14:54, Attendance Manual Input, Add, 21000057
+dodi, 2021-02-16, 13:14:54, Attendance Manual Input, Add, 21000057
+dodi, 2021-02-16, 13:15:18, Attendance Manual Input, Add, 21000057
+dodi, 2021-02-16, 13:15:18, Attendance Manual Input, Add, 21000057
+dodi, 2021-02-16, 13:16:26, Attendance Manual Input, Add, 21000057
+dodi, 2021-02-16, 13:16:26, Attendance Manual Input, Add, 21000057
+dodi, 2021-02-16, 14:00:39, Insert Request Overtime Permit, Add, 21000057 | 2021-08-01

@@ -1,0 +1,47 @@
+admin, 2020-09-17, 08:20:22, Request Donation From, Add, 21000057
+admin, 2020-09-17, 08:20:22, Request Donation From, Add, 21000058
+admin, 2020-09-17, 08:22:46, Request Donation From, Add, 31000229
+admin, 2020-09-17, 08:22:46, Request Donation From, Add, 71001948
+dodi, 2020-09-17, 08:23:22, Request Donation From, Add, 21000057
+admin, 2020-09-17, 08:34:21, Equipment Setting donation, Add, Persalinan
+admin, 2020-09-17, 08:35:18, Equipment Setting donation, Update, Persalinan
+admin, 2020-09-17, 08:35:26, Equipment Setting donation, Delete, Kematian
+admin, 2020-09-17, 08:35:26, Equipment Setting donation, Delete, Pernikahan
+admin, 2020-09-17, 08:36:55, Request Donation From, Add, 21000082
+admin, 2020-09-17, 08:36:55, Request Donation From, Add, 21000104
+dodi, 2020-09-17, 09:49:39, Master Employee, Update, 71001948
+dodi, 2020-09-17, 09:49:39, Change ID, Update, 71001948 To 71001948
+dodi, 2020-09-17, 09:55:08, Master Employee, Update, 71001948
+dodi, 2020-09-17, 09:55:08, Change ID, Update, 71001948 To 71001948
+dodi, 2020-09-17, 10:01:27, Master Employee, Update, 71001948
+dodi, 2020-09-17, 10:01:27, Change ID, Update, 71001948 To 71001948
+dodi, 2020-09-17, 10:02:54, Master Employee, Update, 71001948
+dodi, 2020-09-17, 10:02:54, Change ID, Update, 71001948 To 71001948
+dodi, 2020-09-17, 10:03:16, Master Employee, Update, 71001948
+dodi, 2020-09-17, 10:03:16, Change ID, Update, 71001948 To 71001948
+dodi, 2020-09-17, 10:06:15, Master Employee, Update, 71001948
+dodi, 2020-09-17, 10:06:15, Change ID, Update, 71001948 To 71001948
+dodi, 2020-09-17, 10:06:33, Master Employee, Update, 71001948
+dodi, 2020-09-17, 10:06:33, Change ID, Update, 71001948 To 71001948
+dodi, 2020-09-17, 10:06:54, Master Employee, Update, 71001948
+dodi, 2020-09-17, 10:06:54, Change ID, Update, 71001948 To 71001948
+dodi, 2020-09-17, 10:38:23, Master Employee, Update, 71001948
+dodi, 2020-09-17, 10:38:23, Change ID, Update, 71001948 To 71001948
+dodi, 2020-09-17, 10:40:40, Master Employee, Update, 71001948
+dodi, 2020-09-17, 10:40:40, Change ID, Update, 71001948 To 71001948
+dodi, 2020-09-17, 10:53:37, Master Employee, Update, 71001948
+dodi, 2020-09-17, 10:53:37, Change ID, Update, 71001948 To 71001948
+dodi, 2020-09-17, 10:54:41, Master Employee, Update, 71001948
+dodi, 2020-09-17, 10:54:41, Change ID, Update, 71001948 To 71001948
+dodi, 2020-09-17, 10:58:59, Master Employee, Update, 71001948
+dodi, 2020-09-17, 10:58:59, Change ID, Update, 71001948 To 71001948
+dodi, 2020-09-17, 11:00:23, Master Employee, Update, 71001948
+dodi, 2020-09-17, 11:00:23, Change ID, Update, 71001948 To 71001948
+dodi, 2020-09-17, 11:02:33, Master Employee, Update, 71001948
+dodi, 2020-09-17, 11:02:33, Change ID, Update, 71001948 To 71001948
+dodi, 2020-09-17, 11:03:02, Master Employee, Update, 71001948
+dodi, 2020-09-17, 11:03:02, Change ID, Update, 71001948 To 71001948
+dodi, 2020-09-17, 11:08:35, Master Employee, Update, 71001948
+dodi, 2020-09-17, 11:08:35, Change ID, Update, 71001948 To 71001948
+admin, 2020-09-17, 14:05:24, Attendance Overtime Letter, Update, 1 
+admin, 2020-09-17, 14:05:29, Attendance Overtime Letter, Update, 1 

@@ -1,0 +1,96 @@
+toto, 2019-09-20, 09:45:53, Attendance Overtime Letter, Update, 10000208
+toto, 2019-09-20, 09:46:07, Attendance Overtime Letter, Update, 10000208
+admin, 2019-09-20, 10:01:24, Attendance Overtime Letter, Update, 2019080610000208510
+toto, 2019-09-20, 10:11:34, Attendance Overtime Letter, Update, 2019080610000208510
+toto, 2019-09-20, 10:11:40, Attendance Overtime Letter, Update, 2019080610000208510
+toto, 2019-09-20, 10:11:46, Attendance Overtime Letter, Update, 2019080610000208510
+dodi, 2019-09-20, 10:12:06, Attendance Overtime Letter, Update, 2019080610000208510
+admin, 2019-09-20, 10:12:34, Attendance Overtime Letter, Update, 2019080610000208510
+admin, 2019-09-20, 10:12:56, Attendance Overtime Letter, Update, 2019080610000208510
+toto, 2019-09-20, 10:13:01, Attendance Overtime Letter, Update, 2019080610000208510
+toto, 2019-09-20, 10:13:09, Attendance Overtime Letter, Update, 2019080610000208510
+admin, 2019-09-20, 10:13:11, Attendance Overtime Letter, Update, 2019080610000208510
+admin, 2019-09-20, 10:13:13, Attendance Overtime Letter, Update, 2019080610000208510
+toto, 2019-09-20, 10:13:17, Attendance Overtime Letter, Update, 2019080610000208510
+toto, 2019-09-20, 10:13:30, Attendance Overtime Letter, Update, 2019080610000208510
+toto, 2019-09-20, 10:17:01, Attendance Overtime Letter, Update, 2019080610000208510
+admin, 2019-09-20, 10:18:34, Attendance Overtime Letter, Update, 2019080610000208510
+admin, 2019-09-20, 10:18:37, Attendance Overtime Letter, Update, 2019080610000208510
+admin, 2019-09-20, 10:18:40, Attendance Overtime Letter, Update, 2019080610000208510
+admin, 2019-09-20, 10:18:43, Attendance Overtime Letter, Update, 2019080610000208510
+admin, 2019-09-20, 10:18:54, Attendance Overtime Letter, Update, 10000208
+admin, 2019-09-20, 10:19:02, Attendance Overtime Letter, Update, 10000208
+admin, 2019-09-20, 10:19:18, Attendance Overtime Letter, Update, 10000208
+admin, 2019-09-20, 10:19:27, Attendance Overtime Letter, Update, 2019080610000208510
+admin, 2019-09-20, 10:19:32, Attendance Overtime Letter, Update, 2019080610000208510
+admin, 2019-09-20, 10:19:56, Attendance Overtime Letter, Update, 2019080610000208510
+toto, 2019-09-20, 10:20:06, Attendance Overtime Letter, Update, 2019080610000208510
+toto, 2019-09-20, 10:20:12, Attendance Overtime Letter, Update, 2019080610000208510
+admin, 2019-09-20, 10:21:04, Attendance Overtime Letter, Update, 2019080610000208510
+toto, 2019-09-20, 10:21:25, Attendance Overtime Letter, Update, 2019080610000208510
+toto, 2019-09-20, 10:21:28, Attendance Overtime Letter, Update, 2019080610000208510
+toto, 2019-09-20, 10:21:35, Attendance Overtime Letter, Update, 2019080610000208510
+admin, 2019-09-20, 10:21:39, Attendance Overtime Letter, Update, 2019080610000208510
+toto, 2019-09-20, 10:22:02, Attendance Overtime Letter, Update, 2019080610000208510
+admin, 2019-09-20, 10:22:09, Attendance Overtime Letter, Update, 2019080610000208510
+toto, 2019-09-20, 11:12:28, Attendance Overtime Letter, Add, 31001110
+admin, 2019-09-20, 11:18:34, Attendance Leave Permit, Update, 20190917085133210000
+admin, 2019-09-20, 11:18:43, Attendance Leave Permit, Update, 20190917085133210000
+admin, 2019-09-20, 11:19:02, Attendance Leave Permit, Update, 20190917085133210000
+admin, 2019-09-20, 11:19:14, Attendance Overtime Letter, Update, 20190917104538100000302
+admin, 2019-09-20, 11:19:14, Attendance Overtime Letter, Update, 20190706031001110169
+admin, 2019-09-20, 11:19:22, Attendance Overtime Letter, Update, 2019080610000208510
+toto, 2019-09-20, 12:42:01, , Add, Overtime item 
+azzli, 2019-09-20, 13:05:04, Attendance Leave Permit, Add, 31001110
+azzli, 2019-09-20, 13:05:11, Attendance Leave Permit, Update, 201909201305049
+azzli, 2019-09-20, 13:11:56, Attendance Leave Permit, Update, 201909201305049
+admin, 2019-09-20, 13:12:35, Attendance Overtime Letter, Update, 20190706031001110169
+azzli, 2019-09-20, 13:13:02, Attendance Overtime Letter, Update, 20190706031001110169
+azzli, 2019-09-20, 13:14:02, Attendance Leave Permit, Add, 31001110
+azzli, 2019-09-20, 13:14:37, Attendance Leave Permit, Update, 201909201314020
+azzli, 2019-09-20, 13:15:47, Attendance Leave Permit, Update, 201909201314020
+toto, 2019-09-20, 13:20:30, Attendance Overtime Letter, Add, 10000208
+toto, 2019-09-20, 13:23:07, Attendance Overtime Letter, Update, 10000208
+azzli, 2019-09-20, 13:27:42, Attendance Leave Permit, Update, 201909201314020
+azzli, 2019-09-20, 13:31:10, Attendance Leave Permit, Update, 201909201314020
+azzli, 2019-09-20, 13:31:15, Attendance Leave Permit, Update, 201909201314020
+azzli, 2019-09-20, 13:31:18, Attendance Leave Permit, Update, 201909201314020
+azzli, 2019-09-20, 13:31:21, Attendance Leave Permit, Update, 201909201314020
+azzli, 2019-09-20, 13:31:32, Attendance Overtime Letter, Update, 20190925010000208870
+azzli, 2019-09-20, 13:32:14, Attendance Overtime Letter, Update, 20190706031001110169
+azzli, 2019-09-20, 13:32:22, Attendance Overtime Letter, Update, 20190706031001110169
+azzli, 2019-09-20, 13:32:49, Attendance Overtime Letter, Update, 10000208
+azzli, 2019-09-20, 13:33:04, Attendance Overtime Letter, Update, 10000208
+admin, 2019-09-20, 14:37:34, Attendance Overtime Letter, Update, 10000030
+admin, 2019-09-20, 14:43:18, Attendance Overtime Letter, Update, 10000030
+admin, 2019-09-20, 14:43:29, Attendance Overtime Letter, Update, 10000030
+dodi, 2019-09-20, 14:44:32, Master Employee, Add, 99999999
+dodi, 2019-09-20, 14:44:32, Change ID, Update, 99999999 To 99999999
+dodi, 2019-09-20, 14:44:56, Master Employee, Update, 99999999
+dodi, 2019-09-20, 14:44:56, Change ID, Update, 99999999 To 99999999
+dodi, 2019-09-20, 14:46:16, Master Employee, Update, 99999999
+dodi, 2019-09-20, 14:46:16, Change ID, Update, 99999999 To 99999999
+dodi, 2019-09-20, 14:47:17, Master Employee, Update, 99999999
+dodi, 2019-09-20, 14:47:17, Change ID, Update, 99999999 To 99999999
+dodi, 2019-09-20, 14:47:27, Master Employee AND Master Personal, Delete, 99999999
+admin, 2019-09-20, 15:06:18, Attendance Overtime Letter, Update, 20190706031001110169
+toto, 2019-09-20, 15:06:26, Attendance Overtime Letter, Update, 20190706031001110169
+admin, 2019-09-20, 15:06:53, Attendance Overtime Letter, Update, 20190706031001110169
+admin, 2019-09-20, 15:09:44, Attendance Overtime Letter, Update, 20190706031001110169
+admin, 2019-09-20, 15:09:53, Attendance Overtime Letter, Update, 31001110
+admin, 2019-09-20, 15:11:08, Attendance Overtime Letter, Update, 31001110
+admin, 2019-09-20, 15:13:52, Attendance Overtime Letter, Update, 31001110
+admin, 2019-09-20, 15:17:34, Attendance Overtime Letter, Update, 31001110
+admin, 2019-09-20, 15:20:56, Attendance Overtime Letter, Update, 31001110
+admin, 2019-09-20, 15:22:28, Attendance Overtime Letter, Update, 31001110
+admin, 2019-09-20, 15:24:37, Attendance Overtime Letter, Update, 31001110
+admin, 2019-09-20, 15:25:31, Attendance Overtime Letter, Update, 31001110
+admin, 2019-09-20, 15:27:13, Attendance Overtime Letter, Update, 31001110
+admin, 2019-09-20, 15:27:35, Attendance Overtime Letter, Update, 31001110
+admin, 2019-09-20, 15:30:36, Attendance Overtime Letter, Update, 31001110
+admin, 2019-09-20, 15:30:53, Attendance Overtime Letter, Update, 31001110
+admin, 2019-09-20, 15:31:02, Attendance Overtime Letter, Update, 31001110
+admin, 2019-09-20, 15:32:18, Attendance Overtime Letter, Update, 31001110
+admin, 2019-09-20, 15:32:40, Attendance Overtime Letter, Update, 31001110
+admin, 2019-09-20, 15:33:24, Attendance Overtime Letter, Update, 31001110
+admin, 2019-09-20, 15:51:05, Attendance Overtime Letter, Update, 20190706031001110169

@@ -1,0 +1,46 @@
+toto, 2019-11-18, 09:44:17, Payroll Lock Process, Add/Update, -----
+toto, 2019-11-18, 09:44:51, Payroll Lock Process, Add/Update, -----
+toto, 2019-11-18, 09:56:25, Payroll Lock Process, Add/Update, -----
+toto, 2019-11-18, 09:56:40, Payroll Lock Process, Add/Update, -----
+toto, 2019-11-18, 09:58:05, Payroll Lock Process, Add/Update, -----
+toto, 2019-11-18, 09:59:10, Payroll Lock Process, Add/Update, -----
+toto, 2019-11-18, 09:59:28, Payroll Lock Process, Add/Update, -----
+toto, 2019-11-18, 10:02:34, Payroll Lock Process, Add/Update, -----
+toto, 2019-11-18, 10:03:01, Payroll Lock Process, Add/Update, -----
+toto, 2019-11-18, 10:03:55, Payroll Lock Process, Add/Update, -----
+toto, 2019-11-18, 10:04:04, Payroll Lock Process, Add/Update, -----
+toto, 2019-11-18, 10:04:10, Payroll Lock Process, Add/Update, -----
+toto, 2019-11-18, 10:04:17, Payroll Lock Process, Add/Update, -----
+toto, 2019-11-18, 10:04:34, Payroll Lock Process, Add/Update, -----
+toto, 2019-11-18, 10:05:44, Payroll Lock Process, Add/Update, -----
+toto, 2019-11-18, 10:20:24, Payroll Lock Process, Add/Update, -----
+toto, 2019-11-18, 10:20:43, Payroll Lock Process, Add/Update, -----
+toto, 2019-11-18, 10:22:00, Payroll Lock Process, Add/Update, -----
+toto, 2019-11-18, 10:22:36, Payroll Lock Process, Add/Update, -----
+toto, 2019-11-18, 10:22:53, Payroll Lock Process, Add/Update, -----
+toto, 2019-11-18, 10:23:26, Payroll Lock Process, Add/Update, -----
+toto, 2019-11-18, 10:23:33, Payroll Lock Process, Add/Update, -----
+toto, 2019-11-18, 10:23:39, Payroll Lock Process, Add/Update, -----
+toto, 2019-11-18, 10:24:23, Payroll Lock Process, Add/Update, -----
+toto, 2019-11-18, 10:24:27, Payroll Lock Process, Add/Update, -----
+toto, 2019-11-18, 10:25:36, Payroll Lock Process, Add/Update, -----
+toto, 2019-11-18, 10:25:43, Payroll Lock Process, Add/Update, -----
+toto, 2019-11-18, 10:25:48, Payroll Lock Process, Add/Update, -----
+toto, 2019-11-18, 10:25:54, Payroll Lock Process, Add/Update, -----
+toto, 2019-11-18, 10:28:34, Payroll Lock Process, Add/Update, -----
+toto, 2019-11-18, 10:28:53, Payroll Lock Process, Add/Update, -----
+toto, 2019-11-18, 10:29:02, Payroll Lock Process, Add/Update, -----
+toto, 2019-11-18, 10:29:20, Payroll Lock Process, Add/Update, -----
+toto, 2019-11-18, 10:39:11, Payroll Lock Process, Add/Update, -----
+dodi, 2019-11-18, 13:24:22, Master Employee, Update, 10000184
+dodi, 2019-11-18, 13:24:22, Change ID, Update, 10000184 To 10000184
+dodi, 2019-11-18, 13:37:45, Master Employee, Update, 10000184
+dodi, 2019-11-18, 13:37:45, Change ID, Update, 10000184 To 10000184
+dodi, 2019-11-18, 14:09:11, Attendance Late Permit, Add, 21000092
+dodi, 2019-11-18, 14:25:03, Attendance Manual Input, Add, 21000092
+dodi, 2019-11-18, 14:25:03, Attendance Manual Input, Add, 21000092
+dodi, 2019-11-18, 14:27:21, Attendance Manual Input, Add, 21000092
+dodi, 2019-11-18, 14:27:21, Attendance Manual Input, Add, 21000092
+dodi, 2019-11-18, 14:28:20, Attendance Late Permit, Add, 21000092
+dodi, 2019-11-18, 14:32:35, Attendance Late Permit, Add, 21000092
+dodi, 2019-11-18, 14:33:42, Attendance Late Permit, Add, 21000092

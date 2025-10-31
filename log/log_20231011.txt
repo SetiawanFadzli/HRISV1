@@ -1,0 +1,9 @@
+ardi_it, 2023-10-11, 09:27:01, Insert Request Leave Permit, Add, 10000356 | 2023-10-12
+ardi_it (10000356), 2023-10-11, 09:27:01, Insert Request Leave Permit, Add, 31000146 | 2023-10-12
+ardi_it (10000356), 2023-10-11, 09:27:01, Insert Request Leave Permit, Add, 10000024 | 2023-10-12
+ardi_it (10000356), 2023-10-11, 09:27:01, Insert Request Leave Permit, Add, 10000194 | 2023-10-12
+ardi_it (10000356), 2023-10-11, 09:38:23, Insert Request Overtime Permit, Add, 10000356 | 2023-10-12
+ardi_it (10000356), 2023-10-11, 09:38:23, Insert Request Overtime Permit, Add, 10000194 | 2023-10-12
+admin, 2023-10-11, 10:09:05, Master Employee, Update, 71001947
+admin, 2023-10-11, 10:09:05, Change ID, Update, 71001947 To 71001947
+everyone (10000194), 2023-10-11, 11:18:05, Insert Request Leave Permit, Add,  | 2023-10-11

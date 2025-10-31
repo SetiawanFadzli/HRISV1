@@ -1,0 +1,69 @@
+dodi, 2021-02-18, 08:40:05, Attendance Manual Input, Delete, 21000057
+dodi, 2021-02-18, 08:40:05, Attendance Manual Input, Delete, 
+dodi, 2021-02-18, 08:40:14, Attendance Manual Input, Delete, 21000057
+dodi, 2021-02-18, 08:40:14, Attendance Manual Input, Delete, 
+dodi, 2021-02-18, 08:40:17, Attendance Manual Input, Delete, 21000057
+dodi, 2021-02-18, 08:40:17, Attendance Manual Input, Delete, 
+dodi, 2021-02-18, 08:40:21, Attendance Manual Input, Delete, 21000057
+dodi, 2021-02-18, 08:40:21, Attendance Manual Input, Delete, 
+dodi, 2021-02-18, 08:40:59, Attendance Manual Input, Add, 21000057
+dodi, 2021-02-18, 08:40:59, Attendance Manual Input, Add, 21000057
+dodi, 2021-02-18, 08:41:47, Attendance Manual Input, Add, 21000057
+dodi, 2021-02-18, 08:41:47, Attendance Manual Input, Add, 21000057
+dodi, 2021-02-18, 08:42:41, Attendance Manual Input, Delete, 21000057
+dodi, 2021-02-18, 08:42:41, Attendance Manual Input, Delete, 21000057
+dodi, 2021-02-18, 08:42:41, Attendance Manual Input, Delete, 
+dodi, 2021-02-18, 09:28:27, Delete Request Manual Input, Delete, 21000057
+dodi, 2021-02-18, 09:28:27, Delete Request Manual Input, Delete, 
+dodi, 2021-02-18, 09:37:39, Attendance Manual Input, Add, 21000057
+dodi, 2021-02-18, 09:37:39, Attendance Manual Input, Add, 21000057
+dodi, 2021-02-18, 09:38:37, Delete Request Manual Input, Delete, 21000057
+dodi, 2021-02-18, 09:38:37, Delete Request Manual Input, Delete, 
+dodi, 2021-02-18, 09:42:40, Delete Request Manual Input, Delete, 21000057
+dodi, 2021-02-18, 09:42:40, Delete Request Manual Input, Delete, 
+dodi, 2021-02-18, 09:48:17, Delete Request Manual Input, Delete, 21000057
+dodi, 2021-02-18, 09:48:17, Delete Request Manual Input, Delete, 
+dodi, 2021-02-18, 10:04:43, Attendance Manual Input, Add, 21000057
+dodi, 2021-02-18, 10:04:43, Attendance Manual Input, Add, 21000057
+dodi, 2021-02-18, 10:07:05, Attendance Manual Input, Add, 21000057
+dodi, 2021-02-18, 10:07:05, Attendance Manual Input, Add, 21000057
+dodi, 2021-02-18, 10:07:36, Attendance Manual Input, Add, 21000057
+dodi, 2021-02-18, 10:08:03, Delete Request Manual Input, Delete, 21000057
+dodi, 2021-02-18, 10:08:03, Delete Request Manual Input, Delete, 
+dodi, 2021-02-18, 10:08:59, Delete Request Manual Input, Delete, 21000057
+dodi, 2021-02-18, 10:08:59, Delete Request Manual Input, Delete, 
+dodi, 2021-02-18, 10:09:18, Delete Request Manual Input, Delete, 21000057
+dodi, 2021-02-18, 10:09:18, Delete Request Manual Input, Delete, 
+dodi, 2021-02-18, 10:20:38, Master Employee, Add, 99019901
+dodi, 2021-02-18, 10:20:38, Change ID, Update, 99019901 To 99019901
+dodi, 2021-02-18, 10:21:25, Master Employee, Add, 99019901
+dodi, 2021-02-18, 10:33:07, Insert Request Leave Permit, Add, 99019901 | 2021-01-22
+dodi, 2021-02-18, 10:33:17, Master Employee, Add, 99019901
+dodi, 2021-02-18, 10:36:05, Pending Request Leave Permit, Pending, No Letter =>2021021810330791
+dodi, 2021-02-18, 10:36:09, Delete Request Leave Permit, Delete, No Letter =>99019901
+dodi, 2021-02-18, 10:40:04, Pending Request Leave Permit, Pending, No Letter =>2021021810362891
+dodi, 2021-02-18, 10:40:07, Delete Request Leave Permit, Delete, No Letter =>99019901
+dodi, 2021-02-18, 10:40:57, Insert Request Leave Permit, Add, 99019901 | 2021-01-22
+dodi, 2021-02-18, 12:24:17, Pending Request Leave Permit, Pending, No Letter =>2021021810405791
+dodi, 2021-02-18, 12:26:42, Pending Request Leave Permit, Pending, No Letter =>2021021810405791
+dodi, 2021-02-18, 12:31:51, Pending Request Leave Permit, Pending, No Letter =>2021021810405791
+dodi, 2021-02-18, 12:48:37, Pending Request Leave Permit, Pending, No Letter =>2021021810405791
+dodi, 2021-02-18, 12:50:08, Pending Request Leave Permit, Pending, No Letter =>2021021810405791
+dodi, 2021-02-18, 12:51:34, Pending Request Leave Permit, Pending, No Letter =>2021021810405791
+dodi, 2021-02-18, 13:37:41, Pending Request Leave Permit, Pending, No Letter =>2021021810405791
+dodi, 2021-02-18, 13:44:09, Pending Request Leave Permit, Pending, No Letter =>2021021810405791
+dodi, 2021-02-18, 13:44:57, Pending Request Leave Permit, Pending, No Letter =>2021021810405791
+dodi, 2021-02-18, 13:46:13, Pending Request Leave Permit, Pending, No Letter =>2021021810405791
+dodi, 2021-02-18, 13:49:23, Pending Request Leave Permit, Pending, No Letter =>2021021810405791
+dodi, 2021-02-18, 13:57:10, Pending Request Leave Permit, Pending, No Letter =>2021021810405791
+dodi, 2021-02-18, 14:18:05, Approve Request Leave Permit, Approve, No Letter =>2021021810405791
+dodi, 2021-02-18, 14:22:20, Approve Request Leave Permit, Approve, No Letter =>2021021810405791
+dodi, 2021-02-18, 14:24:12, Approve Request Leave Permit, Approve, No Letter =>2021021810405791
+dodi, 2021-02-18, 14:25:32, Approve Request Leave Permit, Approve, No Letter =>2021021810405791
+dodi, 2021-02-18, 14:25:52, Approve Request Leave Permit, Approve, No Letter =>2021021810405791
+dodi, 2021-02-18, 14:26:16, Pending Request Leave Permit, Pending, No Letter =>2021021810405791
+dodi, 2021-02-18, 14:26:36, Approve Request Leave Permit, Approve, No Letter =>2021021810405791
+dodi, 2021-02-18, 14:27:58, Approve Request Leave Permit, Approve, No Letter =>2021021810405791
+dodi, 2021-02-18, 14:28:15, Pending Request Leave Permit, Pending, No Letter =>2021021810405791
+dodi, 2021-02-18, 14:35:49, Pending Request Leave Permit, Pending, No Letter =>2021021810405791
+dodi, 2021-02-18, 14:36:01, Approve Request Leave Permit, Approve, No Letter =>2021021810405791

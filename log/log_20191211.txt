@@ -1,0 +1,13 @@
+admin, 2019-12-11, 08:50:32, Attendance Leave Permit, Add, 21000092
+admin, 2019-12-11, 08:59:30, Attendance Leave Permit, Delete, 1
+admin, 2019-12-11, 09:00:47, Attendance Leave Permit, Add, 21000501
+admin, 2019-12-11, 09:32:26, Attendance Leave Permit, Add, 21000501
+admin, 2019-12-11, 09:34:26, Attendance Leave Permit, Delete, 3
+admin, 2019-12-11, 09:34:31, Attendance Leave Permit, Update, 21000501 | 
+admin, 2019-12-11, 09:34:48, Attendance Leave Permit, Add, 41000110
+admin, 2019-12-11, 09:35:01, Attendance Leave Permit, Delete, 4
+toto, 2019-12-11, 15:39:26, Attendance Leave Permit, Delete, 2
+toto, 2019-12-11, 15:44:33, Attendance Leave Permit, Add, 41000084
+toto, 2019-12-11, 16:22:01, Payroll Lock Process, Add/Update, -----
+toto, 2019-12-11, 16:24:47, Payroll Lock Process, Add/Update, -----
+toto, 2019-12-11, 16:25:06, Attendance Leave Permit, Update, 41000084 | 

@@ -1,0 +1,6 @@
+toto, 2021-02-04, 08:26:30, Insert Request Leave Permit, Add, 71001478 | 2021-01-11
+toto, 2021-02-04, 08:26:59, Update Request Leave Permit, Update, 71001478 | 2021-01-11
+toto, 2021-02-04, 08:32:06, Pending Request Leave Permit, Pending, No Letter =>202101140914130
+dodi, 2021-02-04, 08:57:33, Insert Request Leave Permit, Add, 71001823 | 2021-02-01
+azzli, 2021-02-04, 09:02:14, Insert Request Leave Permit, Add, 71001823 | 2021-02-02
+toto, 2021-02-04, 09:18:20, Manual Input Hari/Waktu Payroll, Add, 71001478

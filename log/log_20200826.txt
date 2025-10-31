@@ -1,0 +1,6 @@
+dodi, 2020-08-26, 14:44:46, Equipment Setting donation, Add, Kematian
+dodi, 2020-08-26, 14:45:11, Equipment Setting donation, Add, Pernikaha
+dodi, 2020-08-26, 14:45:23, Equipment Setting donation, Add, Pernikahan
+dodi, 2020-08-26, 14:45:27, Equipment Setting donation, Delete, Pernikaha
+dodi, 2020-08-26, 14:45:50, Equipment Setting donation, Add, Pengobatan
+dodi, 2020-08-26, 14:46:12, Equipment Setting donation, Add, Kacamata

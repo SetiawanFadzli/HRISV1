@@ -1,0 +1,994 @@
+09-Oct-19 07:39:49,modPublic,Sub Main,Start Program
+09-Oct-19 07:40:22,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:40:32,modPublic,Sub Main,Start Program
+09-Oct-19 07:40:55,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:41:03,modPublic,Sub Main,Start Program
+09-Oct-19 07:41:22,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:41:27,modPublic,Sub Main,Start Program
+09-Oct-19 07:41:51,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:41:58,modPublic,Sub Main,Start Program
+09-Oct-19 07:42:13,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:42:17,modPublic,Sub Main,Start Program
+09-Oct-19 07:42:28,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:42:35,modPublic,Sub Main,Start Program
+09-Oct-19 07:42:45,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:42:53,modPublic,Sub Main,Start Program
+09-Oct-19 07:43:04,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:43:12,modPublic,Sub Main,Start Program
+09-Oct-19 07:43:20,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:43:24,modPublic,Sub Main,Start Program
+09-Oct-19 07:43:33,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:43:36,modPublic,Sub Main,Start Program
+09-Oct-19 07:43:46,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:43:49,modPublic,Sub Main,Start Program
+09-Oct-19 07:43:57,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:44:01,modPublic,Sub Main,Start Program
+09-Oct-19 07:44:09,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:44:13,modPublic,Sub Main,Start Program
+09-Oct-19 07:44:22,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:44:26,modPublic,Sub Main,Start Program
+09-Oct-19 07:44:34,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:44:38,modPublic,Sub Main,Start Program
+09-Oct-19 07:44:46,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:44:50,modPublic,Sub Main,Start Program
+09-Oct-19 07:44:58,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:45:03,modPublic,Sub Main,Start Program
+09-Oct-19 07:45:11,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:45:15,modPublic,Sub Main,Start Program
+09-Oct-19 07:45:23,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:45:27,modPublic,Sub Main,Start Program
+09-Oct-19 07:45:37,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:45:41,modPublic,Sub Main,Start Program
+09-Oct-19 07:45:49,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:45:53,modPublic,Sub Main,Start Program
+09-Oct-19 07:46:05,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:46:12,modPublic,Sub Main,Start Program
+09-Oct-19 07:46:20,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:46:24,modPublic,Sub Main,Start Program
+09-Oct-19 07:46:32,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:46:36,modPublic,Sub Main,Start Program
+09-Oct-19 07:46:44,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:46:48,modPublic,Sub Main,Start Program
+09-Oct-19 07:46:57,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:47:01,modPublic,Sub Main,Start Program
+09-Oct-19 07:47:09,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:47:13,modPublic,Sub Main,Start Program
+09-Oct-19 07:47:22,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:47:25,modPublic,Sub Main,Start Program
+09-Oct-19 07:47:33,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:47:38,modPublic,Sub Main,Start Program
+09-Oct-19 07:47:46,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:47:50,modPublic,Sub Main,Start Program
+09-Oct-19 07:47:58,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:48:02,modPublic,Sub Main,Start Program
+09-Oct-19 07:48:10,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:48:14,modPublic,Sub Main,Start Program
+09-Oct-19 07:48:23,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:48:27,modPublic,Sub Main,Start Program
+09-Oct-19 07:48:35,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:48:39,modPublic,Sub Main,Start Program
+09-Oct-19 07:48:48,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:48:51,modPublic,Sub Main,Start Program
+09-Oct-19 07:49:00,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:49:04,modPublic,Sub Main,Start Program
+09-Oct-19 07:49:12,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:49:16,modPublic,Sub Main,Start Program
+09-Oct-19 07:49:24,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:49:28,modPublic,Sub Main,Start Program
+09-Oct-19 07:49:38,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:49:41,modPublic,Sub Main,Start Program
+09-Oct-19 07:49:49,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:49:53,modPublic,Sub Main,Start Program
+09-Oct-19 07:50:01,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:50:05,modPublic,Sub Main,Start Program
+09-Oct-19 07:50:13,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:50:17,modPublic,Sub Main,Start Program
+09-Oct-19 07:50:30,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:50:36,modPublic,Sub Main,Start Program
+09-Oct-19 07:50:49,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:50:54,modPublic,Sub Main,Start Program
+09-Oct-19 07:51:05,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:51:13,modPublic,Sub Main,Start Program
+09-Oct-19 07:51:23,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:51:31,modPublic,Sub Main,Start Program
+09-Oct-19 07:51:41,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:51:44,modPublic,Sub Main,Start Program
+09-Oct-19 07:51:53,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:51:56,modPublic,Sub Main,Start Program
+09-Oct-19 07:52:11,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:52:14,modPublic,Sub Main,Start Program
+09-Oct-19 07:52:30,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:52:39,modPublic,Sub Main,Start Program
+09-Oct-19 07:52:55,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:53:04,modPublic,Sub Main,Start Program
+09-Oct-19 07:53:15,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:53:22,modPublic,Sub Main,Start Program
+09-Oct-19 07:53:37,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:53:40,modPublic,Sub Main,Start Program
+09-Oct-19 07:53:55,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:53:59,modPublic,Sub Main,Start Program
+09-Oct-19 07:54:13,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:54:17,modPublic,Sub Main,Start Program
+09-Oct-19 07:54:32,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:54:36,modPublic,Sub Main,Start Program
+09-Oct-19 07:54:50,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:54:54,modPublic,Sub Main,Start Program
+09-Oct-19 07:55:09,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:55:13,modPublic,Sub Main,Start Program
+09-Oct-19 07:55:21,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:55:25,modPublic,Sub Main,Start Program
+09-Oct-19 07:55:37,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:55:43,modPublic,Sub Main,Start Program
+09-Oct-19 07:55:56,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:56:02,modPublic,Sub Main,Start Program
+09-Oct-19 07:56:19,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:56:26,modPublic,Sub Main,Start Program
+09-Oct-19 07:56:43,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:56:51,modPublic,Sub Main,Start Program
+09-Oct-19 07:57:07,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:57:09,modPublic,Sub Main,Start Program
+09-Oct-19 07:57:18,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:57:22,modPublic,Sub Main,Start Program
+09-Oct-19 07:57:31,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:57:34,modPublic,Sub Main,Start Program
+09-Oct-19 07:57:42,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:57:46,modPublic,Sub Main,Start Program
+09-Oct-19 07:57:54,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:57:58,modPublic,Sub Main,Start Program
+09-Oct-19 07:58:06,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:58:11,modPublic,Sub Main,Start Program
+09-Oct-19 07:58:19,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:58:23,modPublic,Sub Main,Start Program
+09-Oct-19 07:58:31,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:58:35,modPublic,Sub Main,Start Program
+09-Oct-19 07:58:43,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:58:48,modPublic,Sub Main,Start Program
+09-Oct-19 07:58:56,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:59:00,modPublic,Sub Main,Start Program
+09-Oct-19 07:59:08,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:59:12,modPublic,Sub Main,Start Program
+09-Oct-19 07:59:20,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:59:24,modPublic,Sub Main,Start Program
+09-Oct-19 07:59:32,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:59:37,modPublic,Sub Main,Start Program
+09-Oct-19 07:59:45,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 07:59:49,modPublic,Sub Main,Start Program
+09-Oct-19 07:59:57,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 08:00:01,modPublic,Sub Main,Start Program
+09-Oct-19 08:00:10,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 08:00:14,modPublic,Sub Main,Start Program
+09-Oct-19 08:00:22,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 08:00:26,modPublic,Sub Main,Start Program
+09-Oct-19 08:00:34,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 08:00:38,modPublic,Sub Main,Start Program
+09-Oct-19 08:00:46,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 08:00:51,modPublic,Sub Main,Start Program
+09-Oct-19 08:00:59,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 08:01:03,modPublic,Sub Main,Start Program
+09-Oct-19 08:01:11,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 08:01:15,modPublic,Sub Main,Start Program
+09-Oct-19 08:01:23,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 08:01:27,modPublic,Sub Main,Start Program
+09-Oct-19 08:01:36,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 08:01:40,modPublic,Sub Main,Start Program
+09-Oct-19 08:01:48,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 08:01:52,modPublic,Sub Main,Start Program
+09-Oct-19 08:02:00,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 08:02:04,modPublic,Sub Main,Start Program
+09-Oct-19 08:02:12,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 08:02:17,modPublic,Sub Main,Start Program
+09-Oct-19 08:02:25,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 08:02:29,modPublic,Sub Main,Start Program
+09-Oct-19 08:02:45,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 08:02:50,modPublic,Sub Main,Start Program
+09-Oct-19 08:03:04,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 08:03:09,modPublic,Sub Main,Start Program
+09-Oct-19 08:03:17,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 08:03:21,modPublic,Sub Main,Start Program
+09-Oct-19 08:03:29,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 08:03:33,modPublic,Sub Main,Start Program
+09-Oct-19 08:03:41,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 08:03:45,modPublic,Sub Main,Start Program
+09-Oct-19 08:03:54,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 08:03:58,modPublic,Sub Main,Start Program
+09-Oct-19 08:04:09,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 08:04:16,modPublic,Sub Main,Start Program
+09-Oct-19 08:04:27,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 08:04:35,modPublic,Sub Main,Start Program
+09-Oct-19 08:04:46,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 08:04:53,modPublic,Sub Main,Start Program
+09-Oct-19 08:05:13,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 08:05:18,modPublic,Sub Main,Start Program
+09-Oct-19 08:05:37,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 08:05:42,modPublic,Sub Main,Start Program
+09-Oct-19 08:06:00,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 08:06:07,modPublic,Sub Main,Start Program
+09-Oct-19 08:06:19,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 08:06:26,modPublic,Sub Main,Start Program
+09-Oct-19 08:06:44,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 08:06:50,modPublic,Sub Main,Start Program
+09-Oct-19 08:07:07,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 08:07:15,modPublic,Sub Main,Start Program
+09-Oct-19 08:07:39,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 08:07:46,modPublic,Sub Main,Start Program
+09-Oct-19 08:08:07,modKoneksiDB,KoneksiMYSQL,-2147467259 desc [MySQL][ODBC 3.51 Driver]Can't connect to MySQL server on 'localhost' (10061)
+09-Oct-19 08:08:17,modPublic,Sub Main,Start Program
+09-Oct-19 08:08:41,modPublic,Sub Main,Start Program
+09-Oct-19 08:09:00,modPublic,Sub Main,Start Program
+09-Oct-19 08:09:31,modPublic,Sub Main,Start Program
+09-Oct-19 08:09:55,modPublic,Sub Main,Start Program
+09-Oct-19 08:10:20,modPublic,Sub Main,Start Program
+09-Oct-19 08:10:45,modPublic,Sub Main,Start Program
+09-Oct-19 08:11:09,modPublic,Sub Main,Start Program
+09-Oct-19 08:11:28,modPublic,Sub Main,Start Program
+09-Oct-19 08:11:46,modPublic,Sub Main,Start Program
+09-Oct-19 08:12:05,modPublic,Sub Main,Start Program
+09-Oct-19 08:12:23,modPublic,Sub Main,Start Program
+09-Oct-19 08:12:36,modPublic,Sub Main,Start Program
+09-Oct-19 08:12:48,modPublic,Sub Main,Start Program
+09-Oct-19 08:13:07,modPublic,Sub Main,Start Program
+09-Oct-19 08:13:25,modPublic,Sub Main,Start Program
+09-Oct-19 08:13:44,modPublic,Sub Main,Start Program
+09-Oct-19 08:14:02,modPublic,Sub Main,Start Program
+09-Oct-19 08:14:21,modPublic,Sub Main,Start Program
+09-Oct-19 08:14:33,modPublic,Sub Main,Start Program
+09-Oct-19 08:14:45,modPublic,Sub Main,Start Program
+09-Oct-19 08:14:58,modPublic,Sub Main,Start Program
+09-Oct-19 08:15:16,modPublic,Sub Main,Start Program
+09-Oct-19 08:15:35,modPublic,Sub Main,Start Program
+09-Oct-19 08:15:53,modPublic,Sub Main,Start Program
+09-Oct-19 08:16:06,modPublic,Sub Main,Start Program
+09-Oct-19 08:16:24,modPublic,Sub Main,Start Program
+09-Oct-19 08:16:43,modPublic,Sub Main,Start Program
+09-Oct-19 08:17:01,modPublic,Sub Main,Start Program
+09-Oct-19 08:17:26,modPublic,Sub Main,Start Program
+09-Oct-19 08:17:44,modPublic,Sub Main,Start Program
+09-Oct-19 08:18:03,modPublic,Sub Main,Start Program
+09-Oct-19 08:18:21,modPublic,Sub Main,Start Program
+09-Oct-19 08:18:40,modPublic,Sub Main,Start Program
+09-Oct-19 08:18:58,modPublic,Sub Main,Start Program
+09-Oct-19 08:19:17,modPublic,Sub Main,Start Program
+09-Oct-19 08:19:35,modPublic,Sub Main,Start Program
+09-Oct-19 08:19:54,modPublic,Sub Main,Start Program
+09-Oct-19 08:20:12,modPublic,Sub Main,Start Program
+09-Oct-19 08:20:31,modPublic,Sub Main,Start Program
+09-Oct-19 08:20:49,modPublic,Sub Main,Start Program
+09-Oct-19 08:21:08,modPublic,Sub Main,Start Program
+09-Oct-19 08:21:27,modPublic,Sub Main,Start Program
+09-Oct-19 08:21:45,modPublic,Sub Main,Start Program
+09-Oct-19 08:22:04,modPublic,Sub Main,Start Program
+09-Oct-19 08:22:22,modPublic,Sub Main,Start Program
+09-Oct-19 08:22:41,modPublic,Sub Main,Start Program
+09-Oct-19 08:22:53,modPublic,Sub Main,Start Program
+09-Oct-19 08:23:05,modPublic,Sub Main,Start Program
+09-Oct-19 08:23:18,modPublic,Sub Main,Start Program
+09-Oct-19 08:23:30,modPublic,Sub Main,Start Program
+09-Oct-19 08:23:42,modPublic,Sub Main,Start Program
+09-Oct-19 08:23:55,modPublic,Sub Main,Start Program
+09-Oct-19 08:24:07,modPublic,Sub Main,Start Program
+09-Oct-19 08:24:20,modPublic,Sub Main,Start Program
+09-Oct-19 08:24:32,modPublic,Sub Main,Start Program
+09-Oct-19 08:24:44,modPublic,Sub Main,Start Program
+09-Oct-19 08:24:57,modPublic,Sub Main,Start Program
+09-Oct-19 08:25:09,modPublic,Sub Main,Start Program
+09-Oct-19 08:25:21,modPublic,Sub Main,Start Program
+09-Oct-19 08:25:34,modPublic,Sub Main,Start Program
+09-Oct-19 08:25:46,modPublic,Sub Main,Start Program
+09-Oct-19 08:25:59,modPublic,Sub Main,Start Program
+09-Oct-19 08:26:11,modPublic,Sub Main,Start Program
+09-Oct-19 08:26:23,modPublic,Sub Main,Start Program
+09-Oct-19 08:26:36,modPublic,Sub Main,Start Program
+09-Oct-19 08:26:48,modPublic,Sub Main,Start Program
+09-Oct-19 08:27:00,modPublic,Sub Main,Start Program
+09-Oct-19 08:27:13,modPublic,Sub Main,Start Program
+09-Oct-19 08:27:25,modPublic,Sub Main,Start Program
+09-Oct-19 08:27:37,modPublic,Sub Main,Start Program
+09-Oct-19 08:27:50,modPublic,Sub Main,Start Program
+09-Oct-19 08:28:02,modPublic,Sub Main,Start Program
+09-Oct-19 08:28:15,modPublic,Sub Main,Start Program
+09-Oct-19 08:28:27,modPublic,Sub Main,Start Program
+09-Oct-19 08:28:39,modPublic,Sub Main,Start Program
+09-Oct-19 08:28:52,modPublic,Sub Main,Start Program
+09-Oct-19 08:29:04,modPublic,Sub Main,Start Program
+09-Oct-19 08:29:16,modPublic,Sub Main,Start Program
+09-Oct-19 08:29:29,modPublic,Sub Main,Start Program
+09-Oct-19 08:29:47,modPublic,Sub Main,Start Program
+09-Oct-19 08:30:00,modPublic,Sub Main,Start Program
+09-Oct-19 08:30:12,modPublic,Sub Main,Start Program
+09-Oct-19 08:30:24,modPublic,Sub Main,Start Program
+09-Oct-19 08:30:37,modPublic,Sub Main,Start Program
+09-Oct-19 08:30:49,modPublic,Sub Main,Start Program
+09-Oct-19 08:31:02,modPublic,Sub Main,Start Program
+09-Oct-19 08:31:08,modPublic,Sub Main,Start Program
+09-Oct-19 08:31:20,modPublic,Sub Main,Start Program
+09-Oct-19 08:31:33,modPublic,Sub Main,Start Program
+09-Oct-19 08:31:45,modPublic,Sub Main,Start Program
+09-Oct-19 08:31:57,modPublic,Sub Main,Start Program
+09-Oct-19 08:32:10,modPublic,Sub Main,Start Program
+09-Oct-19 08:32:22,modPublic,Sub Main,Start Program
+09-Oct-19 08:32:34,modPublic,Sub Main,Start Program
+09-Oct-19 08:32:47,modPublic,Sub Main,Start Program
+09-Oct-19 08:32:59,modPublic,Sub Main,Start Program
+09-Oct-19 08:33:11,modPublic,Sub Main,Start Program
+09-Oct-19 08:33:24,modPublic,Sub Main,Start Program
+09-Oct-19 08:33:36,modPublic,Sub Main,Start Program
+09-Oct-19 08:33:49,modPublic,Sub Main,Start Program
+09-Oct-19 08:34:01,modPublic,Sub Main,Start Program
+09-Oct-19 08:34:13,modPublic,Sub Main,Start Program
+09-Oct-19 08:34:26,modPublic,Sub Main,Start Program
+09-Oct-19 08:34:38,modPublic,Sub Main,Start Program
+09-Oct-19 08:34:50,modPublic,Sub Main,Start Program
+09-Oct-19 08:35:03,modPublic,Sub Main,Start Program
+09-Oct-19 08:35:15,modPublic,Sub Main,Start Program
+09-Oct-19 08:35:27,modPublic,Sub Main,Start Program
+09-Oct-19 08:35:40,modPublic,Sub Main,Start Program
+09-Oct-19 08:35:52,modPublic,Sub Main,Start Program
+09-Oct-19 08:36:05,modPublic,Sub Main,Start Program
+09-Oct-19 08:36:17,modPublic,Sub Main,Start Program
+09-Oct-19 08:36:29,modPublic,Sub Main,Start Program
+09-Oct-19 08:36:42,modPublic,Sub Main,Start Program
+09-Oct-19 08:36:54,modPublic,Sub Main,Start Program
+09-Oct-19 08:37:07,modPublic,Sub Main,Start Program
+09-Oct-19 08:37:19,modPublic,Sub Main,Start Program
+09-Oct-19 08:37:31,modPublic,Sub Main,Start Program
+09-Oct-19 08:37:44,modPublic,Sub Main,Start Program
+09-Oct-19 08:37:56,modPublic,Sub Main,Start Program
+09-Oct-19 08:38:08,modPublic,Sub Main,Start Program
+09-Oct-19 08:38:21,modPublic,Sub Main,Start Program
+09-Oct-19 08:38:33,modPublic,Sub Main,Start Program
+09-Oct-19 08:38:45,modPublic,Sub Main,Start Program
+09-Oct-19 08:38:58,modPublic,Sub Main,Start Program
+09-Oct-19 08:39:10,modPublic,Sub Main,Start Program
+09-Oct-19 08:39:23,modPublic,Sub Main,Start Program
+09-Oct-19 08:39:35,modPublic,Sub Main,Start Program
+09-Oct-19 08:39:47,modPublic,Sub Main,Start Program
+09-Oct-19 08:40:00,modPublic,Sub Main,Start Program
+09-Oct-19 08:40:12,modPublic,Sub Main,Start Program
+09-Oct-19 08:40:24,modPublic,Sub Main,Start Program
+09-Oct-19 08:40:37,modPublic,Sub Main,Start Program
+09-Oct-19 08:40:49,modPublic,Sub Main,Start Program
+09-Oct-19 08:41:01,modPublic,Sub Main,Start Program
+09-Oct-19 08:41:14,modPublic,Sub Main,Start Program
+09-Oct-19 08:41:26,modPublic,Sub Main,Start Program
+09-Oct-19 08:41:39,modPublic,Sub Main,Start Program
+09-Oct-19 08:41:51,modPublic,Sub Main,Start Program
+09-Oct-19 08:42:03,modPublic,Sub Main,Start Program
+09-Oct-19 08:42:16,modPublic,Sub Main,Start Program
+09-Oct-19 08:42:28,modPublic,Sub Main,Start Program
+09-Oct-19 08:42:40,modPublic,Sub Main,Start Program
+09-Oct-19 08:42:53,modPublic,Sub Main,Start Program
+09-Oct-19 08:43:05,modPublic,Sub Main,Start Program
+09-Oct-19 08:43:17,modPublic,Sub Main,Start Program
+09-Oct-19 08:43:30,modPublic,Sub Main,Start Program
+09-Oct-19 08:43:42,modPublic,Sub Main,Start Program
+09-Oct-19 08:43:54,modPublic,Sub Main,Start Program
+09-Oct-19 08:44:07,modPublic,Sub Main,Start Program
+09-Oct-19 08:44:19,modPublic,Sub Main,Start Program
+09-Oct-19 08:44:32,modPublic,Sub Main,Start Program
+09-Oct-19 08:44:44,modPublic,Sub Main,Start Program
+09-Oct-19 08:44:56,modPublic,Sub Main,Start Program
+09-Oct-19 08:45:09,modPublic,Sub Main,Start Program
+09-Oct-19 08:45:21,modPublic,Sub Main,Start Program
+09-Oct-19 08:45:33,modPublic,Sub Main,Start Program
+09-Oct-19 08:45:46,modPublic,Sub Main,Start Program
+09-Oct-19 08:45:58,modPublic,Sub Main,Start Program
+09-Oct-19 08:46:10,modPublic,Sub Main,Start Program
+09-Oct-19 08:46:23,modPublic,Sub Main,Start Program
+09-Oct-19 08:46:35,modPublic,Sub Main,Start Program
+09-Oct-19 08:46:48,modPublic,Sub Main,Start Program
+09-Oct-19 08:47:00,modPublic,Sub Main,Start Program
+09-Oct-19 08:47:12,modPublic,Sub Main,Start Program
+09-Oct-19 08:47:25,modPublic,Sub Main,Start Program
+09-Oct-19 08:47:37,modPublic,Sub Main,Start Program
+09-Oct-19 08:47:49,modPublic,Sub Main,Start Program
+09-Oct-19 08:48:02,modPublic,Sub Main,Start Program
+09-Oct-19 08:48:14,modPublic,Sub Main,Start Program
+09-Oct-19 08:48:26,modPublic,Sub Main,Start Program
+09-Oct-19 08:48:39,modPublic,Sub Main,Start Program
+09-Oct-19 08:48:51,modPublic,Sub Main,Start Program
+09-Oct-19 08:49:03,modPublic,Sub Main,Start Program
+09-Oct-19 08:49:16,modPublic,Sub Main,Start Program
+09-Oct-19 08:49:28,modPublic,Sub Main,Start Program
+09-Oct-19 08:49:41,modPublic,Sub Main,Start Program
+09-Oct-19 08:49:53,modPublic,Sub Main,Start Program
+09-Oct-19 08:50:05,modPublic,Sub Main,Start Program
+09-Oct-19 08:50:18,modPublic,Sub Main,Start Program
+09-Oct-19 08:50:30,modPublic,Sub Main,Start Program
+09-Oct-19 08:50:42,modPublic,Sub Main,Start Program
+09-Oct-19 08:50:55,modPublic,Sub Main,Start Program
+09-Oct-19 08:51:07,modPublic,Sub Main,Start Program
+09-Oct-19 08:51:19,modPublic,Sub Main,Start Program
+09-Oct-19 08:51:32,modPublic,Sub Main,Start Program
+09-Oct-19 08:51:44,modPublic,Sub Main,Start Program
+09-Oct-19 08:51:57,modPublic,Sub Main,Start Program
+09-Oct-19 08:52:09,modPublic,Sub Main,Start Program
+09-Oct-19 08:52:21,modPublic,Sub Main,Start Program
+09-Oct-19 08:52:34,modPublic,Sub Main,Start Program
+09-Oct-19 08:52:46,modPublic,Sub Main,Start Program
+09-Oct-19 08:52:58,modPublic,Sub Main,Start Program
+09-Oct-19 08:53:11,modPublic,Sub Main,Start Program
+09-Oct-19 08:53:23,modPublic,Sub Main,Start Program
+09-Oct-19 08:53:35,modPublic,Sub Main,Start Program
+09-Oct-19 08:53:48,modPublic,Sub Main,Start Program
+09-Oct-19 08:54:00,modPublic,Sub Main,Start Program
+09-Oct-19 08:54:12,modPublic,Sub Main,Start Program
+09-Oct-19 08:54:25,modPublic,Sub Main,Start Program
+09-Oct-19 08:54:37,modPublic,Sub Main,Start Program
+09-Oct-19 08:54:50,modPublic,Sub Main,Start Program
+09-Oct-19 08:55:02,modPublic,Sub Main,Start Program
+09-Oct-19 08:55:14,modPublic,Sub Main,Start Program
+09-Oct-19 08:55:27,modPublic,Sub Main,Start Program
+09-Oct-19 08:55:39,modPublic,Sub Main,Start Program
+09-Oct-19 08:55:51,modPublic,Sub Main,Start Program
+09-Oct-19 08:56:04,modPublic,Sub Main,Start Program
+09-Oct-19 08:56:16,modPublic,Sub Main,Start Program
+09-Oct-19 08:56:28,modPublic,Sub Main,Start Program
+09-Oct-19 08:56:41,modPublic,Sub Main,Start Program
+09-Oct-19 08:56:53,modPublic,Sub Main,Start Program
+09-Oct-19 08:56:59,modPublic,Sub Main,Start Program
+09-Oct-19 08:57:12,modPublic,Sub Main,Start Program
+09-Oct-19 08:57:24,modPublic,Sub Main,Start Program
+09-Oct-19 08:57:36,modPublic,Sub Main,Start Program
+09-Oct-19 08:57:49,modPublic,Sub Main,Start Program
+09-Oct-19 08:58:01,modPublic,Sub Main,Start Program
+09-Oct-19 08:58:14,modPublic,Sub Main,Start Program
+09-Oct-19 08:58:26,modPublic,Sub Main,Start Program
+09-Oct-19 08:58:38,modPublic,Sub Main,Start Program
+09-Oct-19 08:58:51,modPublic,Sub Main,Start Program
+09-Oct-19 08:59:03,modPublic,Sub Main,Start Program
+09-Oct-19 08:59:15,modPublic,Sub Main,Start Program
+09-Oct-19 08:59:28,modPublic,Sub Main,Start Program
+09-Oct-19 08:59:40,modPublic,Sub Main,Start Program
+09-Oct-19 08:59:52,modPublic,Sub Main,Start Program
+09-Oct-19 09:00:05,modPublic,Sub Main,Start Program
+09-Oct-19 09:00:17,modPublic,Sub Main,Start Program
+09-Oct-19 09:00:29,modPublic,Sub Main,Start Program
+09-Oct-19 09:00:42,modPublic,Sub Main,Start Program
+09-Oct-19 09:01:07,modPublic,Sub Main,Start Program
+09-Oct-19 09:01:25,modPublic,Sub Main,Start Program
+09-Oct-19 09:01:44,modPublic,Sub Main,Start Program
+09-Oct-19 09:01:56,modPublic,Sub Main,Start Program
+09-Oct-19 09:02:09,modPublic,Sub Main,Start Program
+09-Oct-19 09:02:21,modPublic,Sub Main,Start Program
+09-Oct-19 09:02:33,modPublic,Sub Main,Start Program
+09-Oct-19 09:02:46,modPublic,Sub Main,Start Program
+09-Oct-19 09:02:58,modPublic,Sub Main,Start Program
+09-Oct-19 09:03:04,modPublic,Sub Main,Start Program
+09-Oct-19 09:03:17,modPublic,Sub Main,Start Program
+09-Oct-19 09:03:29,modPublic,Sub Main,Start Program
+09-Oct-19 09:03:41,modPublic,Sub Main,Start Program
+09-Oct-19 09:03:54,modPublic,Sub Main,Start Program
+09-Oct-19 09:04:00,modPublic,Sub Main,Start Program
+09-Oct-19 09:04:18,modPublic,Sub Main,Start Program
+09-Oct-19 09:04:31,modPublic,Sub Main,Start Program
+09-Oct-19 09:04:43,modPublic,Sub Main,Start Program
+09-Oct-19 09:04:55,modPublic,Sub Main,Start Program
+09-Oct-19 09:05:08,modPublic,Sub Main,Start Program
+09-Oct-19 09:05:20,modPublic,Sub Main,Start Program
+09-Oct-19 09:05:33,modPublic,Sub Main,Start Program
+09-Oct-19 09:05:45,modPublic,Sub Main,Start Program
+09-Oct-19 09:05:57,modPublic,Sub Main,Start Program
+09-Oct-19 09:06:10,modPublic,Sub Main,Start Program
+09-Oct-19 09:06:22,modPublic,Sub Main,Start Program
+09-Oct-19 09:06:34,modPublic,Sub Main,Start Program
+09-Oct-19 09:06:47,modPublic,Sub Main,Start Program
+09-Oct-19 09:06:59,modPublic,Sub Main,Start Program
+09-Oct-19 09:07:12,modPublic,Sub Main,Start Program
+09-Oct-19 09:07:24,modPublic,Sub Main,Start Program
+09-Oct-19 09:07:36,modPublic,Sub Main,Start Program
+09-Oct-19 09:07:49,modPublic,Sub Main,Start Program
+09-Oct-19 09:08:01,modPublic,Sub Main,Start Program
+09-Oct-19 09:08:14,modPublic,Sub Main,Start Program
+09-Oct-19 09:08:26,modPublic,Sub Main,Start Program
+09-Oct-19 09:08:38,modPublic,Sub Main,Start Program
+09-Oct-19 09:08:51,modPublic,Sub Main,Start Program
+09-Oct-19 09:09:03,modPublic,Sub Main,Start Program
+09-Oct-19 09:09:15,modPublic,Sub Main,Start Program
+09-Oct-19 09:09:34,modPublic,Sub Main,Start Program
+09-Oct-19 09:09:46,modPublic,Sub Main,Start Program
+09-Oct-19 09:09:59,modPublic,Sub Main,Start Program
+09-Oct-19 09:10:11,modPublic,Sub Main,Start Program
+09-Oct-19 09:10:23,modPublic,Sub Main,Start Program
+09-Oct-19 09:10:36,modPublic,Sub Main,Start Program
+09-Oct-19 09:10:48,modPublic,Sub Main,Start Program
+09-Oct-19 09:11:01,modPublic,Sub Main,Start Program
+09-Oct-19 09:11:13,modPublic,Sub Main,Start Program
+09-Oct-19 09:11:25,modPublic,Sub Main,Start Program
+09-Oct-19 09:11:38,modPublic,Sub Main,Start Program
+09-Oct-19 09:11:50,modPublic,Sub Main,Start Program
+09-Oct-19 09:12:02,modPublic,Sub Main,Start Program
+09-Oct-19 09:12:15,modPublic,Sub Main,Start Program
+09-Oct-19 09:12:27,modPublic,Sub Main,Start Program
+09-Oct-19 09:12:40,modPublic,Sub Main,Start Program
+09-Oct-19 09:12:52,modPublic,Sub Main,Start Program
+09-Oct-19 09:13:04,modPublic,Sub Main,Start Program
+09-Oct-19 09:13:17,modPublic,Sub Main,Start Program
+09-Oct-19 09:13:29,modPublic,Sub Main,Start Program
+09-Oct-19 09:13:41,modPublic,Sub Main,Start Program
+09-Oct-19 09:13:54,modPublic,Sub Main,Start Program
+09-Oct-19 09:14:06,modPublic,Sub Main,Start Program
+09-Oct-19 09:14:19,modPublic,Sub Main,Start Program
+09-Oct-19 09:14:31,modPublic,Sub Main,Start Program
+09-Oct-19 09:14:43,modPublic,Sub Main,Start Program
+09-Oct-19 09:14:56,modPublic,Sub Main,Start Program
+09-Oct-19 09:15:08,modPublic,Sub Main,Start Program
+09-Oct-19 09:15:20,modPublic,Sub Main,Start Program
+09-Oct-19 09:15:33,modPublic,Sub Main,Start Program
+09-Oct-19 09:15:45,modPublic,Sub Main,Start Program
+09-Oct-19 09:15:58,modPublic,Sub Main,Start Program
+09-Oct-19 09:16:10,modPublic,Sub Main,Start Program
+09-Oct-19 09:16:22,modPublic,Sub Main,Start Program
+09-Oct-19 09:16:35,modPublic,Sub Main,Start Program
+09-Oct-19 09:16:47,modPublic,Sub Main,Start Program
+09-Oct-19 09:16:59,modPublic,Sub Main,Start Program
+09-Oct-19 09:17:18,modPublic,Sub Main,Start Program
+09-Oct-19 09:17:30,modPublic,Sub Main,Start Program
+09-Oct-19 09:17:43,modPublic,Sub Main,Start Program
+09-Oct-19 09:17:55,modPublic,Sub Main,Start Program
+09-Oct-19 09:18:07,modPublic,Sub Main,Start Program
+09-Oct-19 09:18:20,modPublic,Sub Main,Start Program
+09-Oct-19 09:18:32,modPublic,Sub Main,Start Program
+09-Oct-19 09:18:45,modPublic,Sub Main,Start Program
+09-Oct-19 09:18:57,modPublic,Sub Main,Start Program
+09-Oct-19 09:19:09,modPublic,Sub Main,Start Program
+09-Oct-19 09:19:28,modPublic,Sub Main,Start Program
+09-Oct-19 09:19:40,modPublic,Sub Main,Start Program
+09-Oct-19 09:19:59,modPublic,Sub Main,Start Program
+09-Oct-19 09:20:11,modPublic,Sub Main,Start Program
+09-Oct-19 09:20:24,modPublic,Sub Main,Start Program
+09-Oct-19 09:20:36,modPublic,Sub Main,Start Program
+09-Oct-19 09:20:48,modPublic,Sub Main,Start Program
+09-Oct-19 09:21:01,modPublic,Sub Main,Start Program
+09-Oct-19 09:21:13,modPublic,Sub Main,Start Program
+09-Oct-19 09:21:44,modPublic,Sub Main,Start Program
+09-Oct-19 09:22:09,modPublic,Sub Main,Start Program
+09-Oct-19 09:22:28,modPublic,Sub Main,Start Program
+09-Oct-19 09:22:59,modPublic,Sub Main,Start Program
+09-Oct-19 09:23:11,modPublic,Sub Main,Start Program
+09-Oct-19 09:23:24,modPublic,Sub Main,Start Program
+09-Oct-19 09:23:36,modPublic,Sub Main,Start Program
+09-Oct-19 09:23:55,modPublic,Sub Main,Start Program
+09-Oct-19 09:24:19,modPublic,Sub Main,Start Program
+09-Oct-19 09:24:32,modPublic,Sub Main,Start Program
+09-Oct-19 09:24:44,modPublic,Sub Main,Start Program
+09-Oct-19 09:24:57,modPublic,Sub Main,Start Program
+09-Oct-19 09:25:09,modPublic,Sub Main,Start Program
+09-Oct-19 09:25:22,modPublic,Sub Main,Start Program
+09-Oct-19 09:25:34,modPublic,Sub Main,Start Program
+09-Oct-19 09:25:46,modPublic,Sub Main,Start Program
+09-Oct-19 09:25:59,modPublic,Sub Main,Start Program
+09-Oct-19 09:26:11,modPublic,Sub Main,Start Program
+09-Oct-19 09:26:24,modPublic,Sub Main,Start Program
+09-Oct-19 09:26:36,modPublic,Sub Main,Start Program
+09-Oct-19 09:26:49,modPublic,Sub Main,Start Program
+09-Oct-19 09:27:01,modPublic,Sub Main,Start Program
+09-Oct-19 09:27:14,modPublic,Sub Main,Start Program
+09-Oct-19 09:27:26,modPublic,Sub Main,Start Program
+09-Oct-19 09:27:38,modPublic,Sub Main,Start Program
+09-Oct-19 09:27:51,modPublic,Sub Main,Start Program
+09-Oct-19 09:28:03,modPublic,Sub Main,Start Program
+09-Oct-19 09:28:16,modPublic,Sub Main,Start Program
+09-Oct-19 09:28:28,modPublic,Sub Main,Start Program
+09-Oct-19 09:28:41,modPublic,Sub Main,Start Program
+09-Oct-19 09:28:53,modPublic,Sub Main,Start Program
+09-Oct-19 09:29:05,modPublic,Sub Main,Start Program
+09-Oct-19 09:29:18,modPublic,Sub Main,Start Program
+09-Oct-19 09:29:30,modPublic,Sub Main,Start Program
+09-Oct-19 09:29:43,modPublic,Sub Main,Start Program
+09-Oct-19 09:29:55,modPublic,Sub Main,Start Program
+09-Oct-19 09:30:08,modPublic,Sub Main,Start Program
+09-Oct-19 09:30:20,modPublic,Sub Main,Start Program
+09-Oct-19 09:30:32,modPublic,Sub Main,Start Program
+09-Oct-19 09:30:45,modPublic,Sub Main,Start Program
+09-Oct-19 09:30:57,modPublic,Sub Main,Start Program
+09-Oct-19 09:31:10,modPublic,Sub Main,Start Program
+09-Oct-19 09:31:22,modPublic,Sub Main,Start Program
+09-Oct-19 09:31:35,modPublic,Sub Main,Start Program
+09-Oct-19 09:31:47,modPublic,Sub Main,Start Program
+09-Oct-19 09:31:59,modPublic,Sub Main,Start Program
+09-Oct-19 09:32:12,modPublic,Sub Main,Start Program
+09-Oct-19 09:32:24,modPublic,Sub Main,Start Program
+09-Oct-19 09:32:37,modPublic,Sub Main,Start Program
+09-Oct-19 09:32:49,modPublic,Sub Main,Start Program
+09-Oct-19 09:33:02,modPublic,Sub Main,Start Program
+09-Oct-19 09:33:14,modPublic,Sub Main,Start Program
+09-Oct-19 09:33:26,modPublic,Sub Main,Start Program
+09-Oct-19 09:33:39,modPublic,Sub Main,Start Program
+09-Oct-19 09:33:51,modPublic,Sub Main,Start Program
+09-Oct-19 09:34:04,modPublic,Sub Main,Start Program
+09-Oct-19 09:34:16,modPublic,Sub Main,Start Program
+09-Oct-19 09:34:29,modPublic,Sub Main,Start Program
+09-Oct-19 09:34:41,modPublic,Sub Main,Start Program
+09-Oct-19 09:34:53,modPublic,Sub Main,Start Program
+09-Oct-19 09:35:06,modPublic,Sub Main,Start Program
+09-Oct-19 09:35:18,modPublic,Sub Main,Start Program
+09-Oct-19 09:35:31,modPublic,Sub Main,Start Program
+09-Oct-19 09:35:43,modPublic,Sub Main,Start Program
+09-Oct-19 09:35:56,modPublic,Sub Main,Start Program
+09-Oct-19 09:36:08,modPublic,Sub Main,Start Program
+09-Oct-19 09:36:20,modPublic,Sub Main,Start Program
+09-Oct-19 09:36:33,modPublic,Sub Main,Start Program
+09-Oct-19 09:36:45,modPublic,Sub Main,Start Program
+09-Oct-19 09:36:58,modPublic,Sub Main,Start Program
+09-Oct-19 09:37:10,modPublic,Sub Main,Start Program
+09-Oct-19 09:37:29,modPublic,Sub Main,Start Program
+09-Oct-19 09:37:41,modPublic,Sub Main,Start Program
+09-Oct-19 09:37:54,modPublic,Sub Main,Start Program
+09-Oct-19 09:38:06,modPublic,Sub Main,Start Program
+09-Oct-19 09:38:18,modPublic,Sub Main,Start Program
+09-Oct-19 09:38:31,modPublic,Sub Main,Start Program
+09-Oct-19 09:38:43,modPublic,Sub Main,Start Program
+09-Oct-19 09:38:56,modPublic,Sub Main,Start Program
+09-Oct-19 09:39:08,modPublic,Sub Main,Start Program
+09-Oct-19 09:39:21,modPublic,Sub Main,Start Program
+09-Oct-19 09:39:33,modPublic,Sub Main,Start Program
+09-Oct-19 09:39:45,modPublic,Sub Main,Start Program
+09-Oct-19 09:39:58,modPublic,Sub Main,Start Program
+09-Oct-19 09:40:10,modPublic,Sub Main,Start Program
+09-Oct-19 09:40:29,modPublic,Sub Main,Start Program
+09-Oct-19 09:40:42,modPublic,Sub Main,Start Program
+09-Oct-19 09:40:54,modPublic,Sub Main,Start Program
+09-Oct-19 09:41:06,modPublic,Sub Main,Start Program
+09-Oct-19 09:41:19,modPublic,Sub Main,Start Program
+09-Oct-19 09:41:31,modPublic,Sub Main,Start Program
+09-Oct-19 09:41:44,modPublic,Sub Main,Start Program
+09-Oct-19 09:41:56,modPublic,Sub Main,Start Program
+09-Oct-19 09:42:09,modPublic,Sub Main,Start Program
+09-Oct-19 09:42:21,modPublic,Sub Main,Start Program
+09-Oct-19 09:42:34,modPublic,Sub Main,Start Program
+09-Oct-19 09:42:46,modPublic,Sub Main,Start Program
+09-Oct-19 09:42:58,modPublic,Sub Main,Start Program
+09-Oct-19 09:43:11,modPublic,Sub Main,Start Program
+09-Oct-19 09:43:23,modPublic,Sub Main,Start Program
+09-Oct-19 09:43:36,modPublic,Sub Main,Start Program
+09-Oct-19 09:43:48,modPublic,Sub Main,Start Program
+09-Oct-19 09:44:01,modPublic,Sub Main,Start Program
+09-Oct-19 09:44:13,modPublic,Sub Main,Start Program
+09-Oct-19 09:44:25,modPublic,Sub Main,Start Program
+09-Oct-19 09:44:38,modPublic,Sub Main,Start Program
+09-Oct-19 09:44:50,modPublic,Sub Main,Start Program
+09-Oct-19 09:45:03,modPublic,Sub Main,Start Program
+09-Oct-19 09:45:15,modPublic,Sub Main,Start Program
+09-Oct-19 09:45:27,modPublic,Sub Main,Start Program
+09-Oct-19 09:45:40,modPublic,Sub Main,Start Program
+09-Oct-19 09:45:52,modPublic,Sub Main,Start Program
+09-Oct-19 09:46:05,modPublic,Sub Main,Start Program
+09-Oct-19 09:46:17,modPublic,Sub Main,Start Program
+09-Oct-19 09:46:30,modPublic,Sub Main,Start Program
+09-Oct-19 09:46:42,modPublic,Sub Main,Start Program
+09-Oct-19 09:46:54,modPublic,Sub Main,Start Program
+09-Oct-19 09:47:07,modPublic,Sub Main,Start Program
+09-Oct-19 09:47:19,modPublic,Sub Main,Start Program
+09-Oct-19 09:47:32,modPublic,Sub Main,Start Program
+09-Oct-19 09:47:44,modPublic,Sub Main,Start Program
+09-Oct-19 09:47:57,modPublic,Sub Main,Start Program
+09-Oct-19 09:48:09,modPublic,Sub Main,Start Program
+09-Oct-19 09:48:22,modPublic,Sub Main,Start Program
+09-Oct-19 09:48:34,modPublic,Sub Main,Start Program
+09-Oct-19 09:48:53,modPublic,Sub Main,Start Program
+09-Oct-19 09:49:18,modPublic,Sub Main,Start Program
+09-Oct-19 09:49:30,modPublic,Sub Main,Start Program
+09-Oct-19 09:49:43,modPublic,Sub Main,Start Program
+09-Oct-19 09:49:55,modPublic,Sub Main,Start Program
+09-Oct-19 09:50:08,modPublic,Sub Main,Start Program
+09-Oct-19 09:50:20,modPublic,Sub Main,Start Program
+09-Oct-19 09:50:33,modPublic,Sub Main,Start Program
+09-Oct-19 09:50:45,modPublic,Sub Main,Start Program
+09-Oct-19 09:50:57,modPublic,Sub Main,Start Program
+09-Oct-19 09:51:10,modPublic,Sub Main,Start Program
+09-Oct-19 09:51:22,modPublic,Sub Main,Start Program
+09-Oct-19 09:51:35,modPublic,Sub Main,Start Program
+09-Oct-19 09:51:47,modPublic,Sub Main,Start Program
+09-Oct-19 09:52:00,modPublic,Sub Main,Start Program
+09-Oct-19 09:52:12,modPublic,Sub Main,Start Program
+09-Oct-19 09:52:24,modPublic,Sub Main,Start Program
+09-Oct-19 09:52:37,modPublic,Sub Main,Start Program
+09-Oct-19 09:52:56,modPublic,Sub Main,Start Program
+09-Oct-19 09:53:21,modPublic,Sub Main,Start Program
+09-Oct-19 09:53:34,modPublic,Sub Main,Start Program
+09-Oct-19 09:53:40,modPublic,Sub Main,Start Program
+09-Oct-19 09:53:52,modPublic,Sub Main,Start Program
+09-Oct-19 09:54:05,modPublic,Sub Main,Start Program
+09-Oct-19 09:54:17,modPublic,Sub Main,Start Program
+09-Oct-19 09:54:30,modPublic,Sub Main,Start Program
+09-Oct-19 09:54:42,modPublic,Sub Main,Start Program
+09-Oct-19 09:54:55,modPublic,Sub Main,Start Program
+09-Oct-19 09:55:07,modPublic,Sub Main,Start Program
+09-Oct-19 09:55:19,modPublic,Sub Main,Start Program
+09-Oct-19 09:55:32,modPublic,Sub Main,Start Program
+09-Oct-19 09:55:51,modPublic,Sub Main,Start Program
+09-Oct-19 09:56:03,modPublic,Sub Main,Start Program
+09-Oct-19 09:56:22,modPublic,Sub Main,Start Program
+09-Oct-19 09:56:34,modPublic,Sub Main,Start Program
+09-Oct-19 09:56:47,modPublic,Sub Main,Start Program
+09-Oct-19 09:56:59,modPublic,Sub Main,Start Program
+09-Oct-19 09:57:12,modPublic,Sub Main,Start Program
+09-Oct-19 09:57:31,modPublic,Sub Main,Start Program
+09-Oct-19 09:57:43,modPublic,Sub Main,Start Program
+09-Oct-19 09:57:56,modPublic,Sub Main,Start Program
+09-Oct-19 09:58:08,modPublic,Sub Main,Start Program
+09-Oct-19 09:58:21,modPublic,Sub Main,Start Program
+09-Oct-19 09:58:39,modPublic,Sub Main,Start Program
+09-Oct-19 09:58:52,modPublic,Sub Main,Start Program
+09-Oct-19 09:59:04,modPublic,Sub Main,Start Program
+09-Oct-19 09:59:17,modPublic,Sub Main,Start Program
+09-Oct-19 09:59:29,modPublic,Sub Main,Start Program
+09-Oct-19 09:59:42,modPublic,Sub Main,Start Program
+09-Oct-19 09:59:54,modPublic,Sub Main,Start Program
+09-Oct-19 10:00:07,modPublic,Sub Main,Start Program
+09-Oct-19 10:00:19,modPublic,Sub Main,Start Program
+09-Oct-19 10:00:32,modPublic,Sub Main,Start Program
+09-Oct-19 10:00:44,modPublic,Sub Main,Start Program
+09-Oct-19 10:00:57,modPublic,Sub Main,Start Program
+09-Oct-19 10:01:09,modPublic,Sub Main,Start Program
+09-Oct-19 10:01:21,modPublic,Sub Main,Start Program
+09-Oct-19 10:01:34,modPublic,Sub Main,Start Program
+09-Oct-19 10:01:46,modPublic,Sub Main,Start Program
+09-Oct-19 10:02:05,modPublic,Sub Main,Start Program
+09-Oct-19 10:02:30,modPublic,Sub Main,Start Program
+09-Oct-19 10:02:49,modPublic,Sub Main,Start Program
+09-Oct-19 10:03:14,modPublic,Sub Main,Start Program
+09-Oct-19 10:03:39,modPublic,Sub Main,Start Program
+09-Oct-19 10:04:03,modPublic,Sub Main,Start Program
+09-Oct-19 10:04:22,modPublic,Sub Main,Start Program
+09-Oct-19 10:04:35,modPublic,Sub Main,Start Program
+09-Oct-19 10:04:47,modPublic,Sub Main,Start Program
+09-Oct-19 10:04:59,modPublic,Sub Main,Start Program
+09-Oct-19 10:05:12,modPublic,Sub Main,Start Program
+09-Oct-19 10:05:24,modPublic,Sub Main,Start Program
+09-Oct-19 10:05:37,modPublic,Sub Main,Start Program
+09-Oct-19 10:05:49,modPublic,Sub Main,Start Program
+09-Oct-19 10:06:02,modPublic,Sub Main,Start Program
+09-Oct-19 10:06:14,modPublic,Sub Main,Start Program
+09-Oct-19 10:06:27,modPublic,Sub Main,Start Program
+09-Oct-19 10:06:39,modPublic,Sub Main,Start Program
+09-Oct-19 10:06:52,modPublic,Sub Main,Start Program
+09-Oct-19 10:07:04,modPublic,Sub Main,Start Program
+09-Oct-19 10:07:16,modPublic,Sub Main,Start Program
+09-Oct-19 10:07:29,modPublic,Sub Main,Start Program
+09-Oct-19 10:07:48,modPublic,Sub Main,Start Program
+09-Oct-19 10:08:00,modPublic,Sub Main,Start Program
+09-Oct-19 10:08:13,modPublic,Sub Main,Start Program
+09-Oct-19 10:08:31,modPublic,Sub Main,Start Program
+09-Oct-19 10:08:44,modPublic,Sub Main,Start Program
+09-Oct-19 10:08:56,modPublic,Sub Main,Start Program
+09-Oct-19 10:09:09,modPublic,Sub Main,Start Program
+09-Oct-19 10:09:21,modPublic,Sub Main,Start Program
+09-Oct-19 10:09:34,modPublic,Sub Main,Start Program
+09-Oct-19 10:09:46,modPublic,Sub Main,Start Program
+09-Oct-19 10:09:58,modPublic,Sub Main,Start Program
+09-Oct-19 10:10:11,modPublic,Sub Main,Start Program
+09-Oct-19 10:10:23,modPublic,Sub Main,Start Program
+09-Oct-19 10:10:36,modPublic,Sub Main,Start Program
+09-Oct-19 10:10:48,modPublic,Sub Main,Start Program
+09-Oct-19 10:11:01,modPublic,Sub Main,Start Program
+09-Oct-19 10:11:13,modPublic,Sub Main,Start Program
+09-Oct-19 10:11:26,modPublic,Sub Main,Start Program
+09-Oct-19 10:11:38,modPublic,Sub Main,Start Program
+09-Oct-19 10:11:51,modPublic,Sub Main,Start Program
+09-Oct-19 10:12:03,modPublic,Sub Main,Start Program
+09-Oct-19 10:12:16,modPublic,Sub Main,Start Program
+09-Oct-19 10:12:28,modPublic,Sub Main,Start Program
+09-Oct-19 10:12:47,modPublic,Sub Main,Start Program
+09-Oct-19 10:12:59,modPublic,Sub Main,Start Program
+09-Oct-19 10:13:18,modPublic,Sub Main,Start Program
+09-Oct-19 10:13:37,modPublic,Sub Main,Start Program
+09-Oct-19 10:13:55,modPublic,Sub Main,Start Program
+09-Oct-19 10:14:20,modPublic,Sub Main,Start Program
+09-Oct-19 10:14:39,modPublic,Sub Main,Start Program
+09-Oct-19 10:14:52,modPublic,Sub Main,Start Program
+09-Oct-19 10:15:10,modPublic,Sub Main,Start Program
+09-Oct-19 10:15:35,modPublic,Sub Main,Start Program
+09-Oct-19 10:15:48,modPublic,Sub Main,Start Program
+09-Oct-19 10:16:00,modPublic,Sub Main,Start Program
+09-Oct-19 10:16:13,modPublic,Sub Main,Start Program
+09-Oct-19 10:16:38,modPublic,Sub Main,Start Program
+09-Oct-19 10:16:51,modPublic,Sub Main,Start Program
+09-Oct-19 10:17:09,modPublic,Sub Main,Start Program
+09-Oct-19 10:17:28,modPublic,Sub Main,Start Program
+09-Oct-19 10:17:47,modPublic,Sub Main,Start Program
+09-Oct-19 10:17:59,modPublic,Sub Main,Start Program
+09-Oct-19 10:18:12,modPublic,Sub Main,Start Program
+09-Oct-19 10:18:25,modPublic,Sub Main,Start Program
+09-Oct-19 10:18:37,modPublic,Sub Main,Start Program
+09-Oct-19 10:18:50,modPublic,Sub Main,Start Program
+09-Oct-19 10:19:08,modPublic,Sub Main,Start Program
+09-Oct-19 10:19:21,modPublic,Sub Main,Start Program
+09-Oct-19 10:19:33,modPublic,Sub Main,Start Program
+09-Oct-19 10:19:46,modPublic,Sub Main,Start Program
+09-Oct-19 10:19:58,modPublic,Sub Main,Start Program
+09-Oct-19 10:20:17,modPublic,Sub Main,Start Program
+09-Oct-19 10:20:30,modPublic,Sub Main,Start Program
+09-Oct-19 10:20:42,modPublic,Sub Main,Start Program
+09-Oct-19 10:21:07,modPublic,Sub Main,Start Program
+09-Oct-19 10:21:20,modPublic,Sub Main,Start Program
+09-Oct-19 10:21:32,modPublic,Sub Main,Start Program
+09-Oct-19 10:21:45,modPublic,Sub Main,Start Program
+09-Oct-19 10:22:10,modPublic,Sub Main,Start Program
+09-Oct-19 10:22:22,modPublic,Sub Main,Start Program
+09-Oct-19 10:22:35,modPublic,Sub Main,Start Program
+09-Oct-19 10:22:47,modPublic,Sub Main,Start Program
+09-Oct-19 10:23:06,modPublic,Sub Main,Start Program
+09-Oct-19 10:23:19,modPublic,Sub Main,Start Program
+09-Oct-19 10:23:37,modPublic,Sub Main,Start Program
+09-Oct-19 10:23:56,modPublic,Sub Main,Start Program
+09-Oct-19 10:24:15,modPublic,Sub Main,Start Program
+09-Oct-19 10:24:27,modPublic,Sub Main,Start Program
+09-Oct-19 10:24:40,modPublic,Sub Main,Start Program
+09-Oct-19 10:24:58,modPublic,Sub Main,Start Program
+09-Oct-19 10:25:11,modPublic,Sub Main,Start Program
+09-Oct-19 10:25:23,modPublic,Sub Main,Start Program
+09-Oct-19 10:25:36,modPublic,Sub Main,Start Program
+09-Oct-19 10:25:48,modPublic,Sub Main,Start Program
+09-Oct-19 10:26:07,modPublic,Sub Main,Start Program
+09-Oct-19 10:26:19,modPublic,Sub Main,Start Program
+09-Oct-19 10:26:32,modPublic,Sub Main,Start Program
+09-Oct-19 10:26:50,modPublic,Sub Main,Start Program
+09-Oct-19 10:27:15,modPublic,Sub Main,Start Program
+09-Oct-19 10:27:34,modPublic,Sub Main,Start Program
+09-Oct-19 10:27:47,modPublic,Sub Main,Start Program
+09-Oct-19 10:27:59,modPublic,Sub Main,Start Program
+09-Oct-19 10:28:12,modPublic,Sub Main,Start Program
+09-Oct-19 10:28:37,modPublic,Sub Main,Start Program
+09-Oct-19 10:28:49,modPublic,Sub Main,Start Program
+09-Oct-19 10:29:02,modPublic,Sub Main,Start Program
+09-Oct-19 10:29:15,modPublic,Sub Main,Start Program
+09-Oct-19 10:29:34,modPublic,Sub Main,Start Program
+09-Oct-19 10:29:46,modPublic,Sub Main,Start Program
+09-Oct-19 10:29:59,modPublic,Sub Main,Start Program
+09-Oct-19 10:30:11,modPublic,Sub Main,Start Program
+09-Oct-19 10:30:24,modPublic,Sub Main,Start Program
+09-Oct-19 10:30:43,modPublic,Sub Main,Start Program
+09-Oct-19 10:31:01,modPublic,Sub Main,Start Program
+09-Oct-19 10:31:14,modPublic,Sub Main,Start Program
+09-Oct-19 10:31:33,modPublic,Sub Main,Start Program
+09-Oct-19 10:31:51,modPublic,Sub Main,Start Program
+09-Oct-19 10:32:10,modPublic,Sub Main,Start Program
+09-Oct-19 10:32:29,modPublic,Sub Main,Start Program
+09-Oct-19 10:32:41,modPublic,Sub Main,Start Program
+09-Oct-19 10:32:54,modPublic,Sub Main,Start Program
+09-Oct-19 10:33:06,modPublic,Sub Main,Start Program
+09-Oct-19 10:33:19,modPublic,Sub Main,Start Program
+09-Oct-19 10:33:45,modPublic,Sub Main,Start Program
+09-Oct-19 10:33:57,modPublic,Sub Main,Start Program
+09-Oct-19 10:34:16,modPublic,Sub Main,Start Program
+09-Oct-19 10:34:29,modPublic,Sub Main,Start Program
+09-Oct-19 10:34:47,modPublic,Sub Main,Start Program
+09-Oct-19 10:35:06,modPublic,Sub Main,Start Program
+09-Oct-19 10:35:19,modPublic,Sub Main,Start Program
+09-Oct-19 10:35:37,modPublic,Sub Main,Start Program
+09-Oct-19 10:35:50,modPublic,Sub Main,Start Program
+09-Oct-19 10:36:15,modPublic,Sub Main,Start Program
+09-Oct-19 10:36:27,modPublic,Sub Main,Start Program
+09-Oct-19 10:36:46,modPublic,Sub Main,Start Program
+09-Oct-19 10:37:05,modPublic,Sub Main,Start Program
+09-Oct-19 10:37:17,modPublic,Sub Main,Start Program
+09-Oct-19 10:37:30,modPublic,Sub Main,Start Program
+09-Oct-19 10:37:48,modPublic,Sub Main,Start Program
+09-Oct-19 10:38:01,modPublic,Sub Main,Start Program
+09-Oct-19 10:38:13,modPublic,Sub Main,Start Program
+09-Oct-19 10:38:26,modPublic,Sub Main,Start Program
+09-Oct-19 10:38:38,modPublic,Sub Main,Start Program
+09-Oct-19 10:38:51,modPublic,Sub Main,Start Program
+09-Oct-19 10:39:03,modPublic,Sub Main,Start Program
+09-Oct-19 10:39:15,modPublic,Sub Main,Start Program
+09-Oct-19 10:39:28,modPublic,Sub Main,Start Program
+09-Oct-19 10:39:40,modPublic,Sub Main,Start Program
+09-Oct-19 10:39:53,modPublic,Sub Main,Start Program
+09-Oct-19 10:39:59,modPublic,Sub Main,Start Program
+09-Oct-19 10:40:11,modPublic,Sub Main,Start Program
+09-Oct-19 10:40:30,modPublic,Sub Main,Start Program
+09-Oct-19 10:40:42,modPublic,Sub Main,Start Program
+09-Oct-19 10:41:07,modPublic,Sub Main,Start Program
+09-Oct-19 10:41:20,modPublic,Sub Main,Start Program
+09-Oct-19 10:41:32,modPublic,Sub Main,Start Program
+09-Oct-19 10:41:51,modPublic,Sub Main,Start Program
+09-Oct-19 10:42:09,modPublic,Sub Main,Start Program
+09-Oct-19 10:42:22,modPublic,Sub Main,Start Program
+09-Oct-19 10:42:34,modPublic,Sub Main,Start Program
+09-Oct-19 10:42:47,modPublic,Sub Main,Start Program
+09-Oct-19 10:43:06,modPublic,Sub Main,Start Program
+09-Oct-19 10:43:18,modPublic,Sub Main,Start Program
+09-Oct-19 10:43:30,modPublic,Sub Main,Start Program
+09-Oct-19 10:43:49,modPublic,Sub Main,Start Program
+09-Oct-19 10:44:02,modPublic,Sub Main,Start Program
+09-Oct-19 10:44:20,modPublic,Sub Main,Start Program
+09-Oct-19 10:44:33,modPublic,Sub Main,Start Program
+09-Oct-19 10:44:45,modPublic,Sub Main,Start Program
+09-Oct-19 10:44:58,modPublic,Sub Main,Start Program
+09-Oct-19 10:45:10,modPublic,Sub Main,Start Program
+09-Oct-19 10:45:35,modPublic,Sub Main,Start Program
+09-Oct-19 10:45:48,modPublic,Sub Main,Start Program
+09-Oct-19 10:46:00,modPublic,Sub Main,Start Program
+09-Oct-19 10:46:13,modPublic,Sub Main,Start Program
+09-Oct-19 10:46:25,modPublic,Sub Main,Start Program
+09-Oct-19 10:46:38,modPublic,Sub Main,Start Program
+09-Oct-19 10:46:50,modPublic,Sub Main,Start Program
+09-Oct-19 10:47:09,modPublic,Sub Main,Start Program
+09-Oct-19 10:47:27,modPublic,Sub Main,Start Program
+09-Oct-19 10:47:40,modPublic,Sub Main,Start Program
+09-Oct-19 10:47:59,modPublic,Sub Main,Start Program
+09-Oct-19 10:48:11,modPublic,Sub Main,Start Program
+09-Oct-19 10:48:24,modPublic,Sub Main,Start Program
+09-Oct-19 10:48:36,modPublic,Sub Main,Start Program
+09-Oct-19 10:48:49,modPublic,Sub Main,Start Program
+09-Oct-19 10:49:20,modPublic,Sub Main,Start Program
+09-Oct-19 10:49:45,modPublic,Sub Main,Start Program
+09-Oct-19 10:49:57,modPublic,Sub Main,Start Program
+09-Oct-19 10:50:16,modPublic,Sub Main,Start Program
+09-Oct-19 10:50:29,modPublic,Sub Main,Start Program
+09-Oct-19 10:50:47,modPublic,Sub Main,Start Program
+09-Oct-19 10:51:06,modPublic,Sub Main,Start Program
+09-Oct-19 10:51:25,modPublic,Sub Main,Start Program
+09-Oct-19 10:51:37,modPublic,Sub Main,Start Program
+09-Oct-19 10:51:50,modPublic,Sub Main,Start Program
+09-Oct-19 10:52:08,modPublic,Sub Main,Start Program
+09-Oct-19 10:52:21,modPublic,Sub Main,Start Program
+09-Oct-19 10:52:33,modPublic,Sub Main,Start Program
+09-Oct-19 10:52:46,modPublic,Sub Main,Start Program
+09-Oct-19 10:52:58,modPublic,Sub Main,Start Program
+09-Oct-19 10:53:11,modPublic,Sub Main,Start Program
+09-Oct-19 10:53:23,modPublic,Sub Main,Start Program
+09-Oct-19 10:53:36,modPublic,Sub Main,Start Program
+09-Oct-19 10:53:48,modPublic,Sub Main,Start Program
+09-Oct-19 10:54:07,modPublic,Sub Main,Start Program
+09-Oct-19 10:54:26,modPublic,Sub Main,Start Program
+09-Oct-19 10:54:38,modPublic,Sub Main,Start Program
+09-Oct-19 10:54:50,modPublic,Sub Main,Start Program
+09-Oct-19 10:55:03,modPublic,Sub Main,Start Program
+09-Oct-19 10:55:15,modPublic,Sub Main,Start Program
+09-Oct-19 10:55:34,modPublic,Sub Main,Start Program
+09-Oct-19 10:55:47,modPublic,Sub Main,Start Program
+09-Oct-19 10:55:59,modPublic,Sub Main,Start Program
+09-Oct-19 10:56:11,modPublic,Sub Main,Start Program
+09-Oct-19 10:56:24,modPublic,Sub Main,Start Program
+09-Oct-19 10:56:36,modPublic,Sub Main,Start Program
+09-Oct-19 10:56:49,modPublic,Sub Main,Start Program
+09-Oct-19 10:57:08,modPublic,Sub Main,Start Program
+09-Oct-19 10:57:26,modPublic,Sub Main,Start Program
+09-Oct-19 10:57:39,modPublic,Sub Main,Start Program
+09-Oct-19 10:57:51,modPublic,Sub Main,Start Program
+09-Oct-19 10:58:10,modPublic,Sub Main,Start Program
+09-Oct-19 10:58:22,modPublic,Sub Main,Start Program
+09-Oct-19 10:58:41,modPublic,Sub Main,Start Program
+09-Oct-19 10:59:06,modPublic,Sub Main,Start Program
+09-Oct-19 10:59:19,modPublic,Sub Main,Start Program
+09-Oct-19 10:59:37,modPublic,Sub Main,Start Program
+09-Oct-19 10:59:56,modPublic,Sub Main,Start Program
+09-Oct-19 11:00:08,modPublic,Sub Main,Start Program
+09-Oct-19 11:00:27,modPublic,Sub Main,Start Program
+09-Oct-19 11:00:46,modPublic,Sub Main,Start Program
+09-Oct-19 11:01:04,modPublic,Sub Main,Start Program
+09-Oct-19 11:01:17,modPublic,Sub Main,Start Program
+09-Oct-19 11:01:29,modPublic,Sub Main,Start Program
+09-Oct-19 11:01:54,modPublic,Sub Main,Start Program
+09-Oct-19 11:02:13,modPublic,Sub Main,Start Program
+09-Oct-19 11:02:32,modPublic,Sub Main,Start Program
+09-Oct-19 11:02:50,modPublic,Sub Main,Start Program
+09-Oct-19 11:03:09,modPublic,Sub Main,Start Program
+09-Oct-19 11:03:21,modPublic,Sub Main,Start Program
+09-Oct-19 11:03:34,modPublic,Sub Main,Start Program
+09-Oct-19 11:03:46,modPublic,Sub Main,Start Program
+09-Oct-19 11:03:59,modPublic,Sub Main,Start Program
+09-Oct-19 11:04:11,modPublic,Sub Main,Start Program
+09-Oct-19 11:04:24,modPublic,Sub Main,Start Program
+09-Oct-19 11:04:36,modPublic,Sub Main,Start Program
+09-Oct-19 11:04:49,modPublic,Sub Main,Start Program
+09-Oct-19 11:05:01,modPublic,Sub Main,Start Program
+09-Oct-19 11:05:14,modPublic,Sub Main,Start Program
+09-Oct-19 11:05:26,modPublic,Sub Main,Start Program
+09-Oct-19 11:05:39,modPublic,Sub Main,Start Program
+09-Oct-19 11:05:51,modPublic,Sub Main,Start Program
+09-Oct-19 11:06:03,modPublic,Sub Main,Start Program
+09-Oct-19 11:06:16,modPublic,Sub Main,Start Program
+09-Oct-19 11:06:28,modPublic,Sub Main,Start Program
+09-Oct-19 11:06:47,modPublic,Sub Main,Start Program
+09-Oct-19 11:07:06,modPublic,Sub Main,Start Program
+09-Oct-19 11:07:18,modPublic,Sub Main,Start Program
+09-Oct-19 11:07:31,modPublic,Sub Main,Start Program
+09-Oct-19 11:07:43,modPublic,Sub Main,Start Program
+09-Oct-19 11:07:56,modPublic,Sub Main,Start Program
+09-Oct-19 11:08:08,modPublic,Sub Main,Start Program
+09-Oct-19 11:08:27,modPublic,Sub Main,Start Program
+09-Oct-19 11:08:45,modPublic,Sub Main,Start Program
+09-Oct-19 11:08:58,modPublic,Sub Main,Start Program

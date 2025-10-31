@@ -1,0 +1,12 @@
+admin, 2020-06-17, 09:05:59, Master Employee, Update, 71002000
+admin, 2020-06-17, 09:05:59, Change ID, Update, 71002000 To 71002000
+admin, 2020-06-17, 09:15:05, Master Employee, Update, 71002000
+admin, 2020-06-17, 09:15:05, Change ID, Update, 71002000 To 71002000
+admin, 2020-06-17, 09:23:45, Master Employee, Update, 71002000
+admin, 2020-06-17, 09:23:45, Change ID, Update, 71002000 To 71002000
+admin, 2020-06-17, 09:33:42, Master Employee, Update, 71002000
+admin, 2020-06-17, 09:33:42, Change ID, Update, 71002000 To 71002000
+admin, 2020-06-17, 10:12:14, Master Employee, Update, 51000462
+admin, 2020-06-17, 10:12:14, Change ID, Update, 51000462 To 51000462
+admin, 2020-06-17, 11:27:23, Attendance Leave Permit, Add, 31001645
+admin, 2020-06-17, 13:22:09, Attendance Leave Permit, Add, 71001641

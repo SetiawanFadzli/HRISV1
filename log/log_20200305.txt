@@ -1,0 +1,13 @@
+admin, 2020-03-05, 08:41:14, Attendance Leave Permit, Add, 31000169
+admin, 2020-03-05, 08:41:14, Attendance Leave Permit, Add, 21000087
+admin, 2020-03-05, 13:26:36, Attendance Leave Permit, Add, 71002000
+admin, 2020-03-05, 13:28:19, Attendance Leave Permit, Add, 71002000
+admin, 2020-03-05, 13:47:29, Attendance Leave Permit, Add, 71002000
+admin, 2020-03-05, 14:06:29, Attendance Leave Permit, Add, 71002000
+admin, 2020-03-05, 14:52:43, Attendance Leave Permit, Add, 21000057
+admin, 2020-03-05, 15:08:58, Attendance Leave Permit, Add, 71002000
+admin, 2020-03-05, 15:09:20, Attendance Leave Permit, Add, 71002000
+admin, 2020-03-05, 15:13:30, Attendance Leave Permit, Add, 71002000
+admin, 2020-03-05, 15:13:42, Attendance Leave Permit, Add, 71002000
+admin, 2020-03-05, 15:15:26, Attendance Leave Permit, Add, 71002000
+elva, 2020-03-05, 09:49:58, Payroll Lock Process, Add/Update, -----

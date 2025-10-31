@@ -1,0 +1,24 @@
+everyone, 2021-04-19, 08:30:42, Insert Request Leave Permit, Add, 10000022 | 2021-04-19
+everyone (10000022), 2021-04-19, 08:58:30, Cancel Request Leave Permit, Cancel, No Letter =>202104190830425
+everyone (10000022), 2021-04-19, 09:16:40, Insert Request Leave Permit, Add, 10000022 | 2021-04-19
+everyone (10000022), 2021-04-19, 09:17:51, Cancel Request Leave Permit, Cancel, No Letter =>202104190916408
+everyone (10000318), 2021-04-19, 14:13:13, Insert Request Leave Permit, Add, 10000318 | 2021-04-19
+everyone (10000318), 2021-04-19, 14:18:16, Update Request Leave Permit, Update, 10000318 | 2021-04-19
+dodi, 2021-04-19, 15:27:40, Cancel Request Leave Permit, Cancel, No Letter =>202104191413136
+dodi, 2021-04-19, 15:34:11, Insert Request Leave Permit, Add, 31000910 | 2021-04-19
+dodi, 2021-04-19, 15:35:26, Cancel Request Leave Permit, Cancel, No Letter =>2021041915341111
+dodi, 2021-04-19, 16:12:45, Cancel Request Leave Permit, Cancel, No Letter =>2021041915341111
+dodi, 2021-04-19, 16:28:36, Insert Request Leave Permit, Add, 21000057 | 2021-04-19
+dodi, 2021-04-19, 16:28:36, Insert Request Leave Permit, Add, 21000057 | 2021-04-20
+dodi, 2021-04-19, 16:28:36, Insert Request Leave Permit, Add, 21000057 | 2021-04-21
+dodi, 2021-04-19, 16:28:36, Insert Request Leave Permit, Add, 21000057 | 2021-04-22
+dodi, 2021-04-19, 16:28:36, Insert Request Leave Permit, Add, 21000057 | 2021-04-23
+dodi, 2021-04-19, 16:28:36, Insert Request Leave Permit, Add, 21000057 | 2021-04-24
+dodi, 2021-04-19, 16:28:36, Insert Request Leave Permit, Add, 21000057 | 2021-04-25
+dodi, 2021-04-19, 16:28:36, Insert Request Leave Permit, Add, 21000057 | 2021-04-26
+dodi, 2021-04-19, 16:28:36, Insert Request Leave Permit, Add, 21000057 | 2021-04-27
+dodi, 2021-04-19, 16:28:36, Insert Request Leave Permit, Add, 21000057 | 2021-04-28
+dodi, 2021-04-19, 16:28:36, Insert Request Leave Permit, Add, 21000057 | 2021-04-29
+dodi, 2021-04-19, 16:28:36, Insert Request Leave Permit, Add, 21000057 | 2021-04-30
+dodi, 2021-04-19, 16:28:37, Insert Request Leave Permit, Add, 21000057 | 2021-04-31
+dodi, 2021-04-19, 16:41:57, Master Employee, Add, 21000057

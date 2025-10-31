@@ -1,0 +1,13 @@
+admin, 2019-09-11, 08:07:18, Table Currency, Update, 1-2019-09-01-2019-09-30 => --
+toto, 2019-09-11, 09:59:27, Attendance Shift Change, Add, 20190911095927
+dodi, 2019-09-11, 14:31:27, Import Data Master Employee, -----, -----
+dodi, 2019-09-11, 14:35:39, Import Data Master Employee, -----, -----
+dodi, 2019-09-11, 14:42:22, Import Data Master Employee, -----, -----
+dodi, 2019-09-11, 15:14:25, Table Shift, Setting, dodi
+dodi, 2019-09-11, 15:14:43, Table Shift, Setting, dodi
+toto, 2019-09-11, 16:42:27, Attendance Shift Change, Add, 20190911164227
+toto, 2019-09-11, 16:42:43, Attendance Shift Change, Add, 20190911164243
+toto, 2019-09-11, 16:42:59, Attendance Shift Change, Add, 20190911164259
+toto, 2019-09-11, 16:43:14, Attendance Shift Change, Add, 20190911164314
+toto, 2019-09-11, 16:43:30, Attendance Shift Change, Add, 20190911164330
+toto, 2019-09-11, 16:46:31, Attendance Shift Schedule, Add, P_01

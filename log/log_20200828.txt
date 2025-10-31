@@ -1,0 +1,14 @@
+dodi, 2020-08-28, 08:50:16, , Add, Leave item 
+dodi, 2020-08-28, 09:05:53, Attendance Leave Permit, Add, 21000057
+dodi, 2020-08-28, 09:06:26, Attendance Leave Permit, Update, 2020082809055301
+dodi, 2020-08-28, 09:06:31, Attendance Leave Permit, Update, 2020082809055301
+dodi, 2020-08-28, 09:42:28, Request Donation From, Add, 21000058
+putri, 2020-08-28, 09:59:53, Approve Request Donation Form, Update, 21000057
+admin, 2020-08-28, 10:14:43, Master Personal Employee, Update, 21000092
+azzli, 2020-08-28, 10:19:51, Approve Request Donation Form, Update, 21000057
+azzli, 2020-08-28, 10:25:00, Approve Request Donation Form, Update, 21000057
+azzli, 2020-08-28, 10:32:52, Approve Request Donation Form, Update, 21000057
+putri, 2020-08-28, 10:35:48, Approve Request Donation Form, Update, 21000057
+azzli, 2020-08-28, 10:38:19, Approve Request Donation Form, Update, 21000057
+toto, 2020-08-28, 11:04:59, Periode Payroll, Payroll, toto
+toto, 2020-08-28, 11:11:56, Periode Payroll, Payroll, toto

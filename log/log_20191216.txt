@@ -1,0 +1,8 @@
+dodi, 2019-12-16, 08:06:01, Attendance Leave Permit, Add, 51000038
+dodi, 2019-12-16, 08:06:37, Attendance Leave Permit, Update, 201912160806018
+dodi, 2019-12-16, 08:52:08, Attendance Late Permit, Add, 10000065
+dodi, 2019-12-16, 09:43:32, Organization Division, Add, TMP
+dodi, 2019-12-16, 09:46:14, Table Department, Add, tmp
+dodi, 2019-12-16, 13:39:02, Organization Division, Add, TMP
+dodi, 2019-12-16, 13:40:14, Table Department, Add, tmp
+toto, 2019-12-16, 14:13:18, Attendance Shift Change, Add, 20191216141318

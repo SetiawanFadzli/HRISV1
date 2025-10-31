@@ -1,0 +1,8 @@
+dodi, 2020-12-30, 08:10:44, All Log Employee, Delete, 4
+dodi, 2020-12-30, 08:17:43, Log Sick Employee, Add, 21000092
+dodi, 2020-12-30, 08:18:08, Table Skill, Add, 21000092
+dodi, 2020-12-30, 09:15:30, All Log Employee, Delete, 5
+dodi, 2020-12-30, 09:15:30, All Log Employee, Delete, 6
+dodi, 2020-12-30, 09:18:26, Log Employee Attacment, Add, 21000092
+dodi, 2020-12-30, 09:25:14, All Log Employee, Delete, 7
+dodi, 2020-12-30, 09:26:19, Log Employee Attacment, Add, 21000092

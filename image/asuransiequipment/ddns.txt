@@ -1,0 +1,13 @@
+Masuk/login ke dashboard anda, jika belum silahkan registrasi terlebih dahulu
+Tambahkan Nomer Indihome dan NoTelp pada menu "ADD"
+Pilih paket yang akan dibeli, lalu tekan tombol "Submit"
+Klik tombol "Activate" untuk mengaktifasi layanan
+Isi form yang kami sediakan, lalu klik tombol "Submit". Pastikan bahwa anda mengaktifasi layanan pada jaringan Indihome anda
+Jika berhasil, maka akan muncul informasi Domain, IP, dan status Active
+Klik domain untuk mengetahui bahwa DDNS anda sudah bekerja.
+huskyes_94
+122734290291 
+huskyes_94
+huskyes_94
+admin
+Telkomdso123

@@ -1,0 +1,13 @@
+azzli, 2021-04-01, 10:22:03, Insert Request Leave Permit, Add, 10000256 | 2021-04-01
+admin, 2021-04-01, 10:22:59, Approve Request Leave Permit, Approve, No Letter =>2021040110220371
+toto, 2021-04-01, 10:25:51, Table Overtime Allowance, Add, OvertimeAll
+admin, 2021-04-01, 10:32:12, Insert Request Leave Permit, Add, 10000256 | 2021-04-02
+toto, 2021-04-01, 10:32:45, Table Overtime Allowance, Update, 1 => 
+toto, 2021-04-01, 10:32:54, Table Overtime Pay, Delete, 1
+toto, 2021-04-01, 10:32:54, Table Overtime Pay, Delete, 
+toto, 2021-04-01, 10:33:16, Table Overtime Allowance, Add, OvertimeAll
+toto, 2021-04-01, 10:33:51, Table Overtime Allowance, Add, OTDUlu
+toto, 2021-04-01, 11:01:32, Payroll Lock Process, Add/Update, -----
+toto, 2021-04-01, 11:06:29, Table Overtime Allowance, Update, 3 => 
+toto, 2021-04-01, 11:06:42, Table Overtime Allowance, Update, 3 => 
+admin, 2021-04-01, 12:43:41, Table Overtime Allowance, Add, OvertimeAll

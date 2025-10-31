@@ -1,0 +1,8 @@
+toto, 2020-02-20, 10:55:53, Table Shift, Setting, toto
+toto, 2020-02-20, 10:56:40, Table Shift, Setting, toto
+toto, 2020-02-20, 11:20:04, Periode Payroll, Payroll, toto
+toto, 2020-02-20, 11:57:01, Attendance Manual Input, Add, 71001839
+toto, 2020-02-20, 13:47:42, Table Other Allowance, Update, Operator => Operator
+admin, 2020-02-20, 14:01:07, Attendance Overtime Letter, Update, 20200202041000012774 
+admin, 2020-02-20, 14:01:33, Attendance Overtime Letter, Delete, 20200202041000012774 
+toto, 2020-02-20, 15:12:57, Payroll Lock Process, Add/Update, -----

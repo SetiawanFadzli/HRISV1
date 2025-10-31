@@ -1,0 +1,7 @@
+dodi, 2020-11-24, 14:02:17, Master Employee, Add, 10000128
+dodi, 2020-11-24, 14:04:45, Master Employee, Add, 10000128
+dodi, 2020-11-24, 14:11:59, Master Employee, Add, 10000128
+dodi, 2020-11-24, 14:14:41, Master Employee, Add, 10000128
+dodi, 2020-11-24, 14:15:45, Master Employee, Add, 51000023
+dodi, 2020-11-24, 14:40:42, Insert Request Leave Permit, Add, 10000128 | 2020-11-23
+dodi, 2020-11-24, 15:43:57, Pending Request Leave Permit, Pending, No Letter =>2020112414404231

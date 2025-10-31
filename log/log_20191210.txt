@@ -1,0 +1,12 @@
+toto, 2019-12-10, 11:03:28, Periode Payroll, Payroll, toto
+toto, 2019-12-10, 11:41:30, Periode Payroll, Payroll, toto
+toto, 2019-12-10, 11:41:52, Periode Payroll, Payroll, toto
+toto, 2019-12-10, 11:41:59, Periode Payroll, Payroll, toto
+toto, 2019-12-10, 11:42:22, Periode Payroll, Payroll, toto
+toto, 2019-12-10, 13:28:42, Payroll Lock Process, Add/Update, -----
+toto, 2019-12-10, 13:28:53, Payroll Lock Process, Add/Update, -----
+admin, 2019-12-10, 14:15:39, Attendance Leave Permit, Add, 41000134
+toto, 2019-12-10, 14:33:17, Attendance Manual Input, Add, 41000057
+admin, 2019-12-10, 14:38:28, Attendance Leave Permit, Add, 21000092
+admin, 2019-12-10, 14:41:26, Attendance Leave Permit, Add, 21000092
+admin, 2019-12-10, 15:30:50, Attendance Leave Permit, Update, 21000092 | 

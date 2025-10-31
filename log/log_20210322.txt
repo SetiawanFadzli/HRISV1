@@ -1,0 +1,8 @@
+dodi, 2021-03-22, 13:26:18, Master Employee, Add, 10000026
+dodi, 2021-03-22, 13:52:21, Master Employee, Add, 21000137
+dodi, 2021-03-22, 13:58:58, Master Employee, Add, 10000267
+dodi, 2021-03-22, 14:09:30, Master Employee, Add, 10000196
+dodi, 2021-03-22, 14:13:02, Master Employee, Add, 10000182
+toto, 2021-03-22, 14:43:40, Pending Request Leave Permit, Pending, No Letter =>202103101428481
+toto, 2021-03-22, 14:43:51, Update Request Leave Permit, Update, 71001641 | 2021-03-09
+dodi, 2021-03-22, 15:09:20, , -----, -----

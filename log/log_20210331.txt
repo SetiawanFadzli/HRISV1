@@ -1,0 +1,49 @@
+dodi, 2021-03-31, 08:58:15, Approve Request Overtime Permit, Approve, No Letter =>20210321341000097364 
+dodi, 2021-03-31, 08:58:32, Approve Request Overtime Permit, Approve, No Letter =>20210321051000086295 
+dodi, 2021-03-31, 08:59:23, Payroll Loan List, Delete, 9
+dodi, 2021-03-31, 08:59:33, Approve Request Overtime Permit, Approve, No Letter =>20210321182102024119 
+dodi, 2021-03-31, 08:59:43, Approve Request Overtime Permit, Approve, No Letter =>2021032125100012510 
+dodi, 2021-03-31, 11:11:24, Master Employee, Add, 10000248
+dodi, 2021-03-31, 11:11:32, Master Employee, Add, 10000248
+dodi, 2021-03-31, 11:17:07, Master Employee, Add, 10000248
+dodi, 2021-03-31, 11:36:54, Master Employee, Add, 10000094
+dodi, 2021-03-31, 11:38:09, Master Employee, Add, 10000094
+dodi, 2021-03-31, 11:45:50, Master Employee, Add, 10000094
+dodi, 2021-03-31, 13:16:25, Insert Request Leave Permit, Add, 10000256 | 2021-03-15
+putri, 2021-03-31, 13:18:54, Approve Request Leave Permit, Approve, No Letter =>2021033113162511
+meywi (10000192), 2021-03-31, 13:22:39, Approve Request Leave Permit, Approve, No Letter =>2021033113162511
+meywi (10000192), 2021-03-31, 13:26:18, Pending Request Leave Permit, Pending, No Letter =>2021033113162511
+meywi (10000192), 2021-03-31, 13:45:12, Master Employee, Add, 10000256
+meywi (10000192), 2021-03-31, 13:45:17, Pending Request Leave Permit, Pending, No Letter =>2021033113162511
+meywi (10000192), 2021-03-31, 13:45:48, Approve Request Leave Permit, Approve, No Letter =>2021033113162511
+putri, 2021-03-31, 13:47:07, Approve Request Leave Permit, Approve, No Letter =>2021033113162511
+sri (31000910), 2021-03-31, 13:50:02, Approve Request Leave Permit, Approve, No Letter =>2021033113162511
+sri (31000910), 2021-03-31, 13:50:19, Pending Request Leave Permit, Pending, No Letter =>2021033113162511
+sri (31000910), 2021-03-31, 13:50:45, Approve Request Leave Permit, Approve, No Letter =>2021033113162511
+sri (31000910), 2021-03-31, 13:53:43, Approve Request Leave Permit, Approve, No Letter =>2021033113162511
+sri (31000910), 2021-03-31, 13:56:46, Approve Request Leave Permit, Approve, No Letter =>2021033113162511
+sri (31000910), 2021-03-31, 14:00:44, Approve Request Leave Permit, Approve, No Letter =>2021033113162511
+sri (31000910), 2021-03-31, 14:01:10, Approve Request Leave Permit, Approve, No Letter =>2021033113162511
+sri (31000910), 2021-03-31, 14:04:14, Approve Request Leave Permit, Approve, No Letter =>2021033113162511
+sri (31000910), 2021-03-31, 14:04:31, Approve Request Leave Permit, Approve, No Letter =>2021033113162511
+sri (31000910), 2021-03-31, 14:05:00, Approve Request Leave Permit, Approve, No Letter =>2021033113162511
+sri (31000910), 2021-03-31, 14:05:07, Approve Request Leave Permit, Approve, No Letter =>2021033113162511
+sri (31000910), 2021-03-31, 14:06:38, Approve Request Leave Permit, Approve, No Letter =>2021033113162511
+sri (31000910), 2021-03-31, 14:07:00, Approve Request Leave Permit, Approve, No Letter =>2021033113162511
+sri (31000910), 2021-03-31, 14:07:28, Approve Request Leave Permit, Approve, No Letter =>2021033113162511
+sri (31000910), 2021-03-31, 14:08:31, Pending Request Leave Permit, Pending, No Letter =>2021033113162511
+sri (31000910), 2021-03-31, 14:11:08, Pending Request Leave Permit, Pending, No Letter =>2021033113162511
+sri (31000910), 2021-03-31, 14:12:21, Pending Request Leave Permit, Pending, No Letter =>2021033113162511
+sri (31000910), 2021-03-31, 14:15:48, Master Employee, Add, 10000256
+sri (31000910), 2021-03-31, 14:18:14, Insert Request Leave Permit, Add, 10000256 | 2021-03-15
+sri (31000910), 2021-03-31, 14:18:54, Pending Request Leave Permit, Pending, No Letter =>2021033114181451
+sri (31000910), 2021-03-31, 14:19:35, Pending Request Leave Permit, Pending, No Letter =>2021033114181451
+sri (31000910), 2021-03-31, 14:20:58, Delete Request Leave Permit, Delete, No Letter =>10000256
+sri (31000910), 2021-03-31, 14:21:23, Insert Request Leave Permit, Add, 10000256 | 2021-03-15
+sri (31000910), 2021-03-31, 14:34:25, Pending Request Leave Permit, Pending, No Letter =>2021033114212251
+sri (31000910), 2021-03-31, 14:45:41, Pending Request Leave Permit, Pending, No Letter =>2021033114212251
+sri (31000910), 2021-03-31, 14:47:45, Approve Request Leave Permit, Approve, No Letter =>2021033114212251
+sri (31000910), 2021-03-31, 14:48:11, Pending Request Leave Permit, Pending, No Letter =>2021033114212251
+putri, 2021-03-31, 14:50:32, Approve Request Leave Permit, Approve, No Letter =>2021033114212251
+putri, 2021-03-31, 14:50:58, Approve Request Leave Permit, Approve, No Letter =>2021033114212251
+meywi (10000192), 2021-03-31, 14:51:55, Approve Request Leave Permit, Approve, No Letter =>2021033114212251

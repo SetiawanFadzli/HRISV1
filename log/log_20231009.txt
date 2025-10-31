@@ -1,0 +1,10 @@
+admin, 2023-10-09, 09:43:39, Insert Request Overtime Permit, Add, 10000356 | 2023-10-09
+everyone (10000356), 2023-10-09, 09:49:30, Insert Request Overtime Permit, Add, 10000356 | 2023-10-10
+everyone (10000356), 2023-10-09, 09:54:56, Insert Request Leave Permit, Add,  | 2023-10-09
+everyone (10000356), 2023-10-09, 09:58:06, Update Request Leave Permit, Update,  | 2023-10-09
+everyone (10000356), 2023-10-09, 09:58:30, Update Request Leave Permit, Update,  | 2023-10-09
+admin, 2023-10-09, 10:00:10, Master Employee, Update, 10000356
+admin, 2023-10-09, 10:00:10, Change ID, Update, 10000356 To 10000356
+everyone (10000356), 2023-10-09, 10:04:45, Update Request Leave Permit, Update,  | 2023-10-09
+admin, 2023-10-09, 10:08:10, Insert Request Leave Permit, Add, 31000910 | 2023-10-09
+everyone (10000194), 2023-10-09, 10:12:01, Update Request Leave Permit, Update,  | 2023-10-09

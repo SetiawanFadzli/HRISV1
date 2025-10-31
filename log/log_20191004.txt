@@ -1,0 +1,5 @@
+dodi, 2019-10-04, 10:05:52, Periode Payroll, Payroll, dodi
+dodi, 2019-10-04, 10:34:13, Periode Payroll, Payroll, dodi
+dodi, 2019-10-04, 10:36:30, Periode Payroll, Payroll, dodi
+dodi, 2019-10-04, 11:18:49, Table Currency, Delete, Tes
+dodi, 2019-10-04, 11:18:49, Table Currency, Delete, Tes

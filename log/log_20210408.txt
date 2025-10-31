@@ -1,0 +1,7 @@
+everyone, 2021-04-08, 13:21:27, Insert Request Leave Permit, Add, 10000206  | 2021-04-08
+dodi, 2021-04-08, 13:37:53, Approve Request Leave Permit, Add, 10000022 | 2021-03-15
+dodi, 2021-04-08, 13:53:59, Approve Request Leave Permit, Add, 10000022 | 2021-03-16
+dodi, 2021-04-08, 14:01:25, Approve Request Leave Permit, Add, 10000022 | 2021-03-16
+dodi, 2021-04-08, 14:01:33, Approve Request Leave Permit, Add, 10000022 | 2021-03-17
+dodi, 2021-04-08, 14:01:40, Approve Request Leave Permit, Add, 10000022 | 2021-03-18
+everyone (10000022), 2021-04-08, 15:13:30, Insert Request Leave Permit, Add, 10000022 | 2021-04-08

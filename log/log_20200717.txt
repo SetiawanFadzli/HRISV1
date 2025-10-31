@@ -1,0 +1,2 @@
+dodi, 2020-07-17, 09:44:56, Table Unit, Update, goods wears => NEW
+dodi, 2020-07-17, 09:45:05, Table Unit, Update, stuff wears out => USED

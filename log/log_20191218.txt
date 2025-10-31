@@ -1,0 +1,23 @@
+dodi, 2019-12-18, 08:53:09, Import Data Master Employee, -----, -----
+dodi, 2019-12-18, 09:58:07, Import Data Master Employee, -----, -----
+toto, 2019-12-18, 10:04:33, Table Grade, Add, 
+toto, 2019-12-18, 10:06:52, Table Grade, Add, 
+toto, 2019-12-18, 10:07:51, Table Grade, Add, 
+toto, 2019-12-18, 10:08:26, Table Grade, Update, 2 => 
+toto, 2019-12-18, 10:08:58, Table Grade, Delete, 2
+toto, 2019-12-18, 10:09:06, Table Grade, Update, 1 => 
+dodi, 2019-12-18, 11:35:37, Attendance Shift Change, Add, 20191218113537
+admin, 2019-12-18, 11:40:31, Master Employee, Add, 51000128
+admin, 2019-12-18, 11:41:10, Master Employee, Add, 51000128
+toto, 2019-12-18, 12:41:09, Table Grade, Add, 
+dodi, 2019-12-18, 14:24:37, Import Data Leave History, -----, -----
+dodi, 2019-12-18, 16:01:58, Import Data Leave History, -----, -----
+dodi, 2019-12-18, 16:06:32, Import Data Leave History, -----, -----
+dodi, 2019-12-18, 16:20:36, Import Data Leave History, -----, -----
+dodi, 2019-12-18, 16:21:46, Import Data Leave History, -----, -----
+dodi, 2019-12-18, 16:37:50, Import Data Leave History, -----, -----
+dodi, 2019-12-18, 16:47:14, Import Data Leave History, -----, -----
+dodi, 2019-12-18, 16:53:29, Import Data Leave History, -----, -----
+dodi, 2019-12-18, 16:55:21, Import Data Leave History, -----, -----
+dodi, 2019-12-18, 16:57:21, Import Data Leave History, -----, -----
+dodi, 2019-12-18, 17:07:23, Import Data Leave History, -----, -----

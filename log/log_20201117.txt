@@ -1,0 +1,119 @@
+admin, 2020-11-17, 09:14:44, Approve Request Leave Permit, Add, 21000057 | 2020-11-17
+dodi, 2020-11-17, 09:20:57, Import Data Shift Schedule, -----, -----
+putri, 2020-11-17, 09:39:10, Approve Request Leave Permit, Add, 31000928 | 2020-11-17
+everyone, 2020-11-17, 09:41:03, Attendance Late Permit, Add, 71001823
+everyone (71001948), 2020-11-17, 09:52:07, Insert Request Leave Permit, Add, 71001823 | 2020-11-17
+admin (), 2020-11-17, 09:53:19, Insert Request Leave Permit, Update, 31000928 | 2020-11-17
+admin, 2020-11-17, 09:55:33, Update Request Leave Permit, Update, 71001823 | 2020-11-17
+everyone (71001948), 2020-11-17, 10:01:37, Update Request Leave Permit, Update, 21000057 | 2020-11-17
+everyone (71001948), 2020-11-17, 10:02:07, Insert Request Leave Permit, Add, 31000229 | 2020-11-19
+everyone (71001948), 2020-11-17, 10:02:07, Insert Request Leave Permit, Add, 31000106 | 2020-11-19
+everyone (71001948), 2020-11-17, 10:02:07, Insert Request Leave Permit, Add, 71001948 | 2020-11-19
+everyone (71001948), 2020-11-17, 10:02:07, Insert Request Leave Permit, Add, 71001823 | 2020-11-19
+everyone (71001948), 2020-11-17, 10:02:07, Insert Request Leave Permit, Add, 71002045 | 2020-11-19
+everyone (71001948), 2020-11-17, 10:02:07, Insert Request Leave Permit, Add, 71001997 | 2020-11-19
+admin, 2020-11-17, 10:26:22, Insert Request Leave Permit, Add, 21000016 | 2020-11-17
+admin, 2020-11-17, 10:26:55, Update Request Leave Permit, Update, 41000113 | 2020-11-17
+admin, 2020-11-17, 10:29:55, Delete Request Leave Permit, Delete, 2020111109070701
+admin, 2020-11-17, 10:30:28, Delete Request Leave Permit, Delete, 2020111108574491
+admin, 2020-11-17, 10:30:28, Delete Request Leave Permit, Delete, 2020111709391001
+admin, 2020-11-17, 10:30:58, Delete Request Leave Permit, Delete, No Letter =>20201117210006251
+admin, 2020-11-17, 10:30:58, Delete Request Leave Permit, Delete, No Letter =>2020110310521751
+admin, 2020-11-17, 10:31:36, Approve Request Leave Permit, Approve, 2020111015154863
+admin, 2020-11-17, 10:31:36, Approve Request Leave Permit, Approve, 2020111015154862
+admin, 2020-11-17, 10:32:19, Approve Request Leave Permit, Approve, No Letter =>2020111709144491
+admin, 2020-11-17, 10:32:19, Approve Request Leave Permit, Approve, No Letter =>2020111709520711
+admin, 2020-11-17, 10:32:45, Pending Request Leave Permit, Pending, 2020111109025001
+admin, 2020-11-17, 10:32:45, Pending Request Leave Permit, Pending, 2020111710262231
+admin, 2020-11-17, 10:33:54, Approve Request Leave Permit, Approve, No Letter =>2020111015154863
+admin, 2020-11-17, 10:33:54, Approve Request Leave Permit, Approve, No Letter =>2020111015153962
+admin, 2020-11-17, 10:34:16, Approve Request Leave Permit, Approve, No Letter =>2020111015154863
+admin, 2020-11-17, 10:34:16, Approve Request Leave Permit, Approve, No Letter =>2020111015153962
+admin, 2020-11-17, 10:34:33, Approve Request Leave Permit, Approve, No Letter =>2020111710262231
+admin, 2020-11-17, 10:34:33, Approve Request Leave Permit, Approve, No Letter =>2020111709520711
+admin, 2020-11-17, 10:34:36, Approve Request Leave Permit, Approve, No Letter =>2020111710262231
+admin, 2020-11-17, 10:34:36, Approve Request Leave Permit, Approve, No Letter =>2020111709520711
+admin, 2020-11-17, 10:34:42, Approve Request Leave Permit, Approve, No Letter =>2020111109025001
+admin, 2020-11-17, 10:34:42, Approve Request Leave Permit, Approve, No Letter =>2020111015154863
+admin, 2020-11-17, 10:34:47, Approve Request Leave Permit, Approve, No Letter =>2020111109025001
+admin, 2020-11-17, 10:34:47, Approve Request Leave Permit, Approve, No Letter =>2020111015154863
+admin, 2020-11-17, 10:35:02, Approve Request Leave Permit, Approve, No Letter =>2020111109025001
+admin, 2020-11-17, 10:35:02, Approve Request Leave Permit, Approve, No Letter =>2020111015154863
+admin, 2020-11-17, 10:35:53, , Add, Leave item 
+admin, 2020-11-17, 10:35:59, Approve Request Leave Permit, Approve, No Letter =>2020111109025001
+admin, 2020-11-17, 10:35:59, Approve Request Leave Permit, Approve, No Letter =>2020111015154863
+admin, 2020-11-17, 10:36:04, Approve Request Leave Permit, Approve, No Letter =>2020111109025001
+admin, 2020-11-17, 10:36:04, Approve Request Leave Permit, Approve, No Letter =>2020111015154863
+admin, 2020-11-17, 10:36:30, Approve Request Leave Permit, Approve, No Letter =>2020111109025001
+admin, 2020-11-17, 10:36:30, Approve Request Leave Permit, Approve, No Letter =>2020111015154863
+admin, 2020-11-17, 10:36:37, Approve Request Leave Permit, Approve, No Letter =>2020111015154862
+admin, 2020-11-17, 10:36:37, Approve Request Leave Permit, Approve, No Letter =>2020111015154861
+admin, 2020-11-17, 10:36:42, Pending Request Leave Permit, Pending, No Letter =>2020111109025001
+admin, 2020-11-17, 10:36:42, Pending Request Leave Permit, Pending, No Letter =>2020111015154863
+admin, 2020-11-17, 10:37:54, Insert Request Overtime Permit, Add, 21000092 | 2020-11-17
+admin, 2020-11-17, 10:37:54, Insert Request Overtime Permit, Add, 41000134 | 2020-11-17
+admin, 2020-11-17, 10:40:08, Update Request Overtime Permit, Update, 41000134 | 2020-11-17
+admin, 2020-11-17, 10:40:53, Delete Request Overtime Permit, Delete, 20201117021000092441 
+admin, 2020-11-17, 10:40:53, Delete Request Overtime Permit, Delete, 20201117141000134948 
+admin, 2020-11-17, 10:41:53, Insert Request Overtime Permit, Add, 21000092 | 2020-11-17
+admin, 2020-11-17, 10:41:53, Insert Request Overtime Permit, Add, 21000088 | 2020-11-17
+admin, 2020-11-17, 10:42:37, Delete Request Overtime Permit, Delete, No Letter =>2020111712100008868 
+admin, 2020-11-17, 10:42:37, Delete Request Overtime Permit, Delete, No Letter =>2020111702100009280 
+admin, 2020-11-17, 10:43:29, Insert Request Overtime Permit, Add, 21000092 | 2020-11-17
+admin, 2020-11-17, 10:43:29, Insert Request Overtime Permit, Add, 21000088 | 2020-11-17
+admin, 2020-11-17, 10:43:51, Pending Request Overtime Permit, Pending, 20201117121000088177 
+admin, 2020-11-17, 10:43:51, Pending Request Overtime Permit, Update, 20201117121000088177 
+admin, 2020-11-17, 10:43:51, Pending Request Overtime Permit, Pending, 20201117021000092625 
+admin, 2020-11-17, 10:43:51, Pending Request Overtime Permit, Update, 20201117021000092625 
+admin, 2020-11-17, 10:44:27, Approve Request Overtime Permit, Approve, 20201117121000088177 
+admin, 2020-11-17, 10:44:27, Approve Request Overtime Permit, Update, 20201117121000088177 
+admin, 2020-11-17, 10:44:27, Approve Request Overtime Permit, Approve, 20201117021000092625 
+admin, 2020-11-17, 10:44:27, Approve Request Overtime Permit, Update, 20201117021000092625 
+admin, 2020-11-17, 10:45:22, Pending Request Overtime Permit, Pending, No Letter =>20201117121000088177 
+admin, 2020-11-17, 10:45:22, Pending Request Overtime Permit, Pending, No Letter =>20201117021000092625 
+admin, 2020-11-17, 10:45:39, Approve Request Overtime Permit, Approve, No Letter =>20201117121000088177 
+admin, 2020-11-17, 10:45:39, Approve Request Overtime Permit, Approve, No Letter =>20201117021000092625 
+admin, 2020-11-17, 10:46:08, Pending Request Overtime Permit, Pending, No Letter =>20201117121000088177 
+admin, 2020-11-17, 10:46:08, Pending Request Overtime Permit, Pending, No Letter =>20201117021000092625 
+admin, 2020-11-17, 10:46:14, Reject Request Overtime Permit, Reject, 20201117121000088177 
+admin, 2020-11-17, 10:46:14, Reject Request Overtime Permit, Update, 20201117121000088177 
+admin, 2020-11-17, 10:46:14, Reject Request Overtime Permit, Reject, 20201117021000092625 
+admin, 2020-11-17, 10:46:14, Reject Request Overtime Permit, Update, 20201117021000092625 
+admin, 2020-11-17, 10:47:01, Pending Request Overtime Permit, Pending, No Letter =>20201117121000088177 
+admin, 2020-11-17, 10:47:01, Pending Request Overtime Permit, Pending, No Letter =>20201117021000092625 
+admin, 2020-11-17, 10:47:05, Reject Request Overtime Permit, Reject, No Letter =>20201117121000088177 
+admin, 2020-11-17, 10:47:05, Reject Request Overtime Permit, Reject, No Letter =>20201117021000092625 
+admin, 2020-11-17, 10:47:46, Insert Personal Shift Change, Add, No letter=>202011171047461
+admin, 2020-11-17, 10:48:13, Insert Personal Shift Change, Add, No letter=>20201117104813
+admin, 2020-11-17, 10:52:23, Update Personal Shift Change, Update, No letter=>20201117105223
+admin, 2020-11-17, 10:52:59, Delete Personal Shift Change, Delete, No letter=>
+admin, 2020-11-17, 10:52:59, Delete Personal Shift Change, Delete, No letter=>
+admin, 2020-11-17, 10:53:33, Delete Personal Shift Change, Delete, No letter=>202011121337312
+admin, 2020-11-17, 10:53:33, Delete Personal Shift Change, Delete, No letter=>202011121457462
+auto, 2020-11-17, 14:38:53, Approve Request Leave Permit, Add, 21000057 | 2020-11-02
+auto, 2020-11-17, 14:39:01, Approve Request Leave Permit, Update, 21000057 | 2020-11-02
+dodi, 2020-11-17, 14:40:56, , Add, Leave item 
+admin, 2020-11-17, 14:42:43, Employee Performance Assessment, Appraisal, admin
+admin, 2020-11-17, 14:42:43, Employee Performance Assessment, Appraisal, admin
+admin, 2020-11-17, 14:42:43, Employee Performance Assessment, Appraisal, admin
+auto, 2020-11-17, 15:24:38, Update Request Leave Permit, Update, 21000057 | 2020-11-02
+dodi, 2020-11-17, 15:26:00, Pending Request Leave Permit, Pending, No Letter =>202011171438538
+auto, 2020-11-17, 15:28:15, Approve Request Leave Permit, Approve, No Letter =>21000057
+dodi, 2020-11-17, 15:29:04, Pending Request Leave Permit, Pending, No Letter =>202011171438538
+auto, 2020-11-17, 15:39:17, Insert Request Leave Permit, Add, 21000057 | 2020-11-02
+dodi, 2020-11-17, 15:40:25, Pending Request Leave Permit, Pending, No Letter =>2020111715391721
+auto, 2020-11-17, 15:42:05, Delete Request Leave Permit, Delete, No Letter =>21000057
+auto, 2020-11-17, 15:43:44, Insert Request Leave Permit, Add, 21000057 | 2020-11-02
+dodi, 2020-11-17, 15:44:47, Pending Request Leave Permit, Pending, No Letter =>2020111715434421
+auto, 2020-11-17, 15:44:53, Delete Request Leave Permit, Delete, No Letter =>21000057
+dodi, 2020-11-17, 15:51:46, Pending Request Leave Permit, Pending, No Letter =>2020111715494221
+auto, 2020-11-17, 15:51:50, Delete Request Leave Permit, Delete, No Letter =>21000057
+auto, 2020-11-17, 15:52:18, Insert Request Leave Permit, Add, 21000057 | 2020-11-02
+dodi, 2020-11-17, 16:02:27, Pending Request Leave Permit, Pending, No Letter =>2020111715521831
+auto, 2020-11-17, 16:02:33, Delete Request Leave Permit, Delete, No Letter =>21000057
+auto, 2020-11-17, 16:03:20, Insert Request Leave Permit, Add, 21000057 | 2020-11-02
+auto, 2020-11-17, 16:04:20, Approve Request Leave Permit, Add, 21000057 | 2020-11-02
+auto, 2020-11-17, 16:13:52, Approve Request Leave Permit, Add, 21000057 | 2020-11-02
+auto, 2020-11-17, 16:48:33, Attendance Late Permit, Add, 21000057
+auto, 2020-11-17, 16:52:24, Attendance Late Permit, Add, 21000057
+auto, 2020-11-17, 17:17:38, Attendance Late Permit, Delete, 21000057

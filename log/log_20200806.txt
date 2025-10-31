@@ -1,0 +1,10 @@
+admin, 2020-08-06, 11:23:45, Table Language, Add, 
+admin, 2020-08-06, 11:35:48, Table Language, Delete, 
+admin, 2020-08-06, 13:02:59, Table Language, Delete, 1
+dodi, 2020-08-06, 13:25:46, Employee External, Add, 
+dodi, 2020-08-06, 13:26:02, Employee External, Add, 
+dodi, 2020-08-06, 13:26:16, Employee External, Add, 
+dodi, 2020-08-06, 13:26:31, Employee External, Add, 
+admin, 2020-08-06, 16:01:04, Table Title, Delete, 1
+dodi, 2020-08-06, 16:12:58, Master Employee, Add, 10000206
+dodi, 2020-08-06, 16:25:53, Master Employee, Add, 10000206

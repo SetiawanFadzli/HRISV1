@@ -1,0 +1,2 @@
+toto, 2021-02-08, 10:08:29, Payroll Lock Process, Add/Update, -----
+toto, 2021-02-08, 13:33:35, Manual Input Hari/Waktu Payroll, Add, 71001478

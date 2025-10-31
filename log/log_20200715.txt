@@ -1,0 +1,9 @@
+dwi, 2020-07-15, 09:01:20, Attendance Overtime Letter, Update, 71002000
+dwi, 2020-07-15, 09:02:09, Attendance Overtime Letter, Update, 71002000
+dwi, 2020-07-15, 09:03:10, Attendance Overtime Letter, Update, 71002000
+dwi, 2020-07-15, 09:04:15, Attendance Overtime Letter, Update, 71002000
+dwi, 2020-07-15, 09:04:37, Attendance Overtime Letter, Update, 20200703071002000131 
+dwi, 2020-07-15, 09:04:49, Attendance Overtime Letter, Update, 20200703071002000131 
+admin, 2020-07-15, 13:52:18, Payroll BPJS Transaction List, Delete, 5100004420200320094012n9Mjy
+admin, 2020-07-15, 13:52:18, Payroll BPJS Transaction List, Delete, 5100000420200320092657NZAUG
+admin, 2020-07-15, 13:52:26, Payroll BPJS Transaction List, Delete, 5100000120200320092829yzbox

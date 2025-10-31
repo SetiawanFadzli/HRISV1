@@ -1,0 +1,38 @@
+admin, 2019-09-09, 08:20:16, Attendance Early Out Permit, Add, 21000092
+dodi, 2019-09-09, 08:54:26, Table Shift, Setting, dodi
+dodi, 2019-09-09, 08:54:30, Table Shift, Setting, dodi
+dodi, 2019-09-09, 08:57:11, Table Shift, Setting, dodi
+dodi, 2019-09-09, 08:57:47, Table Shift, Setting, dodi
+dodi, 2019-09-09, 09:00:22, Table Shift, Setting, dodi
+dodi, 2019-09-09, 09:04:03, Table Shift, Setting, dodi
+admin, 2019-09-09, 09:08:13, Master Employee, Update, 21000092
+dodi, 2019-09-09, 09:12:15, Table Shift, Setting, dodi
+dodi, 2019-09-09, 09:19:50, Table Shift, Setting, dodi
+dodi, 2019-09-09, 09:20:55, Table Shift, Setting, dodi
+everyone, 2019-09-09, 09:28:31, Attendance Early Out Permit, Add, 21000092
+everyone, 2019-09-09, 09:29:00, Attendance Late Permit, Add, 21000092
+dodi, 2019-09-09, 09:38:19, Table Shift, Setting, dodi
+dodi, 2019-09-09, 09:45:42, Table Shift, Setting, dodi
+dodi, 2019-09-09, 09:48:33, Table Shift, Setting, dodi
+dodi, 2019-09-09, 09:51:50, Table Shift, Setting, dodi
+dodi, 2019-09-09, 09:53:14, Table Shift, Setting, dodi
+admin, 2019-09-09, 09:55:37, Master Employee, Update, 21000092
+everyone, 2019-09-09, 09:56:15, Attendance Leave Permit, Add, 21000092
+dodi, 2019-09-09, 09:57:06, Table Shift, Setting, dodi
+dodi, 2019-09-09, 09:59:46, Table Shift, Setting, dodi
+dodi, 2019-09-09, 10:00:32, Table Shift, Setting, dodi
+dodi, 2019-09-09, 10:03:18, Table Shift, Setting, dodi
+everyone, 2019-09-09, 10:05:00, Attendance Early Out Permit, Update, 201909090928316
+everyone, 2019-09-09, 10:05:00, Attendance Early Out Permit, Update, 201909090825262
+everyone, 2019-09-09, 10:05:00, Attendance Early Out Permit, Update, 201909090820162
+everyone, 2019-09-09, 10:05:19, Attendance Early Out Permit, Update, 201909090928316
+everyone, 2019-09-09, 10:05:19, Attendance Early Out Permit, Update, 201909090825262
+everyone, 2019-09-09, 10:05:19, Attendance Early Out Permit, Update, 201909090820162
+everyone, 2019-09-09, 10:06:59, Attendance Overtime Letter, Add, 21000092
+dodi, 2019-09-09, 10:16:58, Table Shift, Setting, dodi
+everyone, 2019-09-09, 10:33:57, Attendance ReEntry Permit, Add, 21000092
+admin, 2019-09-09, 11:22:52, Table Holiday, Add, 2019-09-09
+dodi, 2019-09-09, 11:35:29, Master Employee, Update, 21000092
+dodi, 2019-09-09, 11:36:05, Master Employee, Update, 21000092
+admin, 2019-09-09, 13:06:29, Master Employee, Update, 41000110
+admin, 2019-09-09, 13:07:01, Master Employee, Update, 21000092

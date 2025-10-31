@@ -1,0 +1,11 @@
+dodi, 2020-12-21, 10:35:31, Table Last Number Contract, Update, 447 => 447
+dodi, 2020-12-21, 13:54:23, Table Last Number Contract, Update,  => 1
+dodi, 2020-12-21, 17:07:00, Table Number Contract, Delete, 447
+dodi, 2020-12-21, 17:07:00, Table Number Contract, Delete, 
+dodi, 2020-12-21, 17:09:39, Table Number Contract, Delete, 1
+dodi, 2020-12-21, 17:09:39, Table Number Contract, Delete, 
+dodi, 2020-12-21, 17:10:00, Table Last Number Contract, Update,  => 10
+dodi, 2020-12-21, 17:10:08, Table Number Contract, Delete, 10
+dodi, 2020-12-21, 17:10:08, Table Number Contract, Delete, 
+dodi, 2020-12-21, 17:10:30, Table Last Number Contract, Update,  => 1
+dodi, 2020-12-21, 17:49:08, Log Contracts Employee, Add, 10000375

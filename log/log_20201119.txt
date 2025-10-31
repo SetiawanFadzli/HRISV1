@@ -1,0 +1,123 @@
+auto, 2020-11-19, 08:24:28, Insert Personal Shift Change, Add, No letter=>202011190824281
+toto, 2020-11-19, 08:48:44, Table Language, Add, 
+toto, 2020-11-19, 08:48:52, Table Language, Add, 
+toto, 2020-11-19, 08:48:57, Table Language, Delete, 4
+toto, 2020-11-19, 08:48:57, Table Language, Delete, 3
+toto, 2020-11-19, 08:48:57, Table Language, Delete, 
+toto, 2020-11-19, 09:02:51, Table Bank, Delete, 
+toto, 2020-11-19, 09:02:59, Table Bank, Delete, 
+toto, 2020-11-19, 09:03:36, Table Bank, Delete, 
+toto, 2020-11-19, 09:03:41, Table Bank, Delete, MEG
+toto, 2020-11-19, 09:03:41, Table Bank, Delete, NIG
+toto, 2020-11-19, 09:03:41, Table Bank, Delete, 
+toto, 2020-11-19, 09:04:13, Table Bank, Delete, KLT
+toto, 2020-11-19, 09:04:13, Table Bank, Delete, MDR
+toto, 2020-11-19, 09:04:13, Table Bank, Delete, 
+toto, 2020-11-19, 09:04:38, Table Bank, Delete, MEG
+toto, 2020-11-19, 09:04:38, Table Bank, Delete, NIG
+toto, 2020-11-19, 09:04:38, Table Bank, Delete, 
+toto, 2020-11-19, 09:04:54, Table Bank, Add, TST
+auto, 2020-11-19, 09:51:51, Insert Personal Shift Change, Add, No letter=>20201119095151
+auto, 2020-11-19, 09:59:23, Insert Personal Shift Change, Add, No letter=>20201119095923
+auto, 2020-11-19, 10:02:45, Insert Personal Shift Change, Add, No letter=>20201119100245
+auto, 2020-11-19, 10:14:17, Update Personal Shift Change, Update, No letter=>20201119101417
+auto, 2020-11-19, 10:15:03, Update Personal Shift Change, Update, No letter=>20201119101503
+auto, 2020-11-19, 10:16:48, Update Personal Shift Change, Update, No letter=>20201119101647
+toto, 2020-11-19, 10:22:24, , Delete, 
+auto, 2020-11-19, 10:22:25, Insert Personal Shift Change, Add, No letter=>20201119102224
+toto, 2020-11-19, 10:22:27, , Delete, Tes
+toto, 2020-11-19, 10:22:27, , Delete, 
+toto, 2020-11-19, 10:22:46, , Delete, Tes
+toto, 2020-11-19, 10:22:46, , Delete, 
+dodi, 2020-11-19, 10:22:52, Update Personal Shift Change, Update, No letter=>20201119102252
+dodi, 2020-11-19, 10:22:59, Update Personal Shift Change, Update, No letter=>20201119102259
+dodi, 2020-11-19, 10:23:09, Update Personal Shift Change, Update, No letter=>20201119102309
+toto, 2020-11-19, 10:23:19, Bonus Payment, Add, BONUSGRP
+auto, 2020-11-19, 10:25:14, Update Personal Shift Change, Update, No letter=>20201119102514
+auto, 2020-11-19, 10:25:24, Update Personal Shift Change, Update, No letter=>20201119102523
+auto, 2020-11-19, 10:25:32, Update Personal Shift Change, Update, No letter=>20201119102532
+auto, 2020-11-19, 10:25:41, Insert Personal Shift Change, Add, No letter=>20201119102540
+auto, 2020-11-19, 10:27:40, Update Personal Shift Change, Update, No letter=>20201119102739
+auto, 2020-11-19, 10:28:03, Update Personal Shift Change, Update, No letter=>20201119102802
+auto, 2020-11-19, 10:28:10, Update Personal Shift Change, Update, No letter=>20201119102810
+auto, 2020-11-19, 10:28:19, Update Personal Shift Change, Update, No letter=>20201119102819
+auto, 2020-11-19, 10:50:50, Update Personal Shift Change, Update, No letter=>20201119105049
+auto, 2020-11-19, 10:54:27, Update Personal Shift Change, Update, No letter=>20201119105427
+auto, 2020-11-19, 12:40:36, Delete Personal Shift Change, Delete, No letter=>
+auto, 2020-11-19, 13:09:39, Delete Personal Shift Change, Delete, No letter=>31000928
+dodi, 2020-11-19, 14:50:51, Pending Request Overtime Permit, Pending, No Letter =>20201006031000174327 
+auto, 2020-11-19, 15:09:53, Insert Personal Shift Change, Add, No letter=>20201119150952
+auto, 2020-11-19, 15:20:31, Insert Personal Shift Change, Add, No letter=>20201119152030
+auto, 2020-11-19, 15:26:01, Insert Personal Shift Change, Add, No letter=>202011191526001
+auto, 2020-11-19, 15:27:31, Insert Personal Shift Change, Add, No letter=>202011191527301
+dodi, 2020-11-19, 15:29:57, Attendance Shift Change, Add, 202011191529571
+dodi, 2020-11-19, 15:29:57, Attendance Shift Change, Add, 202011191529571
+dodi, 2020-11-19, 15:29:57, Attendance Shift Change, Add, 202011191529571
+dodi, 2020-11-19, 15:29:57, Attendance Shift Change, Add, 202011191529571
+dodi, 2020-11-19, 15:29:57, Attendance Shift Change, Add, 202011191529571
+dodi, 2020-11-19, 15:29:57, Attendance Shift Change, Add, 202011191529571
+dodi, 2020-11-19, 15:29:57, Attendance Shift Change, Add, 202011191529571
+dodi, 2020-11-19, 15:29:57, Attendance Shift Change, Add, 202011191529571
+dodi, 2020-11-19, 15:29:57, Attendance Shift Change, Add, 202011191529571
+dodi, 2020-11-19, 15:29:57, Attendance Shift Change, Add, 202011191529571
+dodi, 2020-11-19, 15:29:57, Attendance Shift Change, Add, 202011191529571
+dodi, 2020-11-19, 15:29:57, Attendance Shift Change, Add, 202011191529571
+dodi, 2020-11-19, 15:29:57, Attendance Shift Change, Add, 202011191529571
+dodi, 2020-11-19, 15:29:57, Attendance Shift Change, Add, 202011191529571
+dodi, 2020-11-19, 15:29:57, Attendance Shift Change, Add, 202011191529571
+dodi, 2020-11-19, 15:29:57, Attendance Shift Change, Add, 202011191529571
+dodi, 2020-11-19, 15:29:57, Attendance Shift Change, Add, 202011191529571
+dodi, 2020-11-19, 15:29:57, Attendance Shift Change, Add, 202011191529571
+dodi, 2020-11-19, 15:29:57, Attendance Shift Change, Add, 202011191529571
+dodi, 2020-11-19, 15:29:57, Attendance Shift Change, Add, 202011191529571
+dodi, 2020-11-19, 15:29:58, Attendance Shift Change, Add, 202011191529571
+dodi, 2020-11-19, 15:29:58, Attendance Shift Change, Add, 202011191529571
+dodi, 2020-11-19, 15:29:58, Attendance Shift Change, Add, 202011191529571
+dodi, 2020-11-19, 15:29:58, Attendance Shift Change, Add, 202011191529571
+dodi, 2020-11-19, 15:29:58, Attendance Shift Change, Add, 202011191529571
+dodi, 2020-11-19, 15:29:58, Attendance Shift Change, Add, 202011191529571
+dodi, 2020-11-19, 15:29:58, Attendance Shift Change, Add, 202011191529571
+dodi, 2020-11-19, 15:29:58, Attendance Shift Change, Add, 202011191529571
+dodi, 2020-11-19, 15:29:58, Attendance Shift Change, Add, 202011191529571
+dodi, 2020-11-19, 15:29:58, Attendance Shift Change, Add, 202011191529571
+dodi, 2020-11-19, 15:29:58, Attendance Shift Change, Add, 202011191529571
+dodi, 2020-11-19, 15:29:58, Attendance Shift Change, Add, 202011191529571
+dodi, 2020-11-19, 15:29:58, Attendance Shift Change, Add, 202011191529571
+dodi, 2020-11-19, 15:29:58, Attendance Shift Change, Add, 202011191529571
+dodi, 2020-11-19, 15:29:58, Attendance Shift Change, Add, 202011191529571
+admin, 2020-11-19, 15:47:17, Table Cutt OFF, Delete, Tes
+admin, 2020-11-19, 15:47:17, Table Cutt OFF, Delete, 
+auto, 2020-11-19, 15:54:51, Delete Request Overtime Permit, Delete, No Letter =>31000174 
+auto, 2020-11-19, 15:58:12, Insert Request Overtime Permit, Add, 31000174 | 2020-11-19
+auto, 2020-11-19, 16:10:49, Insert Request Overtime Permit, Add, 31000174 | 2020-10-06
+siti_, 2020-11-19, 16:13:25, Pending Request Overtime Permit, Pending, No Letter =>20201006131000863705 
+siti_, 2020-11-19, 16:13:25, Pending Request Overtime Permit, Pending, No Letter =>2020100623100018526 
+siti_, 2020-11-19, 16:13:25, Pending Request Overtime Permit, Pending, No Letter =>20201006031000174802 
+auto, 2020-11-19, 16:13:49, Delete Request Overtime Permit, Delete, No Letter =>31000863 
+auto, 2020-11-19, 16:15:36, Delete Request Overtime Permit, Delete, No Letter =>31000185 
+dodi, 2020-11-19, 16:19:38, , Add, Overtime item 
+admin, 2020-11-19, 16:26:01, Setting Parameter, Payroll, 
+admin, 2020-11-19, 16:26:08, Table Cutt OFF, Delete, TES
+admin, 2020-11-19, 16:26:08, Table Cutt OFF, Delete, 
+admin, 2020-11-19, 16:26:08, Table Cutt OFF, Delete, 
+admin, 2020-11-19, 16:26:08, Table Cutt OFF, Delete, 
+admin, 2020-11-19, 16:26:08, Table Cutt OFF, Delete, 
+admin, 2020-11-19, 16:26:08, Table Cutt OFF, Delete, 
+admin, 2020-11-19, 16:26:08, Table Cutt OFF, Delete, 
+admin, 2020-11-19, 16:26:08, Table Cutt OFF, Delete, 
+admin, 2020-11-19, 16:26:08, Table Cutt OFF, Delete, 
+admin, 2020-11-19, 16:26:08, Table Cutt OFF, Delete, 
+admin, 2020-11-19, 16:26:08, Table Cutt OFF, Delete, 
+admin, 2020-11-19, 16:26:08, Table Cutt OFF, Delete, 
+admin, 2020-11-19, 16:26:08, Table Cutt OFF, Delete, 
+admin, 2020-11-19, 16:26:08, Table Cutt OFF, Delete, 
+admin, 2020-11-19, 16:26:08, Table Cutt OFF, Delete, 
+admin, 2020-11-19, 16:26:08, Table Cutt OFF, Delete, 
+admin, 2020-11-19, 16:26:08, Table Cutt OFF, Delete, 
+admin, 2020-11-19, 16:26:08, Table Cutt OFF, Delete, 
+admin, 2020-11-19, 16:26:08, Table Cutt OFF, Delete, 
+admin, 2020-11-19, 16:26:08, Table Cutt OFF, Delete, 
+admin, 2020-11-19, 16:26:24, Setting Parameter, Payroll, 
+admin, 2020-11-19, 16:26:28, Table Cutt OFF, Delete, TES
+admin, 2020-11-19, 16:26:28, Table Cutt OFF, Delete, 
+auto, 2020-11-19, 17:03:49, Insert Request Overtime Permit, Add, 31000863 | 2020-10-06

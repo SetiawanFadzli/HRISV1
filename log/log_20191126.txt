@@ -1,0 +1,7 @@
+admin, 2019-11-26, 10:53:50, Table Department, Update, UMUM => UMUM
+admin, 2019-11-26, 10:54:17, Table Department, Add, UMUMP
+admin, 2019-11-26, 10:57:53, Table Department, Update, SW2 => SW2
+admin, 2019-11-26, 13:37:14, Table Department, Update, STC => STC
+admin, 2019-11-26, 13:37:21, Table Department, Update, STB => STB
+admin, 2019-11-26, 13:37:27, Table Department, Update, STA => STA
+admin, 2019-11-26, 13:38:23, Table Department, Update, SEWTOP => SEWTOP

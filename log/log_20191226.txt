@@ -1,0 +1,43 @@
+dodi, 2019-12-26, 08:30:33, Import Data Master Employee Resign, -----, -----
+dodi, 2019-12-26, 08:42:13, Import Data Master Employee Not Active or Active, -----, -----
+dodi, 2019-12-26, 08:47:50, Import Data Master Employee Not Active or Active, -----, -----
+dodi, 2019-12-26, 08:50:30, Import Data Master Employee Not Active or Active, -----, -----
+dodi, 2019-12-26, 08:51:47, Import Data Master Employee Resign, -----, -----
+admin, 2019-12-26, 08:52:00, Attendance Leave Permit, Add, 61000406
+admin, 2019-12-26, 08:52:00, Attendance Leave Permit, Add, 41000030
+admin, 2019-12-26, 08:53:50, Attendance Leave Permit, Add, 61000471
+admin, 2019-12-26, 08:53:50, Attendance Leave Permit, Add, 51000174
+admin, 2019-12-26, 08:53:50, Attendance Leave Permit, Add, 41000012
+admin, 2019-12-26, 08:53:50, Attendance Leave Permit, Add, 10000087
+admin, 2019-12-26, 08:53:50, Attendance Leave Permit, Add, 41000100
+admin, 2019-12-26, 08:53:50, Attendance Leave Permit, Add, 51000020
+admin, 2019-12-26, 08:53:50, Attendance Leave Permit, Add, 10000092
+admin, 2019-12-26, 08:53:50, Attendance Leave Permit, Add, 41000029
+admin, 2019-12-26, 08:53:50, Attendance Leave Permit, Add, 51000202
+admin, 2019-12-26, 08:53:50, Attendance Leave Permit, Add, 41000084
+admin, 2019-12-26, 08:57:42, Attendance Leave Permit, Add, 61000406
+admin, 2019-12-26, 08:57:42, Attendance Leave Permit, Add, 41000030
+admin, 2019-12-26, 08:58:03, Attendance Leave Permit, Delete, 2019122608574251170
+admin, 2019-12-26, 08:58:03, Attendance Leave Permit, Delete, 201912260857425926
+admin, 2019-12-26, 09:26:58, Attendance Leave Permit, Add, 61000471
+admin, 2019-12-26, 09:26:58, Attendance Leave Permit, Add, 51000174
+admin, 2019-12-26, 09:26:58, Attendance Leave Permit, Add, 41000012
+admin, 2019-12-26, 09:26:58, Attendance Leave Permit, Add, 10000087
+admin, 2019-12-26, 09:26:58, Attendance Leave Permit, Add, 41000100
+admin, 2019-12-26, 09:26:58, Attendance Leave Permit, Add, 51000020
+admin, 2019-12-26, 09:26:58, Attendance Leave Permit, Add, 10000092
+admin, 2019-12-26, 09:26:58, Attendance Leave Permit, Add, 41000029
+admin, 2019-12-26, 09:26:58, Attendance Leave Permit, Add, 51000202
+admin, 2019-12-26, 09:26:58, Attendance Leave Permit, Add, 41000084
+admin, 2019-12-26, 09:26:58, Attendance Leave Permit, Add, 61000406
+admin, 2019-12-26, 09:26:58, Attendance Leave Permit, Add, 41000030
+dodi, 2019-12-26, 09:48:25, Import Data Leave History, -----, -----
+dodi, 2019-12-26, 09:49:02, Import Data Leave History, -----, -----
+dodi, 2019-12-26, 09:50:41, Import Data Leave History, -----, -----
+dodi, 2019-12-26, 09:52:01, Import Data Leave History, -----, -----
+dodi, 2019-12-26, 10:02:28, Import Data Leave History, -----, -----
+dodi, 2019-12-26, 10:03:45, Import Data Leave History, -----, -----
+dodi, 2019-12-26, 10:05:07, Import Data Leave History, -----, -----
+dodi, 2019-12-26, 10:06:42, Import Data Leave History, -----, -----
+dodi, 2019-12-26, 10:07:22, Import Data Leave History, -----, -----
+dodi, 2019-12-26, 10:10:02, Import Data Master Employee, -----, -----

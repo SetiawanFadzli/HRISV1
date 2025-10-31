@@ -1,0 +1,41 @@
+
+
+<table cellpadding="0" cellspacing="0">
+			<tr>				
+				<td align="center" valign="middle" rowspan="2" style="background: #CCC; border: 1px solid #666; border-bottom: 1px double #666; width: 100px; font-weight: bold;">No Polisi</td>
+				<td align="center" valign="middle" colspan="2" style="background: #CCC; border-right: 1px solid #666; border-top: 1px solid #666; border-bottom: 1px solid #666; width: 135px; font-weight: bold; height: 25px;">Nama</td>				
+				<td align="center" valign="middle" rowspan="2" style="background: #CCC; border: 1px solid #666; border-bottom: 1px double #666; width: 100px; font-weight: bold;">Merk/Type</td>
+				<td align="center" valign="middle" colspan="2" style="background: #CCC; border-right: 1px solid #666; border-top: 1px solid #666; border-bottom: 1px solid #666; width: 135px; font-weight: bold; height: 25px;">Nomor</td>
+				<td align="center" valign="middle" rowspan="2" style="background: #CCC; border: 1px solid #666; border-bottom: 1px double #666; width: 100px; font-weight: bold;">Warna</td>
+				<td align="center" valign="middle" rowspan="2" style="background: #CCC; border: 1px solid #666; border-bottom: 1px double #666; width: 100px; font-weight: bold;">Berlaku STNK</td>
+				<td align="center" valign="middle" rowspan="2" style="background: #CCC; border: 1px solid #666; border-bottom: 1px double #666; width: 100px; font-weight: bold;">Tahun</td>
+				<td align="center" valign="middle" rowspan="2" style="background: #CCC; border: 1px solid #666; border-bottom: 1px double #666; width: 100px; font-weight: bold;">Jenis Asuransi</td>
+				<td align="center" valign="middle" rowspan="2" style="background: #CCC; border: 1px solid #666; border-bottom: 1px double #666; width: 100px; font-weight: bold;">Nomor Asuransi</td>
+				<td align="center" valign="middle" rowspan="2" style="background: #CCC; border-right: 1px solid #666; border-top: 1px solid #666; border-bottom: 1px solid #666; width: 135px; font-weight: bold;">Tanggal Asuransi</td>
+				<td align="center" valign="middle" rowspan="2" style="background: #CCC; border-right: 1px solid #666; border-top: 1px solid #666; border-bottom: 1px solid #666; width: 135px; font-weight: bold;">Nama Asuransi</td>
+				
+			</tr>
+			<tr>
+				<td align="center" valign="middle" style="background: #CCC; border-right: 1px solid #666; border-bottom: 1px solid #666; width: 135px; font-weight: bold; height: 25px;">Pemakai</td>
+				<td align="center" valign="middle" style="background: #CCC; border-right: 1px solid #666; border-bottom: 1px solid #666; width: 135px; font-weight: bold; height: 25px;">Pemilik</td>
+
+				<td align="center" valign="middle" style="background: #CCC; border-right: 1px solid #666; border-bottom: 1px solid #666; width: 135px; font-weight: bold; height: 25px;">Rangka</td>
+				<td align="center" valign="middle" style="background: #CCC; border-right: 1px solid #666; border-bottom: 1px solid #666; width: 135px; font-weight: bold; height: 25px;">Mesin</td>
+			</tr><tr>
+					<td align="left" style="border-right: 1px solid #666; border-top: 1px solid #666; border-bottom: 1px solid #666; mso-number-format:\@">B 9278 BCW </td>
+					<td align="left" style="border-right: 1px solid #666; border-top: 1px solid #666; border-bottom: 1px solid #666; mso-number-format:\@">B 9278 BCW </td> 
+					<td align="left" style="border-right: 1px solid #666; border-top: 1px solid #666; border-bottom: 1px solid #666; mso-number-format:\@">PT. MULIA KNITTING FACTORY </td> 
+					<td align="left" style="border-right: 1px solid #666; border-top: 1px solid #666; border-bottom: 1px solid #666; mso-number-format:\@">MITSUBISHI COLT</td>
+					<td align="left" style="border-right: 1px solid #666; border-top: 1px solid #666; border-bottom: 1px solid #666; mso-number-format:\@">MHME71PCJK014508</td>
+					<td align="left" style="border-right: 1px solid #666; border-top: 1px solid #666; border-bottom: 1px solid #666; mso-number-format:\@">4D34JTSX4758</td>
+					<td align="left" style="border-right: 1px solid #666; border-top: 1px solid #666; border-bottom: 1px solid #666; mso-number-format:\@">KUNING KOMBINAS</td>
+					<td align="left" style="border-right: 1px solid #666; border-top: 1px solid #666; border-bottom: 1px solid #666; mso-number-format:\@">04-Feb</td>
+					<td align="left" style="border-right: 1px solid #666; border-top: 1px solid #666; border-bottom: 1px solid #666; mso-number-format:\@">2022</td>
+
+			  
+			
+				<td align="middle" style="border-right: 1px solid #666; border-top: 1px solid #666; border-bottom: 1px solid #666;">allrisk</td>
+				<td align="middle" style="border: 1px solid #666; border-bottom: 1px double #666; mso-number-format:\@">01062021a</td>
+				<td align="middle" style="border-right: 1px solid #666; border-top: 1px solid #666; border-bottom: 1px solid #666; mso-number-format:\@">01-Jun-2021</td>
+				<td align="middle" style="border-right: 1px solid #666; border-top: 1px solid #666; border-bottom: 1px solid #666; mso-number-format:\@">abadi</td>
+			</tr>

@@ -1,0 +1,16 @@
+dodi, 2020-08-12, 13:20:48, Master Employee, Add, 10000024
+admin, 2020-08-12, 13:24:17, Master Employee, Update, 31000928
+admin, 2020-08-12, 13:24:17, Change ID, Update, 31000928 To 31000928
+dodi, 2020-08-12, 13:28:20, Master Employee, Add, 10000024
+dodi, 2020-08-12, 13:45:45, Master Employee, Add, 10000024
+dodi, 2020-08-12, 15:00:22, Master Employee, Add, 10000024
+dodi, 2020-08-12, 15:02:10, Master Employee, Add, 10000024
+dodi, 2020-08-12, 15:08:03, Attendance Leave Permit, Add, 10000024
+dodi, 2020-08-12, 15:12:25, Attendance Leave Permit, Update, 2020081215080391
+dodi, 2020-08-12, 15:12:51, Master Employee, Add, 10000024
+dodi, 2020-08-12, 15:40:15, Master Employee, Add, 10000024
+dodi, 2020-08-12, 15:45:50, Master Employee, Add, 10000024
+dodi, 2020-08-12, 15:51:20, Master Employee, Add, 10000024
+dodi, 2020-08-12, 15:58:09, Master Employee, Add, 10000024
+dodi, 2020-08-12, 16:12:22, Master Employee, Add, 10000024
+dodi, 2020-08-12, 16:43:40, Master Employee, Add, 10000024

@@ -1,0 +1,2 @@
+admin, 2020-07-21, 08:41:00, Periode Payroll, PayrollNo.1,proses.4,monthperiode.1,yearperiode.2020,datefr.2019-12-21,datetl.2019-12-27,Category.2,Operator, admin
+admin, 2020-07-21, 15:04:10, Log Family Employee, Add, 21000501

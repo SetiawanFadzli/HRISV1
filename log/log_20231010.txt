@@ -1,0 +1,13 @@
+dodi, 2023-10-10, 08:32:10, Insert Request Leave Permit, Add, 10000356 | 2023-10-10
+dodi, 2023-10-10, 08:32:10, Insert Request Leave Permit, Add, 10000024 | 2023-10-10
+ardi_it (10000356), 2023-10-10, 08:46:59, Approve Request Leave Permit, Approve, No Letter =>2023101008321011
+ardi_it (10000356), 2023-10-10, 08:56:00, Approve Request Leave Permit, Approve, No Letter =>2023101008321011
+ardi_it (10000356), 2023-10-10, 09:10:50, Approve Request Leave Permit, Approve, No Letter =>2023101008321011
+dodi, 2023-10-10, 09:29:57, Insert Request Overtime Permit, Add, 10000024 | 2023-10-10
+dodi, 2023-10-10, 09:31:56, Insert Request Overtime Permit, Add, 10000356 | 2023-10-11
+dodi, 2023-10-10, 09:31:56, Insert Request Overtime Permit, Add, 10000024 | 2023-10-11
+dodi, 2023-10-10, 09:36:03, , Add, Overtime item 
+ardi_it (10000356), 2023-10-10, 09:56:34, Approve Request Overtime Permit, Approve, No Letter =>20231011010000356119 
+ardi_it (10000356), 2023-10-10, 10:08:23, Approve Request Overtime Permit, Approve, No Letter =>20231011110000024679 
+ardi_it (10000356), 2023-10-10, 10:12:24, Approve Request Leave Permit, Approve, No Letter =>2023101008321012
+ardi_it (10000356), 2023-10-10, 10:12:24, Approve Request Leave Permit, Approve, No Letter =>2023101008321011

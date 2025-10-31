@@ -1,0 +1,140 @@
+dodi, 2020-11-23, 09:32:41, Insert Personal Shift Change, Add, No letter=>2015120121000057
+dodi, 2020-11-23, 09:32:41, Insert Personal Shift Change, Add, No letter=>2015120221000057
+dodi, 2020-11-23, 09:32:41, Insert Personal Shift Change, Add, No letter=>2015120321000057
+dodi, 2020-11-23, 09:32:41, Insert Personal Shift Change, Add, No letter=>2015120421000057
+dodi, 2020-11-23, 09:32:41, Insert Personal Shift Change, Add, No letter=>2015120131000106
+dodi, 2020-11-23, 09:32:41, Insert Personal Shift Change, Add, No letter=>2015120231000106
+dodi, 2020-11-23, 09:32:41, Insert Personal Shift Change, Add, No letter=>2015120331000106
+dodi, 2020-11-23, 09:32:41, Insert Personal Shift Change, Add, No letter=>2015120431000106
+dodi, 2020-11-23, 09:35:13, Update Personal Shift Change, Update, No letter=>2015120121000057
+dodi, 2020-11-23, 09:35:13, Update Personal Shift Change, Update, No letter=>2015120221000057
+dodi, 2020-11-23, 09:35:13, Update Personal Shift Change, Update, No letter=>2015120321000057
+dodi, 2020-11-23, 09:35:13, Update Personal Shift Change, Update, No letter=>2015120421000057
+dodi, 2020-11-23, 09:35:13, Update Personal Shift Change, Update, No letter=>2015120131000106
+dodi, 2020-11-23, 09:35:13, Update Personal Shift Change, Update, No letter=>2015120231000106
+dodi, 2020-11-23, 09:35:13, Update Personal Shift Change, Update, No letter=>2015120331000106
+dodi, 2020-11-23, 09:35:13, Update Personal Shift Change, Update, No letter=>2015120431000106
+dodi, 2020-11-23, 09:36:21, Update Personal Shift Change, Update, No letter=>2015120121000057
+dodi, 2020-11-23, 09:36:21, Update Personal Shift Change, Update, No letter=>2015120221000057
+dodi, 2020-11-23, 09:36:21, Update Personal Shift Change, Update, No letter=>2015120321000057
+dodi, 2020-11-23, 09:36:21, Update Personal Shift Change, Update, No letter=>2015120421000057
+dodi, 2020-11-23, 09:36:21, Update Personal Shift Change, Update, No letter=>2015120131000106
+dodi, 2020-11-23, 09:36:21, Update Personal Shift Change, Update, No letter=>2015120231000106
+dodi, 2020-11-23, 09:36:21, Update Personal Shift Change, Update, No letter=>2015120331000106
+dodi, 2020-11-23, 09:36:21, Update Personal Shift Change, Update, No letter=>2015120431000106
+dodi, 2020-11-23, 09:37:21, Update Personal Shift Change, Update, No letter=>2015120121000057
+dodi, 2020-11-23, 09:37:21, Update Personal Shift Change, Update, No letter=>2015120221000057
+dodi, 2020-11-23, 09:37:21, Update Personal Shift Change, Update, No letter=>2015120321000057
+dodi, 2020-11-23, 09:37:21, Update Personal Shift Change, Update, No letter=>2015120421000057
+dodi, 2020-11-23, 09:37:21, Update Personal Shift Change, Update, No letter=>2015120131000106
+dodi, 2020-11-23, 09:37:21, Update Personal Shift Change, Update, No letter=>2015120231000106
+dodi, 2020-11-23, 09:37:21, Update Personal Shift Change, Update, No letter=>2015120331000106
+dodi, 2020-11-23, 09:37:21, Update Personal Shift Change, Update, No letter=>2015120431000106
+dodi, 2020-11-23, 09:39:37, Insert Personal Shift Change, Add, No letter=>2015120121000057
+dodi, 2020-11-23, 09:39:37, Update Personal Shift Change, Update, No letter=>2015120221000057
+dodi, 2020-11-23, 09:39:37, Update Personal Shift Change, Update, No letter=>2015120321000057
+dodi, 2020-11-23, 09:39:37, Update Personal Shift Change, Update, No letter=>2015120421000057
+dodi, 2020-11-23, 09:39:37, Insert Personal Shift Change, Add, No letter=>2015120131000106
+dodi, 2020-11-23, 09:39:37, Update Personal Shift Change, Update, No letter=>2015120231000106
+dodi, 2020-11-23, 09:39:37, Update Personal Shift Change, Update, No letter=>2015120331000106
+dodi, 2020-11-23, 09:39:37, Update Personal Shift Change, Update, No letter=>2015120431000106
+dodi, 2020-11-23, 09:42:50, Update Personal Shift Change, Update, No letter=>2015120121000057
+dodi, 2020-11-23, 09:42:50, Update Personal Shift Change, Update, No letter=>2015120221000057
+dodi, 2020-11-23, 09:42:50, Update Personal Shift Change, Update, No letter=>2015120321000057
+dodi, 2020-11-23, 09:42:50, Update Personal Shift Change, Update, No letter=>2015120421000057
+dodi, 2020-11-23, 09:42:50, Insert Personal Shift Change, Add, No letter=>2015120521000057
+dodi, 2020-11-23, 09:42:50, Update Personal Shift Change, Update, No letter=>2015120131000106
+dodi, 2020-11-23, 09:42:50, Update Personal Shift Change, Update, No letter=>2015120231000106
+dodi, 2020-11-23, 09:42:50, Update Personal Shift Change, Update, No letter=>2015120331000106
+dodi, 2020-11-23, 09:42:50, Update Personal Shift Change, Update, No letter=>2015120431000106
+dodi, 2020-11-23, 09:42:50, Insert Personal Shift Change, Add, No letter=>2015120531000106
+dodi, 2020-11-23, 09:44:04, Update Personal Shift Change, Update, No letter=>2015120121000057
+dodi, 2020-11-23, 09:44:04, Update Personal Shift Change, Update, No letter=>2015120221000057
+dodi, 2020-11-23, 09:44:04, Update Personal Shift Change, Update, No letter=>2015120321000057
+dodi, 2020-11-23, 09:44:04, Update Personal Shift Change, Update, No letter=>2015120421000057
+dodi, 2020-11-23, 09:44:04, Update Personal Shift Change, Update, No letter=>2015120521000057
+dodi, 2020-11-23, 09:44:04, Update Personal Shift Change, Update, No letter=>2015120131000106
+dodi, 2020-11-23, 09:44:04, Update Personal Shift Change, Update, No letter=>2015120231000106
+dodi, 2020-11-23, 09:44:04, Update Personal Shift Change, Update, No letter=>2015120331000106
+dodi, 2020-11-23, 09:44:04, Update Personal Shift Change, Update, No letter=>2015120431000106
+dodi, 2020-11-23, 09:44:04, Update Personal Shift Change, Update, No letter=>2015120531000106
+dodi, 2020-11-23, 09:45:21, Update Personal Shift Change, Update, No letter=>2015120121000057
+dodi, 2020-11-23, 09:45:21, Update Personal Shift Change, Update, No letter=>2015120221000057
+dodi, 2020-11-23, 09:45:21, Update Personal Shift Change, Update, No letter=>2015120321000057
+dodi, 2020-11-23, 09:45:21, Update Personal Shift Change, Update, No letter=>2015120421000057
+dodi, 2020-11-23, 09:45:21, Update Personal Shift Change, Update, No letter=>2015120521000057
+dodi, 2020-11-23, 09:45:21, Update Personal Shift Change, Update, No letter=>2015120131000106
+dodi, 2020-11-23, 09:45:21, Update Personal Shift Change, Update, No letter=>2015120231000106
+dodi, 2020-11-23, 09:45:21, Update Personal Shift Change, Update, No letter=>2015120331000106
+dodi, 2020-11-23, 09:45:21, Update Personal Shift Change, Update, No letter=>2015120431000106
+dodi, 2020-11-23, 09:45:21, Update Personal Shift Change, Update, No letter=>2015120531000106
+dodi, 2020-11-23, 09:48:18, Insert Personal Shift Change, Add, No letter=>2015120121000057
+dodi, 2020-11-23, 09:48:18, Insert Personal Shift Change, Add, No letter=>2015120221000057
+dodi, 2020-11-23, 09:48:18, Insert Personal Shift Change, Add, No letter=>2015120321000057
+dodi, 2020-11-23, 09:48:18, Insert Personal Shift Change, Add, No letter=>2015120421000057
+dodi, 2020-11-23, 09:48:18, Insert Personal Shift Change, Add, No letter=>2015120521000057
+dodi, 2020-11-23, 09:48:18, Insert Personal Shift Change, Add, No letter=>2015120131000106
+dodi, 2020-11-23, 09:48:18, Insert Personal Shift Change, Add, No letter=>2015120231000106
+dodi, 2020-11-23, 09:48:18, Insert Personal Shift Change, Add, No letter=>2015120331000106
+dodi, 2020-11-23, 09:48:18, Insert Personal Shift Change, Add, No letter=>2015120431000106
+dodi, 2020-11-23, 09:48:18, Insert Personal Shift Change, Add, No letter=>2015120531000106
+dodi, 2020-11-23, 09:50:29, Insert Personal Shift Change, Add, No letter=>2015120121000057
+dodi, 2020-11-23, 09:50:29, Insert Personal Shift Change, Add, No letter=>2015120221000057
+dodi, 2020-11-23, 09:50:29, Insert Personal Shift Change, Add, No letter=>2015120321000057
+dodi, 2020-11-23, 09:50:29, Insert Personal Shift Change, Add, No letter=>2015120421000057
+dodi, 2020-11-23, 09:50:29, Insert Personal Shift Change, Add, No letter=>2015120521000057
+dodi, 2020-11-23, 09:50:29, Insert Personal Shift Change, Add, No letter=>2015120131000106
+dodi, 2020-11-23, 09:50:29, Insert Personal Shift Change, Add, No letter=>2015120231000106
+dodi, 2020-11-23, 09:50:29, Insert Personal Shift Change, Add, No letter=>2015120331000106
+dodi, 2020-11-23, 09:50:29, Insert Personal Shift Change, Add, No letter=>2015120431000106
+dodi, 2020-11-23, 09:50:29, Insert Personal Shift Change, Add, No letter=>2015120531000106
+dodi, 2020-11-23, 09:53:44, Update Personal Shift Change, Update, No letter=>2015120121000057
+dodi, 2020-11-23, 09:53:44, Update Personal Shift Change, Update, No letter=>2015120221000057
+dodi, 2020-11-23, 09:53:44, Update Personal Shift Change, Update, No letter=>2015120321000057
+dodi, 2020-11-23, 09:53:44, Update Personal Shift Change, Update, No letter=>2015120421000057
+dodi, 2020-11-23, 09:53:44, Update Personal Shift Change, Update, No letter=>2015120521000057
+dodi, 2020-11-23, 09:53:44, Update Personal Shift Change, Update, No letter=>2015120131000106
+dodi, 2020-11-23, 09:53:44, Update Personal Shift Change, Update, No letter=>2015120231000106
+dodi, 2020-11-23, 09:53:44, Update Personal Shift Change, Update, No letter=>2015120331000106
+dodi, 2020-11-23, 09:53:44, Update Personal Shift Change, Update, No letter=>2015120431000106
+dodi, 2020-11-23, 09:53:44, Update Personal Shift Change, Update, No letter=>2015120531000106
+dodi, 2020-11-23, 09:54:38, Update Personal Shift Change, Update, No letter=>2015120121000057
+dodi, 2020-11-23, 09:54:38, Update Personal Shift Change, Update, No letter=>2015120221000057
+dodi, 2020-11-23, 09:54:38, Update Personal Shift Change, Update, No letter=>2015120321000057
+dodi, 2020-11-23, 09:54:38, Update Personal Shift Change, Update, No letter=>2015120421000057
+dodi, 2020-11-23, 09:54:38, Update Personal Shift Change, Update, No letter=>2015120521000057
+dodi, 2020-11-23, 09:54:38, Update Personal Shift Change, Update, No letter=>2015120131000106
+dodi, 2020-11-23, 09:54:38, Update Personal Shift Change, Update, No letter=>2015120231000106
+dodi, 2020-11-23, 09:54:38, Update Personal Shift Change, Update, No letter=>2015120331000106
+dodi, 2020-11-23, 09:54:38, Update Personal Shift Change, Update, No letter=>2015120431000106
+dodi, 2020-11-23, 09:54:38, Update Personal Shift Change, Update, No letter=>2015120531000106
+admin, 2020-11-23, 10:00:03, Payroll Loan List, Delete, 202008181336542
+admin, 2020-11-23, 10:00:03, Payroll Loan List, Delete, 
+admin, 2020-11-23, 10:00:13, Payroll Loan List, Delete, 
+admin, 2020-11-23, 10:18:37, Payroll Loan List, Update, 
+admin, 2020-11-23, 10:19:14, Payroll Loan List, Update, 
+admin, 2020-11-23, 10:20:17, Payroll Loan List, Update, 
+admin, 2020-11-23, 10:20:48, Payroll Loan List, Update, 
+admin, 2020-11-23, 10:21:40, Payroll Loan List, Update, 
+admin, 2020-11-23, 10:22:04, Payroll Loan List, Update, 
+admin, 2020-11-23, 10:22:47, Payroll Loan List, Update, 
+admin, 2020-11-23, 10:25:15, Payroll Loan List, Update, 
+admin, 2020-11-23, 10:25:31, Payroll Loan List, Update, 
+admin, 2020-11-23, 10:27:35, Payroll Loan List, Update, 202008111323347
+admin, 2020-11-23, 10:27:35, Payroll Loan List, Update, 202008111330117
+admin, 2020-11-23, 10:28:06, Payroll Loan List, Update, 202008111325097
+admin, 2020-11-23, 10:28:06, Payroll Loan List, Update, 202008111306416
+admin, 2020-11-23, 10:28:29, Payroll Loan List, Update, 202008111304195
+admin, 2020-11-23, 10:28:29, Payroll Loan List, Update, 202008111325097
+admin, 2020-11-23, 10:28:29, Payroll Loan List, Update, 202008111306416
+admin, 2020-11-23, 10:31:03, Payroll Loan List, Update, 202008111329297
+admin, 2020-11-23, 10:38:09, Payroll Loan List, Update, 202008111323347
+admin, 2020-11-23, 10:38:09, Payroll Loan List, Update, 202008111330117
+admin, 2020-11-23, 10:38:20, Payroll Loan List, Update, 202008111312166
+admin, 2020-11-23, 10:38:20, Payroll Loan List, Update, 202008111328037
+toto, 2020-11-23, 11:25:27, Attendance Leave Permit, Update, 31001712 | 
+admin, 2020-11-23, 15:37:54, Payroll Other Transaction List, Delete, 201912272100009
+admin, 2020-11-23, 15:37:54, Payroll Other Transaction List, Delete, 201912274100013
+admin, 2020-11-23, 15:38:09, Payroll Other Transaction List, Delete, 201912272100050
+admin, 2020-11-23, 15:38:15, Payroll Other Transaction List, Delete, 201912272100008
+admin, 2020-11-23, 15:38:34, Payroll Other Transaction List, Delete, 201912271000007

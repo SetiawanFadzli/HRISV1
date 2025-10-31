@@ -1,0 +1,8 @@
+admin, 2019-12-20, 09:48:30, Attendance Leave Permit, Add, 51000458
+admin, 2019-12-20, 09:48:30, Attendance Leave Permit, Add, 51000141
+admin, 2019-12-20, 09:48:30, Attendance Leave Permit, Add, 41000137
+admin, 2019-12-20, 10:21:09, Attendance Leave Permit, Add, 51000458
+admin, 2019-12-20, 10:21:09, Attendance Leave Permit, Add, 51000141
+admin, 2019-12-20, 10:21:09, Attendance Leave Permit, Add, 41000137
+admin, 2019-12-20, 10:38:37, Attendance Leave Permit, Add, 51000458
+admin, 2019-12-20, 10:39:29, Attendance Leave Permit, Add, 51000458

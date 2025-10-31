@@ -1,0 +1,13 @@
+toto, 2019-11-15, 09:31:20, Attendance Overtime Letter, Add, 39804001
+toto, 2019-11-15, 09:33:13, Attendance Overtime Letter, Add, 39804001
+toto, 2019-11-15, 09:38:08, Attendance Overtime Letter, Add, 21000092
+toto, 2019-11-15, 09:38:08, Attendance Overtime Letter, Add, 41000134
+admin, 2019-11-15, 10:25:56, Attendance Overtime Letter, Add, 31000146
+admin, 2019-11-15, 10:27:47, Master Employee, Update, 31000146
+admin, 2019-11-15, 10:27:47, Change ID, Update, 31000146 To 31000146
+dodi, 2019-11-15, 10:35:14, Table Skill, Delete, 0
+dodi, 2019-11-15, 10:35:14, Table Skill, Delete, 0
+dodi, 2019-11-15, 10:35:14, Table Skill, Delete, 0
+dodi, 2019-11-15, 10:36:58, Log Sick Employee, Add, 51000458
+dodi, 2019-11-15, 11:01:55, Log Sick Employee, Add, 21000501
+dodi, 2019-11-15, 11:05:48, Log Sick Employee, Add, 21000608

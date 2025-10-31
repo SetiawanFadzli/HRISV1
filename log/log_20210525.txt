@@ -1,0 +1,33 @@
+admin, 2021-05-25, 09:18:04, KIR Notification, Add, PerpanjanganKIR2020
+admin, 2021-05-25, 10:10:50, KIR Notification, Update, PerpanjanganKIR
+admin, 2021-05-25, 10:11:19, KIR Notification, Add, 1sadasd
+admin, 2021-05-25, 10:14:09, KIR Notification, Delete, 1
+admin, 2021-05-25, 10:14:09, KIR Notification, Delete, 2
+admin, 2021-05-25, 10:15:02, KIR Notification, Add, PerpanjanganKIR2020
+admin, 2021-05-25, 10:15:13, KIR Notification, Update, PerpanjanganKIR2020
+admin, 2021-05-25, 10:28:46, KIR Notification, Update, PerpanjanganKIR2020
+admin, 2021-05-25, 10:46:35, KIR Notification, Update, PerpanjanganKIR2020
+admin, 2021-05-25, 12:22:12, KIR Notification, Update, PerpanjanganKIR2020
+admin, 2021-05-25, 12:45:36, KIR Notification, Update, PerpanjanganKIR2020
+admin, 2021-05-25, 12:45:55, KIR Notification, Update, PerpanjanganKIR2020
+admin, 2021-05-25, 12:47:00, KIR Notification, Update, PerpanjanganKIR2020
+admin, 2021-05-25, 12:49:49, KIR Notification, Add, 
+admin, 2021-05-25, 12:49:53, KIR Notification, Delete, 4
+admin, 2021-05-25, 12:50:41, KIR Notification, Add, 
+admin, 2021-05-25, 12:50:45, KIR Notification, Delete, 5
+admin, 2021-05-25, 12:51:02, KIR Notification, Add, 
+admin, 2021-05-25, 12:51:05, KIR Notification, Delete, 6
+admin, 2021-05-25, 12:51:15, KIR Notification, Delete, 6
+admin, 2021-05-25, 12:52:26, KIR Notification, Add, 
+admin, 2021-05-25, 12:52:29, KIR Notification, Delete, 7
+admin, 2021-05-25, 12:54:41, KIR Notification, Delete, 7
+admin, 2021-05-25, 12:58:29, KIR Notification, Add, PerpanjanganKIR
+admin, 2021-05-25, 12:58:36, KIR Notification, Delete, 8
+admin, 2021-05-25, 12:59:41, KIR Notification, Add, PerpanjanganKIR
+admin, 2021-05-25, 12:59:45, KIR Notification, Delete, 9
+admin, 2021-05-25, 13:01:17, KIR Notification, Add, PerpanjanganKIR
+admin, 2021-05-25, 13:02:06, KIR Notification, Update, PerpanjanganKIR
+admin, 2021-05-25, 13:02:09, KIR Notification, Delete, 10
+admin, 2021-05-25, 13:07:37, KIR Notification, Update, PerpanjanganKIR2020
+admin, 2021-05-25, 13:07:46, KIR Notification, Update, PerpanjanganKIR2020
+admin, 2021-05-25, 13:07:56, KIR Notification, Update, PerpanjanganKIR2020

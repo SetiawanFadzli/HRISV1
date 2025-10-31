@@ -1,0 +1,3 @@
+sri, Admin Manage User, Update User Management -> AdminPersonalia
+admin, Admin Access Menu, Add/Update Group Access Menu -> AdminPersonalia
+admin, Admin Access Menu, Add/Update Group Access Menu -> everyone

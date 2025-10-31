@@ -1,0 +1,8 @@
+toto, 2020-07-10, 08:16:17, Table Unit, Delete, stuff wears out
+toto, 2020-07-10, 08:16:17, Table Unit, Delete, goods wears
+toto, 2020-07-10, 08:16:24, Table Unit, Add, 1
+toto, 2020-07-10, 08:16:58, Table Unit, Add, RENTAL
+toto, 2020-07-10, 08:17:02, Table Unit, Delete, 1
+toto, 2020-07-10, 08:17:13, Table Unit, Add, MILIK SENDIRI
+toto, 2020-07-10, 08:57:45, Payroll Lock Process, Add/Update, -----
+admin, 2020-07-10, 14:06:31, Table Title, Delete, 

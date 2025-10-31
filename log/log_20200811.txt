@@ -1,0 +1,21 @@
+toto, 2020-08-11, 10:44:27, Table Shift, Setting, toto
+dodi, 2020-08-11, 13:40:24, Master Employee, Add, 10000024
+dodi, 2020-08-11, 13:42:05, Master Employee, Add, 10000024
+dodi, 2020-08-11, 13:48:08, Master Employee, Add, 10000024
+dodi, 2020-08-11, 13:50:21, Master Employee, Add, 10000024
+dodi, 2020-08-11, 13:51:28, Master Employee, Add, 10000024
+dodi, 2020-08-11, 13:55:01, Master Employee, Add, 10000024
+dodi, 2020-08-11, 13:57:17, Master Employee, Add, 10000024
+dodi, 2020-08-11, 14:14:56, Master Employee, Add, 10000024
+dodi, 2020-08-11, 14:17:38, Master Employee, Add, 10000024
+dodi, 2020-08-11, 14:19:25, Master Employee, Add, 10000024
+dodi, 2020-08-11, 14:21:06, Master Employee, Add, 10000024
+dodi, 2020-08-11, 14:30:49, Attendance Leave Permit, Add, 10000024
+dodi, 2020-08-11, 14:31:07, Attendance Leave Permit, Update, 2020081114304911
+dodi, 2020-08-11, 14:37:43, Master Employee, Add, 10000024
+dodi, 2020-08-11, 14:39:21, Master Employee, Add, 10000024
+dodi, 2020-08-11, 14:39:35, Master Employee, Add, 10000024
+dodi, 2020-08-11, 14:42:28, Master Employee, Add, 10000024
+admin, 2020-08-11, 15:03:57, Payroll Other Transaction List, Delete, 2020081161000555
+dodi, 2020-08-11, 15:07:00, Attendance Leave Permit, Update, 2020081114304911
+dodi, 2020-08-11, 15:07:08, Attendance Leave Permit, Delete, 2020081114304911

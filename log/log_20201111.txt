@@ -1,0 +1,267 @@
+toto, 2020-11-11, 08:28:44, Periode Payroll, Payroll, toto
+dodi, 2020-11-11, 08:49:07, , Add, Leave item 
+admin, 2020-11-11, 08:53:24, Approve Request Leave Permit, Add, 21000057 | 2020-11-11
+dodi, 2020-11-11, 09:24:04, Master Employee, Add, 10000206
+admin, 2020-11-11, 09:27:00, Attendance Overtime Letter, Delete, 74
+admin, 2020-11-11, 09:27:00, Attendance Overtime Letter, Delete, 73
+toto, 2020-11-11, 09:31:36, Table Other Allowance, Update,  => 
+toto, 2020-11-11, 09:32:05, Meal Allowance, Save, 51000067
+toto, 2020-11-11, 09:32:05, Meal Allowance, Save, 51000012
+toto, 2020-11-11, 09:32:05, Meal Allowance, Save, 51000003
+toto, 2020-11-11, 09:32:05, Meal Allowance, Save, 41000107
+toto, 2020-11-11, 09:32:05, Meal Allowance, Save, 41000102
+toto, 2020-11-11, 09:32:05, Meal Allowance, Save, 41000093
+toto, 2020-11-11, 09:32:05, Meal Allowance, Save, 41000074
+toto, 2020-11-11, 09:32:05, Meal Allowance, Save, 41000073
+toto, 2020-11-11, 09:32:05, Meal Allowance, Save, 41000055
+toto, 2020-11-11, 09:32:05, Meal Allowance, Save, 41000042
+toto, 2020-11-11, 09:32:05, Meal Allowance, Save, 41000035
+toto, 2020-11-11, 09:32:05, Meal Allowance, Save, 41000030
+toto, 2020-11-11, 09:32:05, Meal Allowance, Save, 41000021
+toto, 2020-11-11, 09:32:05, Meal Allowance, Save, 31001118
+toto, 2020-11-11, 09:32:05, Meal Allowance, Save, 31001110
+toto, 2020-11-11, 09:32:05, Meal Allowance, Save, 31000969
+toto, 2020-11-11, 09:32:05, Meal Allowance, Save, 31000910
+toto, 2020-11-11, 09:32:05, Meal Allowance, Save, 31000848
+toto, 2020-11-11, 09:32:05, Meal Allowance, Save, 31000839
+toto, 2020-11-11, 09:32:05, Meal Allowance, Save, 31000169
+toto, 2020-11-11, 09:32:05, Meal Allowance, Save, 31000146
+toto, 2020-11-11, 09:32:05, Meal Allowance, Save, 31000064
+toto, 2020-11-11, 09:32:05, Meal Allowance, Save, 31000059
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 31000058
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 21000639
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 21000610
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 21000572
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 21000257
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 21000158
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 21000137
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 21000087
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000370
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000369
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000368
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000366
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000367
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000365
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000364
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000361
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000362
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000360
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000359
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000358
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000357
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000354
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000356
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000352
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000348
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000350
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000347
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000346
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000345
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000344
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000343
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000341
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000340
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000339
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000338
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000337
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000333
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000329
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000328
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000325
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000322
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000321
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000320
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000319
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000317
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000318
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000314
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000310
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000306
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000297
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000296
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000285
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000279
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000277
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000275
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000271
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000267
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000265
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000256
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000249
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000248
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000245
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000241
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000240
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000228
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000226
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000219
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000210
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000216
+toto, 2020-11-11, 09:32:06, Meal Allowance, Save, 10000209
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000208
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000206
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000205
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000201
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000196
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000194
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000192
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000189
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000187
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000188
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000186
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000185
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000184
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000182
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000181
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000180
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000178
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000177
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000176
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000173
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000171
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000170
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000168
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000169
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000167
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000165
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000163
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000161
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000159
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000158
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000156
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000155
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000154
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000153
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000152
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000151
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000150
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000147
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000146
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000145
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000144
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000143
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000139
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000138
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000137
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000136
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000133
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000132
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000131
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000129
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000128
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000127
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000125
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000124
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000123
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000122
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000121
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000120
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000119
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000117
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000116
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000115
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000114
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000110
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000107
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000106
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000105
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000104
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000103
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000101
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000099
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000098
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000097
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000096
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000094
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000092
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000091
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000090
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000089
+toto, 2020-11-11, 09:32:07, Meal Allowance, Save, 10000088
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000087
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000084
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000083
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000082
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000081
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000080
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000079
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000078
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000077
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000076
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000073
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000072
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000069
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000068
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000067
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000066
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000065
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000064
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000062
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000061
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000060
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000057
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000055
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000053
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000048
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000042
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000037
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000036
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000034
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000030
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000028
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000026
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000025
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000024
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000022
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000021
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000020
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000012
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000010
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000295
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000009
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 51000229
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 31001713
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 31001709
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 31001712
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000371
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000374
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000373
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000376
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000377
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000375
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 00000001
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 00000002
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 00000003
+toto, 2020-11-11, 09:32:08, Meal Allowance, Save, 10000378
+admin, 2020-11-11, 09:32:50, Attendance Overtime Letter, Delete, 75
+admin, 2020-11-11, 09:35:36, Attendance Overtime Letter, Delete, 76
+admin, 2020-11-11, 09:35:36, Attendance Overtime Letter, Delete, 77
+admin, 2020-11-11, 09:35:36, Attendance Overtime Letter, Delete, 78
+siti_, 2020-11-11, 09:36:16, Approve Request Leave Permit, Add, 10000025 | 2020-11-09
+toto, 2020-11-11, 09:53:33, Table Other Allowance, Update, STAFF => STAFF
+toto, 2020-11-11, 10:20:05, Master Personal Employee, Update, 21000158
+dodi, 2020-11-11, 10:26:02, Approve Request Leave Permit, Update, 10000025 | 2020-11-09
+admin, 2020-11-11, 10:29:17, Attendance Overtime Letter, Delete, 79
+admin, 2020-11-11, 10:29:17, Attendance Overtime Letter, Delete, 71
+admin, 2020-11-11, 10:29:17, Attendance Overtime Letter, Delete, 
+admin, 2020-11-11, 10:29:44, Attendance Overtime Letter, Delete, 70
+admin, 2020-11-11, 10:29:44, Attendance Overtime Letter, Delete, 72
+admin, 2020-11-11, 10:29:44, Attendance Overtime Letter, Delete, 
+dodi, 2020-11-11, 10:58:04, Approve Request Leave Permit, Add, 31000928 | 2020-11-09
+dodi, 2020-11-11, 10:58:04, Approve Request Leave Permit, Add, 31000229 | 2020-11-09
+admin, 2020-11-11, 11:01:42, Attendance Overtime Letter, Delete, 66
+admin, 2020-11-11, 11:01:42, Attendance Overtime Letter, Delete, 67
+admin, 2020-11-11, 11:01:42, Attendance Overtime Letter, Delete, 
+admin, 2020-11-11, 11:01:46, Attendance Overtime Letter, Delete, 64
+admin, 2020-11-11, 11:01:46, Attendance Overtime Letter, Delete, 46
+admin, 2020-11-11, 11:01:46, Attendance Overtime Letter, Delete, 
+dodi, 2020-11-11, 11:02:34, , Add, Leave item 
+admin, 2020-11-11, 11:06:14, Attendance Overtime Letter, Delete, 48
+admin, 2020-11-11, 11:06:14, Attendance Overtime Letter, Delete, 65
+admin, 2020-11-11, 11:06:14, Attendance Overtime Letter, Delete, 
+admin, 2020-11-11, 11:14:38, Attendance Overtime Letter, Delete, 80
+admin, 2020-11-11, 11:14:38, Attendance Overtime Letter, Delete, 
+admin, 2020-11-11, 11:35:30, Request Donation From, Add, 71001997
+admin, 2020-11-11, 11:35:57, Request Donation From, Add, 31000085
+admin, 2020-11-11, 11:35:57, Request Donation From, Add, 31000086
+dodi, 2020-11-11, 16:42:49, Import Data Master Employee Sex Status, -----, -----

@@ -1,0 +1,35 @@
+admin, 2019-11-28, 08:44:48, Import Data Leave, -----, -----
+admin, 2019-11-28, 09:16:16, Import Data Leave, -----, -----
+admin, 2019-11-28, 09:18:48, Import Data Leave, -----, -----
+admin, 2019-11-28, 09:26:36, Import Data Master Employee, -----, -----
+admin, 2019-11-28, 09:30:25, Import Data Master Employee, -----, -----
+admin, 2019-11-28, 09:36:11, Import Data Master Employee, -----, -----
+admin, 2019-11-28, 09:36:57, Import Data Master Employee, -----, -----
+admin, 2019-11-28, 09:41:09, Import Data Master Employee, -----, -----
+admin, 2019-11-28, 09:42:06, Import Data Master Employee, -----, -----
+admin, 2019-11-28, 09:43:20, Import Data Master Employee, -----, -----
+admin, 2019-11-28, 09:45:59, Import Data Master Employee, -----, -----
+admin, 2019-11-28, 09:56:54, Import Data Master Employee, -----, -----
+admin, 2019-11-28, 11:37:22, Import Data Leave, -----, -----
+admin, 2019-11-28, 12:59:11, Import Data Master Employee, -----, -----
+admin, 2019-11-28, 13:10:47, Import Data Leave, -----, -----
+admin, 2019-11-28, 13:11:16, Import Data Leave, -----, -----
+admin, 2019-11-28, 13:22:20, Import Data Leave, -----, -----
+admin, 2019-11-28, 13:25:53, Import Data Leave, -----, -----
+admin, 2019-11-28, 13:41:56, Import Data Leave, -----, -----
+admin, 2019-11-28, 13:42:49, Import Data Leave, -----, -----
+admin, 2019-11-28, 13:43:21, Import Data Leave, -----, -----
+admin, 2019-11-28, 13:43:38, Import Data Leave, -----, -----
+admin, 2019-11-28, 13:44:16, Import Data Leave, -----, -----
+admin, 2019-11-28, 13:47:30, Import Data Leave, -----, -----
+admin, 2019-11-28, 14:41:42, Import Data Leave, -----, -----
+dodi, 2019-11-28, 15:30:52, Attendance Leave Permit, Add, 21000092
+dodi, 2019-11-28, 16:02:54, Attendance Hutang Hari, Delete, 5
+dodi, 2019-11-28, 16:03:10, Attendance Hutang Hari, Add, 21000092
+dodi, 2019-11-28, 16:20:17, Attendance Bayar Hari, Add, 21000092
+dodi, 2019-11-28, 16:22:13, Attendance Hutang Hari, Delete, 6
+dodi, 2019-11-28, 16:25:06, Attendance Hutang Hari, Add, 21000092
+dodi, 2019-11-28, 16:25:39, Attendance Bayar Hari, Add, 21000092
+dodi, 2019-11-28, 16:51:50, Attendance Leave Permit, Add, 41000134
+dodi, 2019-11-28, 16:53:58, Attendance Hutang Hari, Add, 41000134
+dodi, 2019-11-28, 16:55:11, Attendance Bayar Hari, Add, 41000134

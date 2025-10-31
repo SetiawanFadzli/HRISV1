@@ -1,0 +1,6 @@
+toto, 2020-08-18, 11:46:16, Manual Input Hari/Waktu Payroll, Add, 82008010
+admin, 2020-08-18, 11:53:27, Master Employee, Update, 71001823
+admin, 2020-08-18, 11:53:27, Change ID, Update, 71001823 To 71001823
+admin, 2020-08-18, 11:57:19, Master Employee, Update, 71001823
+admin, 2020-08-18, 11:57:19, Change ID, Update, 71001823 To 71001823
+toto, 2020-08-18, 13:09:46, Manual Input Hari/Waktu Payroll, Add, 82007008

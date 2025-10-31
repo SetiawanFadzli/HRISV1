@@ -1,0 +1,8 @@
+admin, 2021-01-11, 08:43:53, Organization Announcement, Delete, AN20210104143621
+admin, 2021-01-11, 08:43:53, Organization Announcement, Delete, 
+admin, 2021-01-11, 08:56:09, Delete Setting Announcement, Delete, 
+admin, 2021-01-11, 08:56:09, Delete Setting Announcement, Delete, 
+admin, 2021-01-11, 08:56:35, Delete Setting Announcement, Delete, LIBUR NATAL & TAHUN BARU
+admin, 2021-01-11, 08:56:35, Delete Setting Announcement, Delete, 
+admin, 2021-01-11, 08:57:20, Delete Setting Announcement, Delete, LIBUR NASIONAL PILKADA
+admin, 2021-01-11, 09:22:18, Delete Setting Email Host, Delete, adminhrd@muliatextile.com

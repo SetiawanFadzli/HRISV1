@@ -1,0 +1,7 @@
+toto, 2021-03-01, 10:01:56, Payroll Lock Process, Add/Update, -----
+dodi, 2021-03-01, 10:28:00, , Add, Leave item 
+everyone (10000206), 2021-03-01, 10:31:46, Insert Request Leave Permit, Add, 10000206 | 2021-03-01
+putri, 2021-03-01, 10:33:50, Approve Request Leave Permit, Approve, No Letter =>2021030110314691
+putri, 2021-03-01, 10:46:22, Pending Request Leave Permit, Pending, No Letter =>2021030110314691
+putri, 2021-03-01, 10:46:28, Delete Request Leave Permit, Delete, No Letter =>10000206
+everyone (10000206), 2021-03-01, 10:49:19, Insert Request Leave Permit, Add, 10000206 | 2021-03-12

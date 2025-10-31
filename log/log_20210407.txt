@@ -1,0 +1,47 @@
+siti_, 2021-04-07, 08:21:21, Pending Request Leave Permit, Pending, No Letter =>202104061357192
+siti_, 2021-04-07, 08:21:21, Pending Request Leave Permit, Pending, No Letter =>202104061357092
+siti_, 2021-04-07, 08:21:21, Pending Request Leave Permit, Pending, No Letter =>202104061356562
+siti_, 2021-04-07, 08:21:21, Pending Request Leave Permit, Pending, No Letter =>202104061356452
+siti_, 2021-04-07, 08:22:01, Delete Request Leave Permit, Delete, No Letter =>10000022
+siti_, 2021-04-07, 08:22:01, Delete Request Leave Permit, Delete, No Letter =>10000022
+siti_, 2021-04-07, 08:22:01, Delete Request Leave Permit, Delete, No Letter =>10000022
+siti_, 2021-04-07, 08:22:01, Delete Request Leave Permit, Delete, No Letter =>10000022
+siti_, 2021-04-07, 08:22:14, Master Employee, Add, 10000022
+siti_, 2021-04-07, 08:23:22, Insert Request Leave Permit, Add, 10000022 | 2021-03-15
+siti_, 2021-04-07, 08:23:29, Insert Request Leave Permit, Add, 10000022 | 2021-03-16
+siti_, 2021-04-07, 08:23:43, Insert Request Leave Permit, Add, 10000022 | 2021-03-17
+siti_, 2021-04-07, 08:23:49, Insert Request Leave Permit, Add, 10000022 | 2021-03-18
+siti_, 2021-04-07, 08:28:03, Delete Request Overtime Permit, Delete, No Letter =>61000533 
+siti_, 2021-04-07, 08:28:03, Delete Request Overtime Permit, Delete, No Letter =>21000226 
+siti_, 2021-04-07, 08:28:03, Delete Request Overtime Permit, Delete, No Letter =>31000252 
+siti_, 2021-04-07, 08:28:03, Delete Request Overtime Permit, Delete, No Letter =>21000236 
+siti_, 2021-04-07, 08:28:03, Delete Request Overtime Permit, Delete, No Letter =>31001711 
+siti_, 2021-04-07, 08:28:03, Delete Request Overtime Permit, Delete, No Letter =>31000603 
+siti_, 2021-04-07, 08:28:03, Delete Request Overtime Permit, Delete, No Letter =>31000162 
+dodi, 2021-04-07, 14:26:29, Pending Request Leave Permit, Pending, No Letter =>2021040708234981
+dodi, 2021-04-07, 14:26:29, Pending Request Leave Permit, Pending, No Letter =>2021040708234381
+dodi, 2021-04-07, 14:26:29, Pending Request Leave Permit, Pending, No Letter =>2021040708232981
+dodi, 2021-04-07, 14:26:30, Pending Request Leave Permit, Pending, No Letter =>2021040708232281
+dodi, 2021-04-07, 14:28:53, Approve Request Leave Permit, Add, 10000022 | 2021-03-15
+dodi, 2021-04-07, 14:32:54, Approve Request Leave Permit, Add, 10000022 | 2021-03-16
+dodi, 2021-04-07, 14:35:32, Approve Request Leave Permit, Add, 10000022 | 2021-03-16
+dodi, 2021-04-07, 14:36:13, Approve Request Leave Permit, Add, 10000022 | 2021-03-17
+dodi, 2021-04-07, 14:36:23, Approve Request Leave Permit, Add, 10000022 | 2021-03-18
+dodi, 2021-04-07, 14:46:40, Delete Request Leave Permit, delete, 10000022 | 2021-03-15
+dodi, 2021-04-07, 14:50:07, Delete Request Leave Permit, delete, 10000022 | 2021-03-16
+dodi, 2021-04-07, 14:53:50, Delete Request Leave Permit, delete, 10000022 | 2021-03-17
+dodi, 2021-04-07, 14:54:54, Delete Request Leave Permit, delete, 10000022 | 2021-03-18
+dodi, 2021-04-07, 14:59:20, Master Employee, Add, 10000022
+dodi, 2021-04-07, 15:00:26, Approve Request Leave Permit, Add, 10000022 | 2021-03-15
+dodi, 2021-04-07, 15:00:39, Approve Request Leave Permit, Add, 10000022 | 2021-03-16
+dodi, 2021-04-07, 15:00:46, Approve Request Leave Permit, Add, 10000022 | 2021-03-17
+dodi, 2021-04-07, 15:00:53, Approve Request Leave Permit, Add, 10000022 | 2021-03-18
+dodi, 2021-04-07, 15:01:13, Delete Request Leave Permit, delete, 10000022 | 2021-03-15
+dodi, 2021-04-07, 15:01:35, Delete Request Leave Permit, delete, 10000022 | 2021-03-16
+dodi, 2021-04-07, 15:02:22, Delete Request Leave Permit, delete, 10000022 | 2021-03-17
+dodi, 2021-04-07, 15:02:29, Delete Request Leave Permit, delete, 10000022 | 2021-03-18
+dodi, 2021-04-07, 15:02:38, Delete Request Leave Permit, delete, 10000022 | 2021-03-19
+dodi, 2021-04-07, 15:02:47, Delete Request Leave Permit, delete, 10000022 | 2021-03-20
+everyone (41000035), 2021-04-07, 16:30:26, Insert Request Leave Permit, Add,  | 2021-03-08
+everyone (41000035), 2021-04-07, 16:32:39, Insert Request Leave Permit, Add, 41000035 | 2021-03-01
+everyone (41000035), 2021-04-07, 16:37:41, Insert Request Leave Permit, Add, 41000035 | 2021-03-01

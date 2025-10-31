@@ -1,0 +1,14 @@
+admin, Admin Access Menu, Add/Update Group Access Menu -> admin
+admin, Admin Access Menu, Add/Update Group Access Menu -> CEO
+admin, Admin Access Menu, Add/Update Group Access Menu -> everyone
+admin, Admin Access Menu, Add/Update Group Access Menu -> ForModule
+admin, Admin Access Menu, Add/Update Group Access Menu -> HCDadmin
+admin, Admin Access Menu, Add/Update Group Access Menu -> HCDDev
+admin, Admin Access Menu, Add/Update Group Access Menu -> HCDPayroll-1
+admin, Admin Access Menu, Add/Update Group Access Menu -> HCDPayroll-2
+admin, Admin Access Menu, Add/Update Group Access Menu -> Manager
+admin, Admin Access Menu, Add/Update Group Access Menu -> Staff
+admin, Admin Access Menu, Add/Update Group Access Menu -> Supervisor
+admin, Admin Access Menu, Add/Update Group Access Menu -> admin
+dodi, Admin Access Menu, Add/Update Group Access Menu -> admin
+admin, Admin Access Menu, Add/Update Group Access Menu -> everyone

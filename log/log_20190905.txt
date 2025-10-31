@@ -1,0 +1,6 @@
+admin, 2019-09-05, 16:24:24, Table Education, Add, 666
+admin, 2019-09-05, 16:24:34, Table Skill, Add, 
+admin, 2019-09-05, 16:24:44, Table Certification, Add, 66666
+admin, 2019-09-05, 16:24:54, Table Language, Add, TES
+admin, 2019-09-05, 16:25:05, Table Nation, Add, 
+admin, 2019-09-05, 16:25:15, Table Ethnic, Add, 
